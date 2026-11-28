@@ -1,89 +1,91 @@
 @import "tailwindcss";
 
 @theme {
-  /* Lagoon Drift: an original direction —
-     deep teal as the current,
-     aqua cyan as the light,
-     ocean navy as the depth,
-     lagoon rose as the signal accent,
-     ice white as the canvas.
-     Cards are LAGOON TILES: frosted white,
-     crisp 16px corners, a cool ring, and
-     a thick teal→cyan→navy gradient
-     bar along the TOP edge — on hover
+  /* Ember Harvest: an original direction —
+     burnt terracotta as the fire,
+     golden amber as the harvest,
+     deep plum as the dusk,
+     crimson as the signal accent,
+     warm cream as the canvas.
+     Cards are EMBER TILES: warm white,
+     generous 24px corners, a warm
+     offset shadow, and a thick
+     terracotta→amber→plum gradient
+     bar along the BOTTOM edge — on hover
      the tile LIFTS straight up,
-     a cool lagoon shadow blooming beneath.
-     Bubbles SINK DOWN through the clear water,
-     the lagoon orb turns CLOCKWISE,
-     the ticker runs LEFTWARD,
-     headlines are uppercase with a
-     teal accent word, and dividers
-     are cool gradient rules. */
+     a warm harvest shadow blooming beneath.
+     Embers RISE UP through the warm air,
+     the ember orb turns COUNTERCLOCKWISE,
+     the ticker runs RIGHTWARD,
+     headlines are sentence case with
+     tight tracking and a terracotta
+     accent word, and dividers
+     are warm gradient rules. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 
-  /* brand = deep teal scale */
-  --color-brand-50: #f0fdfa;
-  --color-brand-100: #ccfbf1;
-  --color-brand-200: #99f6e4;
-  --color-brand-300: #5eead4;
-  --color-brand-400: #2dd4bf;
-  --color-brand-500: #14b8a6;
-  --color-brand-600: #0d9488;
-  --color-brand-700: #0f766e;
-  --color-brand-800: #115e59;
-  --color-brand-900: #134e4a;
-  --color-brand-950: #042f2e;
-  --color-brand: #0f766e;
-  --color-brand-dark: #115e59;
-  --color-brand-deep: #042f2e;
+  /* brand = burnt terracotta scale */
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-300: #fdba74;
+  --color-brand-400: #fb923c;
+  --color-brand-500: #f97316;
+  --color-brand-600: #ea580c;
+  --color-brand-700: #c2410c;
+  --color-brand-800: #9a3412;
+  --color-brand-900: #7c2d12;
+  --color-brand-950: #431407;
+  --color-brand: #c2410c;
+  --color-brand-dark: #9a3412;
+  --color-brand-deep: #431407;
 
-  /* gold = aqua cyan scale (name kept for legacy class refs) */
-  --color-gold-50: #ecfeff;
-  --color-gold-100: #cffafe;
-  --color-gold-200: #a5f3fc;
-  --color-gold-300: #67e8f9;
-  --color-gold-400: #22d3ee;
-  --color-gold-500: #06b6d4;
-  --color-gold-600: #0891b2;
-  --color-gold-700: #0e7490;
-  --color-gold-800: #155e75;
-  --color-gold-900: #164e63;
-  --color-gold-950: #083344;
-  --color-gold: #0891b2;
-  --color-gold-deep: #155e75;
-  --color-gold-soft: #cffafe;
+  /* gold = golden amber scale (name kept for legacy class refs) */
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-200: #fde68a;
+  --color-gold-300: #fcd34d;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+  --color-gold-700: #b45309;
+  --color-gold-800: #92400e;
+  --color-gold-900: #78350f;
+  --color-gold-950: #451a03;
+  --color-gold: #d97706;
+  --color-gold-deep: #92400e;
+  --color-gold-soft: #fde68a;
 
-  /* popblue = ocean navy scale (name kept for legacy class refs) */
-  --color-popblue-50: #f0f9ff;
-  --color-popblue-100: #e0f2fe;
-  --color-popblue-200: #bae6fd;
-  --color-popblue-300: #7dd3fc;
-  --color-popblue-400: #38bdf8;
-  --color-popblue-500: #0ea5e9;
-  --color-popblue-600: #0284c7;
-  --color-popblue-700: #0369a1;
-  --color-popblue-800: #075985;
-  --color-popblue-900: #0c4a6e;
-  --color-popblue-950: #082f49;
-  --color-popblue: #075985;
-  --color-popblue-deep: #082f49;
-  --color-popblue-soft: #bae6fd;
+  /* popblue = deep plum scale (name kept for legacy class refs) */
+  --color-popblue-50: #faf5ff;
+  --color-popblue-100: #f3e8ff;
+  --color-popblue-200: #e9d5ff;
+  --color-popblue-300: #d8b4fe;
+  --color-popblue-400: #c084fc;
+  --color-popblue-500: #a855f7;
+  --color-popblue-600: #9333ea;
+  --color-popblue-700: #7e22ce;
+  --color-popblue-800: #6b21a8;
+  --color-popblue-900: #581c87;
+  --color-popblue-950: #3b0764;
+  --color-popblue: #6b21a8;
+  --color-popblue-deep: #3b0764;
+  --color-popblue-soft: #e9d5ff;
 
-  /* poprose = lagoon rose signal scale */
-  --color-poprose-200: #fecdd3;
-  --color-poprose-300: #fda4af;
-  --color-poprose-400: #fb7185;
-  --color-poprose-500: #f43f5e;
-  --color-poprose-600: #e11d48;
-  --color-poprose-700: #be123c;
-  --color-poprose-800: #9f1239;
+  /* poprose = crimson signal scale */
+  --color-poprose-200: #fecaca;
+  --color-poprose-300: #fca5a5;
+  --color-poprose-400: #f87171;
+  --color-poprose-500: #ef4444;
+  --color-poprose-600: #dc2626;
+  --color-poprose-700: #b91c1c;
+  --color-poprose-800: #991b1b;
 
-  --color-ink: #062a33;
-  --color-paper: #f2fbfa;
-  --color-mute: #557882;
+  --color-ink: #292524;
+  --color-paper: #fff7ed;
+  --color-mute: #78716c;
   --color-card: #ffffff;
-  --color-deep: #0f766e;
+  --color-deep: #c2410c;
 }
 
 html { scroll-behavior: smooth; }
@@ -97,103 +99,104 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #f2fbfa;
+  background-color: #fff7ed;
   background-image:
-    radial-gradient(ellipse 46% 26% at 6% 4%, rgba(13, 148, 136, 0.12) 0%, rgba(13, 148, 136, 0) 70%),
-    radial-gradient(ellipse 42% 28% at 96% 96%, rgba(8, 145, 178, 0.14) 0%, rgba(8, 145, 178, 0) 70%),
-    radial-gradient(ellipse 34% 22% at 88% 8%, rgba(7, 89, 133, 0.08) 0%, rgba(7, 89, 133, 0) 70%),
-    linear-gradient(180deg, rgba(207, 250, 254, 0.55) 0%, rgba(242, 251, 250, 0.7) 45%, rgba(204, 251, 241, 0.5) 85%);
-  color: #062a33;
+    radial-gradient(ellipse 46% 26% at 6% 4%, rgba(234, 88, 12, 0.12) 0%, rgba(234, 88, 12, 0) 70%),
+    radial-gradient(ellipse 42% 28% at 96% 96%, rgba(217, 119, 6, 0.14) 0%, rgba(217, 119, 6, 0) 70%),
+    radial-gradient(ellipse 34% 22% at 88% 8%, rgba(107, 33, 168, 0.08) 0%, rgba(107, 33, 168, 0) 70%),
+    linear-gradient(180deg, rgba(253, 230, 138, 0.55) 0%, rgba(255, 247, 237, 0.7) 45%, rgba(254, 215, 170, 0.5) 85%);
+  color: #292524;
 }
-::selection { background: #0f766e; color: #f0fdfa; }
+::selection { background: #c2410c; color: #fff7ed; }
 ::-webkit-scrollbar { width: 10px; height: 8px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #0f766e, #0891b2); border-radius: 999px; border: 2px solid #f0fdfa; }
-::-webkit-scrollbar-track { background: #f0fdfa; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #c2410c, #d97706); border-radius: 999px; border: 2px solid #fff7ed; }
+::-webkit-scrollbar-track { background: #fff7ed; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-/* Lagoon type: section headlines in
-   UPPERCASE, bold and cool, with
-   a teal accent word over
-   a cyan underline. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: 0.02em; line-height: 1.12; text-transform: uppercase; text-wrap: balance; }
-h3 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 700; letter-spacing: 0.02em; line-height: 1.25; text-transform: uppercase; text-wrap: balance; }
-h1 em, h2 em, h3 em { font-style: normal; color: #0f766e; background: linear-gradient(transparent 78%, #a5f3fc 78%); }
+/* Ember type: section headlines in
+   SENTENCE case, bold and warm, with
+   a terracotta accent word over
+   a golden underline. */
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; line-height: 1.12; text-wrap: balance; }
+h3 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; text-wrap: balance; }
+h1 em, h2 em, h3 em { font-style: normal; color: #c2410c; background: linear-gradient(transparent 82%, #fde68a 82%); }
 
-/* Lagoon sink: bubbles SINK DOWN
-   through the clear water, drifting as they fall. */
-@keyframes lagoon-sink-down {
-  0% { transform: translate3d(0, -6vh, 0) scale(0.6) rotate(0deg); opacity: 0; }
+/* Ember rise: embers RISE UP
+   through the warm air, drifting as they climb. */
+@keyframes ember-rise-up {
+  0% { transform: translate3d(0, 24vh, 0) scale(0.6) rotate(0deg); opacity: 0; }
   15% { opacity: 0.9; }
   30% { opacity: 0.5; }
-  50% { transform: translate3d(-0.6vw, 12vh, 0) scale(1.1) rotate(40deg); opacity: 1; }
+  50% { transform: translate3d(0.6vw, 8vh, 0) scale(1.1) rotate(-40deg); opacity: 1; }
   70% { opacity: 0.55; }
-  100% { transform: translate3d(0.6vw, 32vh, 0) scale(0.6) rotate(80deg); opacity: 0; }
+  100% { transform: translate3d(-0.6vw, -8vh, 0) scale(0.6) rotate(-80deg); opacity: 0; }
 }
-.pop-rise { animation: lagoon-sink-down 36s linear infinite; }
+.pop-rise { animation: ember-rise-up 36s linear infinite; }
 
-/* Lagoon sway: a cool SIDE-TO-SIDE drift with a slight tilt. */
-.pop-drift { animation: lagoon-sway 16s ease-in-out infinite; }
-@keyframes lagoon-sway {
+/* Ember sway: a warm SIDE-TO-SIDE drift with a slight tilt. */
+.pop-drift { animation: ember-sway 16s ease-in-out infinite; }
+@keyframes ember-sway {
   0%, 100% { transform: translate(-10px, 0) rotate(1deg) scale(1); opacity: 0.7; }
   50% { transform: translate(10px, 4px) rotate(-1deg) scale(1.04); opacity: 1; }
 }
 
-/* Lagoon bob: a slow up-and-down float with a slight tilt. */
-@keyframes lagoon-float {
+/* Ember bob: a slow up-and-down float with a slight tilt. */
+@keyframes ember-float {
   0%, 100% { transform: translateY(6px) rotate(1deg) scale(1); }
   50% { transform: translateY(-6px) rotate(-1deg) scale(1.02); }
 }
-.pop-bob { animation: lagoon-float 10s ease-in-out infinite; }
+.pop-bob { animation: ember-float 10s ease-in-out infinite; }
 
-/* Lagoon spin: a CLOCKWISE turn. */
-@keyframes lagoon-turn {
+/* Ember spin: a COUNTERCLOCKWISE turn. */
+@keyframes ember-turn {
   from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  to { transform: rotate(-360deg); }
 }
-.pop-spin { animation: lagoon-turn 60s linear infinite; }
+.pop-spin { animation: ember-turn 60s linear infinite; }
 
-/* Lagoon shimmer: a cool flicker —
+/* Ember shimmer: a warm flicker —
    dimming softly, then flaring again. */
-@keyframes lagoon-blink {
+@keyframes ember-blink {
   0%, 100% { opacity: 0.55; transform: scale(0.92); }
   50% { opacity: 1; transform: scale(1.18); }
 }
-.pop-twinkle { animation: lagoon-blink 3s ease-in-out infinite; }
+.pop-twinkle { animation: ember-blink 3s ease-in-out infinite; }
 
-/* Lagoon ticker: a LEFTWARD marquee. */
-@keyframes lagoon-ticker {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+/* Ember ticker: a RIGHTWARD marquee. */
+@keyframes ember-ticker {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
 }
-.pop-ticker { animation: lagoon-ticker 42s linear infinite; }
+.pop-ticker { animation: ember-ticker 42s linear infinite; }
 
-/* Lagoon stripes: diagonal teal /
-   cyan / navy bands, crisp and cool. */
+/* Ember stripes: diagonal terracotta /
+   amber / plum bands, crisp and warm. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(45deg, #0f766e 0px, #0f766e 10px, #0891b2 10px, #0891b2 20px, #075985 20px, #075985 30px);
+  background-image: repeating-linear-gradient(135deg, #c2410c 0px, #c2410c 10px, #d97706 10px, #d97706 20px, #6b21a8 20px, #6b21a8 30px);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   border-radius: 4px;
   opacity: 0.9;
 }
 
-/* Lagoon card: a LAGOON TILE in frosted
-   white, crisp 16px corners, with
-   a cool ring and a thick
-   teal→cyan→navy gradient bar along
-   the TOP edge — on hover the tile
-   LIFTS straight up, a cool lagoon
+/* Ember card: an EMBER TILE in warm
+   white, generous 24px corners, with
+   a warm ring, a hard terracotta offset
+   shadow, and a thick
+   terracotta→amber→plum gradient bar along
+   the BOTTOM edge — on hover the tile
+   LIFTS straight up, a warm harvest
    shadow blooms beneath it and the ring
-   turns bright aqua cyan. */
+   turns bright golden amber. */
 .pop-lift {
   position: relative;
-  border: 1px solid rgba(6, 42, 51, 0.12);
-  box-shadow: 0 1px 2px -1px rgba(6, 42, 51, 0.08), 0 14px 28px -16px rgba(13, 148, 136, 0.28);
+  border: 1px solid rgba(41, 37, 36, 0.12);
+  box-shadow: 4px 4px 0 rgba(194, 65, 12, 0.14), 0 14px 28px -16px rgba(194, 65, 12, 0.30);
   background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(14px) saturate(1.05);
   -webkit-backdrop-filter: blur(14px) saturate(1.05);
-  border-radius: 16px;
+  border-radius: 24px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   overflow: hidden;
 }
@@ -201,69 +204,69 @@ h1 em, h2 em, h3 em { font-style: normal; color: #0f766e; background: linear-gra
   content: "";
   position: absolute;
   left: 0;
-  top: 0;
+  bottom: 0;
   width: 100%;
   height: 5px;
-  background: linear-gradient(90deg, #0d9488, #0891b2, #075985);
+  background: linear-gradient(90deg, #ea580c, #d97706, #6b21a8);
   opacity: 0.95;
   pointer-events: none;
   z-index: 1;
 }
 .pop-lift:hover {
   transform: translateY(-6px);
-  border-color: #22d3ee;
-  box-shadow: 0 24px 40px -18px rgba(8, 145, 178, 0.5), 0 6px 16px -8px rgba(6, 42, 51, 0.12);
+  border-color: #f59e0b;
+  box-shadow: 8px 8px 0 rgba(194, 65, 12, 0.16), 0 24px 40px -18px rgba(217, 119, 6, 0.5), 0 6px 16px -8px rgba(41, 37, 36, 0.12);
 }
 
-/* Lagoon glass: shared by modals and drawers — an
-   ice-white glass pane with crisp
-   rounded corners, a cyan ring and
-   a teal glow. */
+/* Ember glass: shared by modals and drawers — a
+   warm cream glass pane with generous
+   rounded corners, an amber ring and
+   a terracotta glow. */
 .pop-glass {
-  background: rgba(242, 251, 250, 0.92);
+  background: rgba(255, 247, 237, 0.92);
   backdrop-filter: blur(20px) saturate(1.1);
   -webkit-backdrop-filter: blur(20px) saturate(1.1);
   border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 16px;
-  box-shadow: 0 24px 48px -20px rgba(13, 148, 136, 0.30), 0 4px 16px -8px rgba(6, 42, 51, 0.10);
+  border-radius: 24px;
+  box-shadow: 0 24px 48px -20px rgba(194, 65, 12, 0.30), 0 4px 16px -8px rgba(41, 37, 36, 0.10);
 }
 
-/* Lagoon tag: a bold badge —
-   white type on ocean navy, as a
-   crisp rounded tag with a solid
-   cyan border, tilted the other way,
-   and a cool shadow. */
+/* Ember tag: a bold badge —
+   white type on deep plum, as a
+   generous rounded tag with a solid
+   amber border, tilted the other way,
+   and a warm shadow. */
 .starburst {
-  background: #075985;
-  color: #ecfeff;
+  background: #6b21a8;
+  color: #fef3c7;
   text-shadow: none;
   clip-path: none;
   border-radius: 999px;
-  border: 2px solid #22d3ee;
+  border: 2px solid #f59e0b;
   outline: none;
-  box-shadow: 0 8px 20px -8px rgba(8, 145, 178, 0.55);
+  box-shadow: 0 8px 20px -8px rgba(217, 119, 6, 0.55);
   padding-left: 14px;
   padding-right: 14px;
-  transform: rotate(2deg);
+  transform: rotate(-2deg);
 }
 
-/* Lagoon texture: fine teal dot grid —
-   a soft cool dusting over ice white. */
+/* Ember texture: fine terracotta dot grid —
+   a soft warm dusting over cream. */
 .halftone {
   background-image:
-    radial-gradient(rgba(13, 148, 136, 0.10) 1px, transparent 1.4px),
-    radial-gradient(rgba(8, 145, 178, 0.08) 1px, transparent 1.4px);
+    radial-gradient(rgba(194, 65, 12, 0.10) 1px, transparent 1.4px),
+    radial-gradient(rgba(107, 33, 168, 0.08) 1px, transparent 1.4px);
   background-size: 22px 22px, 22px 22px;
   background-position: 0 0, 11px 11px;
 }
 
-/* Lagoon rule: a cool gradient rule. */
+/* Ember rule: a warm gradient rule. */
 .zigzag {
   height: 3px;
   border: none;
   border-top: none;
   border-radius: 999px;
-  background-image: linear-gradient(90deg, #0d9488, #0891b2, #075985);
+  background-image: linear-gradient(90deg, #ea580c, #d97706, #6b21a8);
   background-size: auto;
   background-repeat: no-repeat;
   box-shadow: none;
@@ -273,44 +276,44 @@ h1 em, h2 em, h3 em { font-style: normal; color: #0f766e; background: linear-gra
   padding-bottom: 0;
 }
 
-/* Lagoon band: a deep ocean band
-   with a CYAN top edge and
+/* Ember band: a deep plum band
+   with an AMBER top edge and
    softly rounded bottom corners. */
 .bazaar-awning {
-  background: linear-gradient(90deg, #082f49, #134e4a, #082f49);
+  background: linear-gradient(90deg, #3b0764, #7c2d12, #3b0764);
   opacity: 1;
-  box-shadow: 0 12px 32px -12px rgba(13, 148, 136, 0.5);
+  box-shadow: 0 12px 32px -12px rgba(194, 65, 12, 0.5);
   border: none;
-  border-top: 3px solid #22d3ee;
-  border-radius: 0 0 12px 12px;
+  border-top: 3px solid #f59e0b;
+  border-radius: 0 0 16px 16px;
 }
 
-/* Lagoon glow: a soft cyan glow for the core. */
+/* Ember glow: a soft amber glow for the core. */
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.95) 0%, rgba(165, 243, 252, 0.6) 42%, rgba(8, 145, 178, 0.22) 62%, rgba(8, 145, 178, 0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.95) 0%, rgba(253, 230, 138, 0.6) 42%, rgba(217, 119, 6, 0.22) 62%, rgba(217, 119, 6, 0) 76%);
 }
 
-/* Lagoon orb: a glowing lagoon orb
-   with a soft pale centre, cyan
-   ring and a teal rim. */
+/* Ember orb: a glowing ember orb
+   with a soft pale centre, amber
+   ring and a plum rim. */
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #ecfeff 0%, #a5f3fc 30%, #0891b2 52%, #075985 72%, #134e4a 100%);
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(8, 145, 178, 0.5), 0 18px 40px -12px rgba(6, 42, 51, 0.55);
+    radial-gradient(circle at 50% 50%, #fef3c7 0%, #fde68a 30%, #d97706 52%, #c2410c 72%, #6b21a8 100%);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(217, 119, 6, 0.5), 0 18px 40px -12px rgba(41, 37, 36, 0.55);
   border: none;
 }
 
-/* Wider-spaced rings around the lagoon orb. */
+/* Wider-spaced rings around the ember orb. */
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(8, 145, 178, 0.3) 0px,
-    rgba(8, 145, 178, 0.3) 1px,
+    rgba(217, 119, 6, 0.3) 0px,
+    rgba(217, 119, 6, 0.3) 1px,
     transparent 1px,
     transparent 30px,
-    rgba(17, 94, 89, 0.30) 30px,
-    rgba(17, 94, 89, 0.30) 31px,
+    rgba(154, 52, 18, 0.30) 30px,
+    rgba(154, 52, 18, 0.30) 31px,
     transparent 31px,
     transparent 60px
   );
@@ -321,9 +324,9 @@ h1 em, h2 em, h3 em { font-style: normal; color: #0f766e; background: linear-gra
 .sun-rays {
   background: repeating-conic-gradient(
     from 0deg at 50% 50%,
-    rgba(8, 145, 178, 0.35) 0deg 4deg,
+    rgba(217, 119, 6, 0.35) 0deg 4deg,
     transparent 4deg 30deg,
-    rgba(17, 94, 89, 0.30) 30deg 34deg,
+    rgba(154, 52, 18, 0.30) 30deg 34deg,
     transparent 34deg 60deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
