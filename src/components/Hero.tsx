@@ -20,7 +20,7 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Glacier Circuit: frost cyan, ice blue and deep navy over ice white. Icy orb glow, snowflakes drifting down.
+// Marigold Dusk: marigold amber, deep plum and coral over warm cream. Harvest sun glow, embers rising up.
 const ORBS = [
   { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(234, 88, 12, 0.30)" },
   { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(234, 88, 12, 0.30)" },
