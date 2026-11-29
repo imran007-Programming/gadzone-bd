@@ -184,8 +184,8 @@ export default function HomeClient() {
       ) : (
         <>
           <Hero onQuickView={handleQuickView} />
-          {/* Ember Stage: post-hero sections ride on a warm cream stage over the ember-tinted page. */}
-          <main className="relative z-10 mx-2.5 mt-10 rounded-[16px] bg-white shadow-[0_24px_48px_-20px_rgba(194, 65, 12, 0.28),0_0_70px_-18px_rgba(194, 65, 12, 0.25)] ring-1 ring-brand-600/25 sm:mx-5 lg:mx-auto lg:max-w-[86rem]">
+          {/* Glacier Stage: post-hero sections ride on an ice-mint stage over the tide-tinted page. */}
+          <main className="relative z-10 mx-2.5 mt-10 rounded-[16px] bg-white shadow-[0_24px_48px_-20px_rgba(15, 118, 110, 0.28),0_0_70px_-18px_rgba(15, 118, 110, 0.25)] ring-1 ring-brand-600/25 sm:mx-5 lg:mx-auto lg:max-w-[86rem]">
           <CategoryGrid category={category} onCategoryChange={setCategory} />
           <FlashDeals products={flash} countdown={countdown} onQuickView={handleQuickView} onAddToCart={(id) => addToCart(id)} />
           <ProductSection accent="Trending" rest="Audio Products" subtitle="Explore earbuds, headphones & speakers picked for better sound." products={audioProducts} onQuickView={handleQuickView} onAddToCart={(id) => addToCart(id)} />
