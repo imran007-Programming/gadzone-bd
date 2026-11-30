@@ -1,89 +1,103 @@
 @import "tailwindcss";
 
 @theme {
-  /* Ember Spice Current: an original direction —
-     burnt orange as the warm primary,
-     golden amber as the bright accent,
-     deep maroon as the grounded secondary,
-     coral as the lively highlight,
-     warm cream as the paper light.
-     Cards are EMBER TILES: warm cream,
-     10px corners, a 2px maroon border,
-     a soft warm shadow, and a thick
-     orange→amber→coral gradient band along
-     the TOP edge — on hover the tile lifts
-     straight up with a slight tilt and the
-     warm shadow deepens.
-     Embers FALL DOWN through the warm cream,
-     the ember orb turns COUNTER-CLOCKWISE,
-     the ticker runs RIGHTWARD, headlines are
-     sentence case with an italic amber accent
-     word, and dividers are diagonal spice stripes. */
+  /* Glacier Mint Current: an original direction —
+     deep teal as the cool primary,
+     bright aqua cyan as the crisp accent,
+     deep navy as the grounded secondary,
+     fresh mint as the lively highlight,
+     pale frost as the paper light.
+     Cards are ICE SHARDS: clean white,
+     4px corners, a 1px teal border,
+     a soft cool shadow, and a thick
+     teal→cyan→mint gradient band along
+     the LEFT edge — on hover the shard lifts
+     straight up with a slight clockwise tilt
+     and the cool shadow deepens.
+     Bubbles RISE UP through the pale frost,
+     the glacier orb turns CLOCKWISE,
+     the ticker runs LEFTWARD, headlines are
+     uppercase with an italic teal accent
+     word, and dividers are horizontal
+     glacier stripes. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 
-  /* brand = burnt orange scale */
-  --color-brand-50: #fff7ed;
-  --color-brand-100: #ffedd5;
-  --color-brand-200: #fed7aa;
-  --color-brand-300: #fdba74;
-  --color-brand-400: #fb923c;
-  --color-brand-500: #f97316;
-  --color-brand-600: #ea580c;
-  --color-brand-700: #c2410c;
-  --color-brand-800: #9a3412;
-  --color-brand-900: #7c2d12;
-  --color-brand-950: #431407;
-  --color-brand: #c2410c;
-  --color-brand-dark: #9a3412;
-  --color-brand-deep: #431407;
+  /* brand = deep teal scale */
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-200: #99f6e4;
+  --color-brand-300: #5eead4;
+  --color-brand-400: #2dd4bf;
+  --color-brand-500: #14b8a6;
+  --color-brand-600: #0d9488;
+  --color-brand-700: #0f766e;
+  --color-brand-800: #115e59;
+  --color-brand-900: #134e4a;
+  --color-brand-950: #042f2e;
+  --color-brand: #0f766e;
+  --color-brand-dark: #115e59;
+  --color-brand-deep: #042f2e;
 
-  /* gold = golden amber scale (name kept for legacy class refs) */
-  --color-gold-50: #fffbeb;
-  --color-gold-100: #fef3c7;
-  --color-gold-200: #fde68a;
-  --color-gold-300: #fcd34d;
-  --color-gold-400: #fbbf24;
-  --color-gold-500: #f59e0b;
-  --color-gold-600: #d97706;
-  --color-gold-700: #b45309;
-  --color-gold-800: #92400e;
-  --color-gold-900: #78350f;
-  --color-gold-950: #451a03;
-  --color-gold: #b45309;
-  --color-gold-deep: #78350f;
-  --color-gold-soft: #fef3c7;
+  /* gold = bright aqua cyan scale (name kept for legacy class refs) */
+  --color-gold-50: #ecfeff;
+  --color-gold-100: #cffafe;
+  --color-gold-200: #a5f3fc;
+  --color-gold-300: #67e8f9;
+  --color-gold-400: #22d3ee;
+  --color-gold-500: #06b6d4;
+  --color-gold-600: #0891b2;
+  --color-gold-700: #0e7490;
+  --color-gold-800: #155e75;
+  --color-gold-900: #164e63;
+  --color-gold-950: #083344;
+  --color-gold: #0e7490;
+  --color-gold-deep: #164e63;
+  --color-gold-soft: #cffafe;
 
-  /* popblue = deep maroon scale (name kept for legacy class refs) */
-  --color-popblue-50: #fef2f2;
-  --color-popblue-100: #fee2e2;
-  --color-popblue-200: #fecaca;
-  --color-popblue-300: #fca5a5;
-  --color-popblue-400: #f87171;
-  --color-popblue-500: #ef4444;
-  --color-popblue-600: #dc2626;
-  --color-popblue-700: #b91c1c;
-  --color-popblue-800: #991b1b;
-  --color-popblue-900: #7f1d1d;
-  --color-popblue-950: #450a0a;
-  --color-popblue: #7f1d1d;
-  --color-popblue-deep: #450a0a;
-  --color-popblue-soft: #fee2e2;
+  /* popblue = deep navy sky scale (name kept for legacy class refs) */
+  --color-popblue-50: #f0f9ff;
+  --color-popblue-100: #e0f2fe;
+  --color-popblue-200: #bae6fd;
+  --color-popblue-300: #7dd3fc;
+  --color-popblue-400: #38bdf8;
+  --color-popblue-500: #0ea5e9;
+  --color-popblue-600: #0284c7;
+  --color-popblue-700: #0369a1;
+  --color-popblue-800: #075985;
+  --color-popblue-900: #0c4a6e;
+  --color-popblue-950: #082f49;
+  --color-popblue: #0c4a6e;
+  --color-popblue-deep: #082f49;
+  --color-popblue-soft: #e0f2fe;
 
-  /* poprose = coral scale */
-  --color-poprose-200: #fecdd3;
-  --color-poprose-300: #fda4af;
-  --color-poprose-400: #fb7185;
-  --color-poprose-500: #f43f5e;
-  --color-poprose-600: #e11d48;
-  --color-poprose-700: #be123c;
-  --color-poprose-800: #9f1239;
+  /* popsky = sky scale (now defined, so legacy popsky-* refs render) */
+  --color-popsky-50: #f0f9ff;
+  --color-popsky-100: #e0f2fe;
+  --color-popsky-200: #bae6fd;
+  --color-popsky-300: #7dd3fc;
+  --color-popsky-400: #38bdf8;
+  --color-popsky-500: #0ea5e9;
+  --color-popsky-600: #0284c7;
+  --color-popsky-700: #0369a1;
+  --color-popsky-800: #075985;
+  --color-popsky-900: #0c4a6e;
+  --color-popsky-950: #082f49;
 
-  --color-ink: #292524;
-  --color-paper: #fff7ed;
-  --color-mute: #78716c;
+  /* poprose = fresh mint scale */
+  --color-poprose-200: #a7f3d0;
+  --color-poprose-300: #6ee7b7;
+  --color-poprose-400: #34d399;
+  --color-poprose-500: #10b981;
+  --color-poprose-600: #059669;
+  --color-poprose-700: #047857;
+  --color-poprose-800: #065f46;
+
+  --color-ink: #0f172a;
+  --color-paper: #f0fdfa;
+  --color-mute: #64748b;
   --color-card: #ffffff;
-  --color-deep: #450a0a;
+  --color-deep: #082f49;
 }
 
 html { scroll-behavior: smooth; }
@@ -97,63 +111,63 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #fff7ed;
+  background-color: #f0fdfa;
   background-image:
-    radial-gradient(ellipse 46% 26% at 6% 4%, rgba(234, 88, 12, 0.14) 0%, rgba(234, 88, 12, 0) 70%),
-    radial-gradient(ellipse 42% 28% at 96% 96%, rgba(217, 119, 6, 0.16) 0%, rgba(217, 119, 6, 0) 70%),
-    radial-gradient(ellipse 34% 22% at 88% 8%, rgba(225, 29, 72, 0.12) 0%, rgba(225, 29, 72, 0) 70%),
-    linear-gradient(180deg, rgba(255, 237, 213, 0.8) 0%, rgba(255, 247, 237, 0.8) 45%, rgba(254, 243, 199, 0.6) 85%);
-  color: #292524;
+    radial-gradient(ellipse 46% 26% at 6% 4%, rgba(13, 148, 136, 0.14) 0%, rgba(13, 148, 136, 0) 70%),
+    radial-gradient(ellipse 42% 28% at 96% 96%, rgba(6, 182, 212, 0.16) 0%, rgba(6, 182, 212, 0) 70%),
+    radial-gradient(ellipse 34% 22% at 88% 8%, rgba(2, 132, 199, 0.12) 0%, rgba(2, 132, 199, 0) 70%),
+    linear-gradient(180deg, rgba(207, 250, 254, 0.8) 0%, rgba(240, 253, 250, 0.8) 45%, rgba(204, 251, 241, 0.6) 85%);
+  color: #0f172a;
 }
-::selection { background: #b45309; color: #fffbeb; }
+::selection { background: #0e7490; color: #ecfeff; }
 ::-webkit-scrollbar { width: 10px; height: 8px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #c2410c, #b45309); border-radius: 999px; border: 2px solid #fff7ed; }
-::-webkit-scrollbar-track { background: #fff7ed; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #0f766e, #0e7490); border-radius: 999px; border: 2px solid #f0fdfa; }
+::-webkit-scrollbar-track { background: #f0fdfa; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-/* Ember Spice type: section headlines in
-   bold sentence-case type with tight tracking,
-   the accent word in italic burnt orange
-   underlined in golden amber. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: 0.01em; line-height: 1.15; text-wrap: balance; text-transform: none; }
-h3 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: 0.01em; line-height: 1.25; text-wrap: balance; text-transform: none; }
-h1 em, h2 em, h3 em { font-style: italic; color: #c2410c; text-decoration: underline; text-decoration-color: #f59e0b; text-underline-offset: 4px; padding: 0 2px; }
+/* Glacier Mint type: section headlines in
+   bold uppercase type with tight tracking,
+   the accent word in italic deep teal
+   underlined in bright aqua. */
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: 0.01em; line-height: 1.15; text-wrap: balance; text-transform: uppercase; }
+h3 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: 0.01em; line-height: 1.25; text-wrap: balance; text-transform: uppercase; }
+h1 em, h2 em, h3 em { font-style: italic; color: #0f766e; text-decoration: underline; text-decoration-color: #22d3ee; text-underline-offset: 4px; padding: 0 2px; }
 
-/* Ember Spice fall: embers FALL DOWN
-   through the warm cream, glowing as they drop. */
+/* Glacier Mint rise: bubbles RISE UP
+   through the pale frost, glowing as they climb. */
 @keyframes flake-fall-down {
-  0% { transform: translate3d(0, -8vh, 0) scale(0.6) rotate(0deg); opacity: 0; }
+  0% { transform: translate3d(0, 30vh, 0) scale(0.6) rotate(0deg); opacity: 0; }
   15% { opacity: 0.9; }
   30% { opacity: 0.5; }
   50% { transform: translate3d(0.6vw, 12vh, 0) scale(1.1) rotate(180deg); opacity: 1; }
   70% { opacity: 0.55; }
-  100% { transform: translate3d(-0.6vw, 30vh, 0) scale(0.6) rotate(360deg); opacity: 0; }
+  100% { transform: translate3d(-0.6vw, -8vh, 0) scale(0.6) rotate(360deg); opacity: 0; }
 }
 .pop-rise { animation: flake-fall-down 36s linear infinite; }
 
-/* Ember Spice sway: a warm SIDE-TO-SIDE drift with a slight tilt. */
+/* Glacier Mint sway: a cool SIDE-TO-SIDE drift with a slight tilt. */
 .pop-drift { animation: flake-sway 16s ease-in-out infinite; }
 @keyframes flake-sway {
-  0%, 100% { transform: translate(14px, 0) rotate(1deg) scale(1); opacity: 0.7; }
-  50% { transform: translate(-14px, 4px) rotate(-1deg) scale(1.04); opacity: 1; }
+  0%, 100% { transform: translate(14px, 0) rotate(-1deg) scale(1); opacity: 0.7; }
+  50% { transform: translate(-14px, 4px) rotate(1deg) scale(1.04); opacity: 1; }
 }
 
-/* Ember Spice bob: a slow up-and-down float with a slight tilt. */
+/* Glacier Mint bob: a slow up-and-down float with a slight tilt. */
 @keyframes flake-float {
-  0%, 100% { transform: translateY(6px) rotate(1deg) scale(1); }
-  50% { transform: translateY(-6px) rotate(-1deg) scale(1.02); }
+  0%, 100% { transform: translateY(6px) rotate(-1deg) scale(1); }
+  50% { transform: translateY(-6px) rotate(1deg) scale(1.02); }
 }
 .pop-bob { animation: flake-float 12s ease-in-out infinite; }
 
-/* Ember Spice spin: a COUNTER-CLOCKWISE turn. */
+/* Glacier Mint spin: a CLOCKWISE turn. */
 @keyframes flake-turn {
   from { transform: rotate(0deg); }
-  to { transform: rotate(-360deg); }
+  to { transform: rotate(360deg); }
 }
 .pop-spin { animation: flake-turn 60s linear infinite; }
 
-/* Ember Spice shimmer: a warm flicker —
+/* Glacier Mint shimmer: a cool glimmer —
    glowing bright, then dimming softly. */
 @keyframes flake-blink {
   0%, 100% { opacity: 0.55; transform: scale(0.92); }
@@ -161,40 +175,40 @@ h1 em, h2 em, h3 em { font-style: italic; color: #c2410c; text-decoration: under
 }
 .pop-twinkle { animation: flake-blink 3s ease-in-out infinite; }
 
-/* Ember Spice ticker: a RIGHTWARD marquee. */
+/* Glacier Mint ticker: a LEFTWARD marquee. */
 @keyframes flake-ticker {
-  from { transform: translateX(-50%); }
-  to { transform: translateX(0); }
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 .pop-ticker { animation: flake-ticker 42s linear infinite; }
 
-/* Ember Spice stripes: diagonal orange / amber /
-   coral stripes, warm and bold. */
+/* Glacier Mint stripes: horizontal teal / cyan /
+   navy stripes, cool and crisp. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(45deg, #ea580c 0 12px, #f59e0b 12px 24px, #e11d48 24px 36px);
+  background-image: repeating-linear-gradient(90deg, #0d9488 0 12px, #06b6d4 12px 24px, #0c4a6e 24px 36px);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   border-radius: 999px;
   opacity: 0.9;
 }
 
-/* Ember Spice card: an EMBER TILE in
-   warm cream, 10px corners,
-   with a 2px maroon border plus a
-   soft warm shadow, and a thick
-   orange→amber→coral gradient band along the
-   TOP edge — on hover the tile lifts
-   straight up with a slight tilt and the
-   warm shadow deepens. */
+/* Glacier Mint card: an ICE SHARD in
+   clean white, 4px corners,
+   with a 1px teal border plus a
+   soft cool shadow, and a thick
+   teal→cyan→mint gradient band along the
+   LEFT edge — on hover the shard lifts
+   straight up with a slight clockwise tilt
+   and the cool shadow deepens. */
 .pop-lift {
   position: relative;
-  border: 2px solid rgba(127, 29, 29, 0.35);
+  border: 1px solid rgba(15, 118, 110, 0.35);
   outline: none;
-  box-shadow: 0 12px 32px -12px rgba(69, 10, 10, 0.22);
-  background: rgba(255, 251, 235, 0.92);
+  box-shadow: 0 12px 32px -12px rgba(8, 47, 73, 0.22);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border-radius: 10px;
+  border-radius: 4px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   overflow: hidden;
 }
@@ -203,66 +217,66 @@ h1 em, h2 em, h3 em { font-style: italic; color: #c2410c; text-decoration: under
   position: absolute;
   left: 0;
   top: 0;
-  width: 100%;
-  height: 6px;
-  background: linear-gradient(90deg, #ea580c, #f59e0b, #e11d48);
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(180deg, #0d9488, #06b6d4, #10b981);
   opacity: 0.95;
   pointer-events: none;
   z-index: 1;
 }
 .pop-lift:hover {
-  transform: translateY(-6px) rotate(-0.4deg) scale(1.01);
-  border-color: rgba(194, 65, 12, 0.6);
-  box-shadow: 0 24px 48px -16px rgba(69, 10, 10, 0.32);
+  transform: translateY(-6px) rotate(0.4deg) scale(1.01);
+  border-color: rgba(15, 118, 110, 0.6);
+  box-shadow: 0 24px 48px -16px rgba(8, 47, 73, 0.32);
 }
 
-/* Ember Spice glass: shared by modals and drawers — a
-   warm cream glass pane with
-   10px corners, an orange ring and
-   a soft amber glow. */
+/* Glacier Mint glass: shared by modals and drawers — a
+   pale frost glass pane with
+   4px corners, a teal ring and
+   a soft cyan glow. */
 .pop-glass {
-  background: rgba(255, 247, 237, 0.92);
+  background: rgba(240, 253, 250, 0.92);
   backdrop-filter: blur(20px) saturate(1.1);
   -webkit-backdrop-filter: blur(20px) saturate(1.1);
-  border: 1px solid rgba(194, 65, 12, 0.5);
-  border-radius: 10px;
-  box-shadow: 0 18px 40px -16px rgba(69, 10, 10, 0.4);
+  border: 1px solid rgba(15, 118, 110, 0.5);
+  border-radius: 4px;
+  box-shadow: 0 18px 40px -16px rgba(8, 47, 73, 0.4);
 }
 
-/* Ember Spice tag: a bold badge —
-   maroon type on golden amber, with
-   a maroon ring and a soft warm shadow,
+/* Glacier Mint tag: a bold badge —
+   navy type on bright aqua, with
+   a navy ring and a soft cool shadow,
    tilted the other way. */
 .starburst {
-  background: #f59e0b;
-  color: #450a0a;
+  background: #22d3ee;
+  color: #082f49;
   text-shadow: none;
   clip-path: none;
   border-radius: 999px;
-  border: 2px solid #7f1d1d;
+  border: 2px solid #0c4a6e;
   outline: none;
-  box-shadow: 0 10px 24px -8px rgba(217, 119, 6, 0.55);
+  box-shadow: 0 10px 24px -8px rgba(6, 182, 212, 0.55);
   padding-left: 14px;
   padding-right: 14px;
-  transform: rotate(5deg);
+  transform: rotate(-5deg);
 }
 
-/* Ember Spice texture: fine burnt-orange dots —
-   a warm speckle over cream. */
+/* Glacier Mint texture: fine deep-teal dots —
+   a cool speckle over frost. */
 .halftone {
   background-image:
-    radial-gradient(rgba(194, 65, 12, 0.12) 1.5px, transparent 1.5px),
-    radial-gradient(rgba(217, 119, 6, 0.12) 1.5px, transparent 1.5px);
+    radial-gradient(rgba(15, 118, 110, 0.12) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(6, 182, 212, 0.12) 1.5px, transparent 1.5px);
   background-size: 26px 26px, 40px 40px;
   background-position: 0 0, 13px 20px;
 }
 
-/* Ember Spice rule: a diagonal
-   orange / amber / coral stripe row. */
+/* Glacier Mint rule: a horizontal
+   teal / cyan / navy stripe row. */
 .zigzag {
   height: 10px;
   border: none;
-  background-image: repeating-linear-gradient(45deg, #ea580c 0 12px, #f59e0b 12px 24px, #e11d48 24px 36px);
+  background-image: repeating-linear-gradient(90deg, #0d9488 0 12px, #06b6d4 12px 24px, #0c4a6e 24px 36px);
   background-size: 72px 72px;
   background-repeat: repeat-x;
   box-shadow: none;
@@ -272,44 +286,44 @@ h1 em, h2 em, h3 em { font-style: italic; color: #c2410c; text-decoration: under
   border-radius: 999px;
 }
 
-/* Ember Spice band: a deep maroon band
-   with an AMBER bottom edge and
+/* Glacier Mint band: a deep navy band
+   with a CYAN bottom edge and
    soft rounded corners. */
 .bazaar-awning {
-  background: linear-gradient(90deg, #450a0a, #7f1d1d, #c2410c, #450a0a);
+  background: linear-gradient(90deg, #082f49, #0c4a6e, #0e7490, #082f49);
   opacity: 1;
-  box-shadow: 0 12px 32px -12px rgba(69, 10, 10, 0.5);
+  box-shadow: 0 12px 32px -12px rgba(8, 47, 73, 0.5);
   border: none;
-  border-bottom: 4px solid #f59e0b;
-  border-radius: 0 0 10px 10px;
+  border-bottom: 4px solid #22d3ee;
+  border-radius: 0 0 4px 4px;
 }
 
-/* Ember Spice glow: a warm orange-amber glow for the core. */
+/* Glacier Mint glow: a cool cyan-teal glow for the core. */
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.95) 0%, rgba(253, 230, 138, 0.6) 42%, rgba(234, 88, 12, 0.22) 62%, rgba(234, 88, 12, 0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.95) 0%, rgba(165, 243, 252, 0.6) 42%, rgba(6, 182, 212, 0.22) 62%, rgba(6, 182, 212, 0) 76%);
 }
 
-/* Ember Spice orb: a glowing ember orb
-   with a soft cream centre, amber
-   ring and a deep maroon rim. */
+/* Glacier Mint orb: a glowing glacier orb
+   with a soft frost centre, cyan
+   ring and a deep navy rim. */
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #fffbeb 0%, #fcd34d 30%, #f97316 52%, #c2410c 72%, #7f1d1d 100%);
-  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(245, 158, 11, 0.5), 0 18px 40px -12px rgba(194, 65, 12, 0.55);
+    radial-gradient(circle at 50% 50%, #ecfeff 0%, #67e8f9 30%, #06b6d4 52%, #0e7490 72%, #0c4a6e 100%);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(34, 211, 238, 0.5), 0 18px 40px -12px rgba(14, 116, 144, 0.55);
   border: none;
 }
 
-/* Wider rings around the ember orb. */
+/* Wider rings around the glacier orb. */
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(194, 65, 12, 0.3) 0px,
-    rgba(194, 65, 12, 0.3) 1px,
+    rgba(15, 118, 110, 0.3) 0px,
+    rgba(15, 118, 110, 0.3) 1px,
     transparent 1px,
     transparent 28px,
-    rgba(245, 158, 11, 0.30) 28px,
-    rgba(245, 158, 11, 0.30) 29px,
+    rgba(6, 182, 212, 0.30) 28px,
+    rgba(6, 182, 212, 0.30) 29px,
     transparent 29px,
     transparent 56px
   );
@@ -320,9 +334,9 @@ h1 em, h2 em, h3 em { font-style: italic; color: #c2410c; text-decoration: under
 .sun-rays {
   background: repeating-conic-gradient(
     from 0deg at 50% 50%,
-    rgba(194, 65, 12, 0.35) 0deg 4deg,
+    rgba(15, 118, 110, 0.35) 0deg 4deg,
     transparent 4deg 30deg,
-    rgba(217, 119, 6, 0.30) 30deg 34deg,
+    rgba(6, 182, 212, 0.30) 30deg 34deg,
     transparent 34deg 60deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
