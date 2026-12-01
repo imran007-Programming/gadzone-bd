@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Crimson Orchard: crimson petals, lime glints and amber warmth over a soft glow. Crimson Orchard glow, orbs drifting up.
+// Violet Storm: violet sparks, fuchsia glints and cyan lightning over a soft glow. Violet Storm glow, orbs drifting up.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(220, 38, 38, 0.30)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(220, 38, 38, 0.30)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(101, 163, 13, 0.30)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(69, 26, 3, 0.28)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(124, 58, 237, 0.30)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(124, 58, 237, 0.30)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(217, 70, 239, 0.30)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(6, 182, 212, 0.28)" },
 ];
 
-// Crimson Orchard petals falling down through the orchard.
+// Violet Storm bubbles rising up through the orchard.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#dc2626" },
-  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#dc2626" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#65a30d" },
-  { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#65a30d" },
-  { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#451a03" },
-  { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#451a03" },
-  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#dc2626" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#7c3aed" },
+  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#7c3aed" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#d946ef" },
+  { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d946ef" },
+  { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#06b6d4" },
+  { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#06b6d4" },
+  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#7c3aed" },
 ];
 
-// Crimson Orchard sparkles scattered through the soft glow.
+// Violet Storm sparkles scattered through the soft glow.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -59,7 +59,7 @@ function StarDrop({ left, top, delay, dur, s, c }: (typeof FLAKES)[number]) {
           width: s,
           height: s,
           borderRadius: "9999px",
-          background: `radial-gradient(circle at 35% 30%, #fef3c7cc 0%, ${c}88 55%, ${c} 100%)`,
+          background: `radial-gradient(circle at 35% 30%, #ede9fecc 0%, ${c}88 55%, ${c} 100%)`,
           boxShadow: `0 0 12px 2px ${c}66`,
         }}
       />
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Crimson Orchard glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fef3c7] via-[#fffbeb] to-[#fecaca]">
+      {/* Violet Storm glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#ede9fe] via-[#f5f3ff] to-[#ddd6fe]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Crimson Orchard haze sweeping the sheet */}
+        {/* Violet Storm haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Crimson Orchard orb: a glowing orchard sun ringed by a counter-clockwise spin */}
+        {/* Violet Storm orb: a glowing orchard sun ringed by a counter-clockwise spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -100,20 +100,20 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(79, 70, 229, 0.35), inset 0 0 18px rgba(79, 70, 229, 0.35)",
+                  boxShadow: "0 0 28px 2px rgba(124, 58, 237, 0.35), inset 0 0 18px rgba(124, 58, 237, 0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
             {/* a layered glowing canopy-sun core: a layered glowing orchard sun */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Crimson Orchard sparkles */}
+            {/* Violet Storm sparkles */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
               ))}
             </div>
-            {/* sweeping lime rays */}
+            {/* sweeping fuchsia rays */}
             {[0, 1, 2].map((b) => (
               <span
                 key={b}
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Crimson Orchard sparkles glowing around the orchard sun */}
+            {/* Violet Storm sparkles glowing around the orchard sun */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#dc2626", "#451a03", "#65a30d", "#451a03"];
+              const colors = ["#7c3aed", "#06b6d4", "#d946ef", "#06b6d4"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Crimson Orchard glow */}
+        {/* Violet Storm glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Crimson Orchard sparkles */}
+        {/* Violet Storm sparkles */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Crimson Orchard petals falling down */}
+        {/* Violet Storm bubbles rising up */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in an Crimson Orchard frame */}
+        {/* 4-banner carousel in an Violet Storm frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,12 +185,12 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Crimson Orchard ticker: deep crimson band with soft type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#bef264]/80 bg-gradient-to-r from-[#451a03] via-[#b91c1c] to-[#451a03] py-3 shadow-[0_10px_30px_-12px_rgba(2, 6, 23, 0.5)] backdrop-blur">
+        {/* Violet Storm ticker: deep crimson band with soft type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#f0abfc]/80 bg-gradient-to-r from-[#1e1b4b] via-[#6d28d9] to-[#1e1b4b] py-3 shadow-[0_10px_30px_-12px_rgba(2, 6, 23, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fffbeb] drop-shadow-[0_1px_0_rgba(2, 6, 23, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f5f3ff] drop-shadow-[0_1px_0_rgba(2, 6, 23, 0.35)]">
                   {t} <span className="text-gold-300">✦</span>
                 </span>
               ))}
@@ -198,7 +198,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Crimson Orchard divider into the page */} 
+        {/* single Violet Storm divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Crimson Orchard divider into the page */} 
+      {/* single Violet Storm divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
