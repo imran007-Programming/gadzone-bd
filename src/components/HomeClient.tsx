@@ -184,7 +184,7 @@ export default function HomeClient() {
       ) : (
         <>
           <Hero onQuickView={handleQuickView} />
-          {/* Glacier Circuit Stage: post-hero sections ride on a clean-white stage over the pale sky page. */}
+          {/* Sunset Orchard Stage: post-hero sections ride on a clean-white stage over the warm cream page. */}
           <main className="relative z-10 mx-2.5 mt-10 rounded-[22px] bg-white shadow-[0_24px_48px_-20px_rgba(2, 6, 23, 0.28),0_0_70px_-18px_rgba(2, 6, 23, 0.25)] ring-1 ring-brand-600/25 sm:mx-5 lg:mx-auto lg:max-w-[86rem]">
           <CategoryGrid category={category} onCategoryChange={setCategory} />
           <FlashDeals products={flash} countdown={countdown} onQuickView={handleQuickView} onAddToCart={(id) => addToCart(id)} />
