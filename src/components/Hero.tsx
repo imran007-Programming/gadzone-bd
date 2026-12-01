@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Emerald Harbor: warm terracotta coral, deep teal and warm amber over a soft cream glow. Emerald Harbor glow, embers rising up.
+// Plum Orbit: violet orbs, rose embers and sky glints over a soft lavender glow. Plum Orbit glow, orbs falling down.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(5, 150, 105, 0.30)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(5, 150, 105, 0.30)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(217, 119, 6, 0.30)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(13, 148, 136, 0.28)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(124, 58, 237, 0.30)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(124, 58, 237, 0.30)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(225, 29, 72, 0.30)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(2, 132, 199, 0.28)" },
 ];
 
-// Emerald Harbor motes drifting down through the night.
+// Plum Orbit motes drifting down through the night.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#059669" },
-  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#059669" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#d97706" },
-  { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d97706" },
-  { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0d9488" },
-  { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#0d9488" },
-  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#059669" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#7c3aed" },
+  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#7c3aed" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#e11d48" },
+  { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#e11d48" },
+  { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0284c7" },
+  { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#0284c7" },
+  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#7c3aed" },
 ];
 
-// Emerald Harbor sparkles scattered through the warm coral glow.
+// Plum Orbit sparkles scattered through the violet glow.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -59,7 +59,7 @@ function StarDrop({ left, top, delay, dur, s, c }: (typeof FLAKES)[number]) {
           width: s,
           height: s,
           borderRadius: "9999px",
-          background: `radial-gradient(circle at 35% 30%, #d1fae5cc 0%, ${c}88 55%, ${c} 100%)`,
+          background: `radial-gradient(circle at 35% 30%, #ede9fecc 0%, ${c}88 55%, ${c} 100%)`,
           boxShadow: `0 0 12px 2px ${c}66`,
         }}
       />
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Emerald Harbor glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#d1fae5] via-[#fef3c7] to-[#a7f3d0]">
+      {/* Plum Orbit glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#ede9fe] via-[#ffe4e6] to-[#ddd6fe]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Emerald Harbor sparkles glowing around the teal orb */}
+            {/* Plum Orbit sparkles glowing around the violet orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#059669", "#0c1f1a", "#d97706", "#0d9488"];
+              const colors = ["#7c3aed", "#1e1b2e", "#e11d48", "#0284c7"];
               return (
                 <span
                   key={i}
@@ -185,12 +185,12 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Emerald Harbor ticker: deep teal band with coral type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#2dd4bf]/80 bg-gradient-to-r from-[#0c1f1a] via-[#047857] to-[#0c1f1a] py-3 shadow-[0_10px_30px_-12px_rgba(12, 31, 26, 0.5)] backdrop-blur">
+        {/* Plum Orbit ticker: deep violet band with rose type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#38bdf8]/80 bg-gradient-to-r from-[#1e1b2e] via-[#6d28d9] to-[#1e1b2e] py-3 shadow-[0_10px_30px_-12px_rgba(30, 27, 46, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#d1fae5] drop-shadow-[0_1px_0_rgba(12, 31, 26, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#ede9fe] drop-shadow-[0_1px_0_rgba(30, 27, 46, 0.35)]">
                   {t} <span className="text-gold-300">✦</span>
                 </span>
               ))}
