@@ -30,13 +30,13 @@ const ORBS = [
 
 // Ember Spice embers falling down through the warm glow.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#16a34a" },
-  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#16a34a" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#e11d48" },
+  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#e11d48" },
   { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f59e0b" },
   { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#f59e0b" },
   { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#b45309" },
   { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#b45309" },
-  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#16a34a" },
+  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#e11d48" },
 ];
 
 // Ember Spice sparkles scattered through the warm glow.
@@ -59,7 +59,7 @@ function StarDrop({ left, top, delay, dur, s, c }: (typeof FLAKES)[number]) {
           width: s,
           height: s,
           borderRadius: "9999px",
-          background: `radial-gradient(circle at 35% 30%, #f7fee7cc 0%, ${c}88 55%, ${c} 100%)`,
+          background: `radial-gradient(circle at 35% 30%, #fff1f2cc 0%, ${c}88 55%, ${c} 100%)`,
           boxShadow: `0 0 12px 2px ${c}66`,
         }}
       />
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Ember Spice glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#052e16] via-[#14532d] to-[#16a34a]">
+      <div className="relative bg-gradient-to-b from-[#2d0a14] via-[#4c0519] to-[#e11d48]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#16a34a", "#f59e0b", "#b45309", "#f59e0b"];
+              const colors = ["#e11d48", "#f59e0b", "#b45309", "#f59e0b"];
               return (
                 <span
                   key={i}
@@ -186,11 +186,11 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ember Spice ticker: deep burgundy band with soft type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fde68a]/80 bg-gradient-to-r from-[#14532d] via-[#16a34a] to-[#14532d] py-3 shadow-[0_10px_30px_-12px_rgba(42, 14, 2, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fde68a]/80 bg-gradient-to-r from-[#4c0519] via-[#e11d48] to-[#4c0519] py-3 shadow-[0_10px_30px_-12px_rgba(42, 14, 2, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f7fee7] drop-shadow-[0_1px_0_rgba(42, 14, 2, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff1f2] drop-shadow-[0_1px_0_rgba(42, 14, 2, 0.35)]">
                   {t} <span className="text-gold-300">✦</span>
                 </span>
               ))}
