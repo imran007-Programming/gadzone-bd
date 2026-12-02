@@ -30,13 +30,13 @@ const ORBS = [
 
 // Forest Canopy pollen rising up through the soft glow.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#16a34a" },
-  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#16a34a" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a3e635" },
-  { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a3e635" },
-  { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#65a30d" },
-  { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#65a30d" },
-  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#16a34a" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#ea580c" },
+  { left: "21%", top: "6%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ea580c" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fbbf24" },
+  { left: "53%", top: "8%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fbbf24" },
+  { left: "68%", top: "5%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#d97706" },
+  { left: "82%", top: "7%", delay: "-2s", dur: "12.2s", s: 14, c: "#d97706" },
+  { left: "93%", top: "4%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ea580c" },
 ];
 
 // Forest Canopy sparkles scattered through the soft glow.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Forest Canopy glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#14231a] via-[#14532d] to-[#16a34a]">
+      <div className="relative bg-gradient-to-b from-[#2a1c2a] via-[#7c2d12] to-[#ea580c]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#16a34a", "#a3e635", "#65a30d", "#a3e635"];
+              const colors = ["#ea580c", "#fbbf24", "#d97706", "#fbbf24"];
               return (
                 <span
                   key={i}
@@ -186,11 +186,11 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Forest Canopy ticker: deep pine band with soft type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#bef264]/80 bg-gradient-to-r from-[#14532d] via-[#16a34a] to-[#14532d] py-3 shadow-[0_10px_30px_-12px_rgba(20, 35, 26, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fcd34d]/80 bg-gradient-to-r from-[#7c2d12] via-[#ea580c] to-[#7c2d12] py-3 shadow-[0_10px_30px_-12px_rgba(20, 35, 26, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f0fdf4] drop-shadow-[0_1px_0_rgba(20, 35, 26, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff7ed] drop-shadow-[0_1px_0_rgba(20, 35, 26, 0.35)]">
                   {t} <span className="text-gold-300">✦</span>
                 </span>
               ))}
