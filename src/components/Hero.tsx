@@ -185,7 +185,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Mint Grove ticker: deep navy band with soft type */}
+        {/* Ember Market ticker: deep espresso band with warm type */}
         <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#d9f99d]/60 bg-gradient-to-r from-[#06281f] via-[#064e3b] to-[#06281f] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
