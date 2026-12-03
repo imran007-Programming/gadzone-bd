@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Ember Sunrise: tide orbs, cyan glints and sunny flashes over a cool glow. Ember Sunrise glow, orbs drifting up and down.
+// Glacier Frost: tide orbs, cyan glints and sunny flashes over a cool glow. Glacier Frost glow, orbs drifting up and down.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(234, 77, 18, 0.30)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(234, 77, 18, 0.30)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(225, 29, 72, 0.30)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(217, 119, 6, 0.28)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(2, 132, 199, 0.30)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(2, 132, 199, 0.30)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(139, 92, 246, 0.30)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(16, 185, 129, 0.28)" },
 ];
 
-// Ember Sunrise droplets falling through the cool glow.
+// Glacier Frost droplets falling through the cool glow.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#ea4d12" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ea4d12" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fcd34d" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fcd34d" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#f43f5e" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#f43f5e" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ea4d12" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#0284c7" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0284c7" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#7dd3fc" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#7dd3fc" },
+  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#a78bfa" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#a78bfa" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#0284c7" },
 ];
 
-// Ember Sunrise sparkles scattered through the cool glow.
+// Glacier Frost sparkles scattered through the cool glow.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -59,7 +59,7 @@ function StarDrop({ left, top, delay, dur, s, c }: (typeof FLAKES)[number]) {
           width: s,
           height: s,
           borderRadius: "9999px",
-          background: `radial-gradient(circle at 35% 30%, #fff8edcc 0%, ${c}88 55%, ${c} 100%)`,
+          background: `radial-gradient(circle at 35% 30%, #f0f9ffcc 0%, ${c}88 55%, ${c} 100%)`,
           boxShadow: `0 0 12px 2px ${c}66`,
         }}
       />
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Ember Sunrise glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#042f2e] via-[#9a2f0e] to-[#ea4d12]">
+      {/* Glacier Frost glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#0f172a] via-[#0369a1] to-[#0ea5e9]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Ember Sunrise haze sweeping the sheet */}
+        {/* Glacier Frost haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Ember Sunrise orb: a glowing tide disc ringed by a COUNTER-CLOCKWISE spin */}
+        {/* Glacier Frost orb: a glowing tide disc ringed by a COUNTER-CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(234, 77, 18, 0.35), inset 0 0 18px rgba(234, 77, 18, 0.35)",
+                  boxShadow: "0 0 28px 2px rgba(2, 132, 199, 0.35), inset 0 0 18px rgba(2, 132, 199, 0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
             {/* a layered glowing tide core: a layered glowing tide orb */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Ember Sunrise sparkles */}
+            {/* Glacier Frost sparkles */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Ember Sunrise sparkles glowing around the tide disc */}
+            {/* Glacier Frost sparkles glowing around the tide disc */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#ea4d12", "#fcd34d", "#f43f5e", "#fcd34d"];
+              const colors = ["#0284c7", "#7dd3fc", "#a78bfa", "#7dd3fc"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Ember Sunrise glow */}
+        {/* Glacier Frost glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Ember Sunrise sparkles */}
+        {/* Glacier Frost sparkles */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Ember Sunrise droplets falling downward */}
+        {/* Glacier Frost droplets falling downward */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in a Ember Sunrise frame */}
+        {/* 4-banner carousel in a Glacier Frost frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,12 +185,12 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Ember Sunrise ticker: deep navy band with soft type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fde68a]/60 bg-gradient-to-r from-[#042f2e] via-[#9a2f0e] to-[#042f2e] py-3 shadow-[0_10px_30px_-12px_rgba(28, 25, 23, 0.5)] backdrop-blur">
+        {/* Glacier Frost ticker: deep navy band with soft type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#bae6fd]/60 bg-gradient-to-r from-[#0f172a] via-[#075985] to-[#0f172a] py-3 shadow-[0_10px_30px_-12px_rgba(11, 18, 32, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff8ed] drop-shadow-[0_1px_0_rgba(28, 25, 23, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f0f9ff] drop-shadow-[0_1px_0_rgba(11, 18, 32, 0.35)]">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
@@ -198,7 +198,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Ember Sunrise divider into the page */} 
+        {/* single Glacier Frost divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Ember Sunrise divider into the page */} 
+      {/* single Glacier Frost divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
