@@ -30,13 +30,13 @@ const ORBS = [
 
 // Violet Ember drops falling through the cool ember.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#8b5cf6" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#8b5cf6" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f0abfc" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#f0abfc" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c026d3" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#c026d3" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#8b5cf6" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#3b82f6" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#3b82f6" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#5eead4" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#5eead4" },
+  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0d9488" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#0d9488" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#3b82f6" },
 ];
 
 // Violet Ember sparkles scattered through the cool glow.
@@ -59,7 +59,7 @@ function StarDrop({ left, top, delay, dur, s, c }: (typeof FLAKES)[number]) {
           width: s,
           height: s,
           borderRadius: "9999px",
-          background: `radial-gradient(circle at 35% 30%, #f5f3ffcc 0%, ${c}88 55%, ${c} 100%)`,
+          background: `radial-gradient(circle at 35% 30%, #eff6ffcc 0%, ${c}88 55%, ${c} 100%)`,
           boxShadow: `0 0 12px 2px ${c}66`,
         }}
       />
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Violet Ember glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#1e1b2e] via-[#4c1d95] to-[#7c3aed]">
+      <div className="relative bg-gradient-to-b from-[#0b1e3a] via-[#1e3a8a] to-[#2563eb]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#8b5cf6", "#f0abfc", "#fbbf24", "#e879f9"];
+              const colors = ["#3b82f6", "#5eead4", "#fb923c", "#2dd4bf"];
               return (
                 <span
                   key={i}
@@ -176,7 +176,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-500 to-popsky-600 p-2 shadow-[0_20px_40px_-18px_rgba(34, 26, 56, 0.4)] rounded-lg">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-500 to-popsky-600 p-2 shadow-[0_20px_40px_-18px_rgba(11, 30, 58, 0.4)] rounded-lg">
                 <div className="overflow-hidden rounded-md bg-paper ring-1 ring-brand-950/10">
                   <BannerCarousel />
                 </div>
@@ -186,11 +186,11 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Violet Ember ticker: deep espresso band with warm type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fde68a]/60 bg-gradient-to-r from-[#1e1b2e] via-[#4c1d95] to-[#1e1b2e] py-3 shadow-[0_10px_30px_-12px_rgba(34, 26, 56, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fed7aa]/60 bg-gradient-to-r from-[#0b1e3a] via-[#1e3a8a] to-[#0b1e3a] py-3 shadow-[0_10px_30px_-12px_rgba(11, 30, 58, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f5f3ff] drop-shadow-[0_1px_0_rgba(34, 26, 56, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#eff6ff] drop-shadow-[0_1px_0_rgba(11, 30, 58, 0.35)]">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
@@ -215,7 +215,7 @@ export default function Hero({ onQuickView }: HeroProps) {
               <div key={s.l} className="pop-lift relative overflow-hidden p-4 pb-3 pt-5 text-center">
                 <span className="relative block bg-gradient-to-br from-brand-600 via-gold-500 to-popsky-600 bg-clip-text text-2xl font-black tracking-wide text-transparent">{s.v}</span>
                 <span className="relative mt-1 block text-[10px] font-extrabold uppercase tracking-[0.18em] text-mute">{s.l}</span>
-                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-[2px] bg-gradient-to-r from-brand-500 via-gold-400 to-popsky-600 shadow-[0_6px_16px_-6px_rgba(34, 26, 56, 0.3)]" />
+                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-[2px] bg-gradient-to-r from-brand-500 via-gold-400 to-popsky-600 shadow-[0_6px_16px_-6px_rgba(11, 30, 58, 0.3)]" />
               </div>
             ))}
           </motion.div>
@@ -223,7 +223,7 @@ export default function Hero({ onQuickView }: HeroProps) {
 
         <div className="relative mt-12">
           <div className="mb-6">
-            <p className="inline-block rounded-md border border-brand-200 bg-white/80 px-4 py-1.5 text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_6px_16px_-6px_rgba(34, 26, 56, 0.3)] backdrop-blur">Handpicked for you</p>
+            <p className="inline-block rounded-md border border-brand-200 bg-white/80 px-4 py-1.5 text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_6px_16px_-6px_rgba(11, 30, 58, 0.3)] backdrop-blur">Handpicked for you</p>
             <h2 className="mt-3 text-3xl font-black tracking-tight text-ink">Featured <span className="relative bg-gradient-to-r from-brand-500 via-gold-500 to-popblue-800 bg-clip-text text-transparent">Picks<span aria-hidden className="absolute inset-x-0 -bottom-1 h-1 bg-gradient-to-r from-brand-500 to-gold-500 opacity-70" /></span></h2>
             <span className="zigzag mt-4 block w-44" aria-hidden />
           </div>
