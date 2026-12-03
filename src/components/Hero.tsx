@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Sapphire Coast glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#0f172a] via-[#1e40af] to-[#1d4ed8]">
+      <div className="relative bg-gradient-to-b from-[#1c1917] via-[#7c2d12] to-[#c2410c]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -176,7 +176,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-500 to-popsky-600 p-2 shadow-[0_20px_40px_-18px_rgba(15, 23, 42, 0.4)] rounded-lg">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-500 to-popsky-600 p-2 shadow-[0_20px_40px_-18px_rgba(28, 25, 23, 0.4)] rounded-lg">
                 <div className="overflow-hidden rounded-md bg-paper ring-1 ring-brand-950/10">
                   <BannerCarousel />
                 </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Sapphire Coast ticker: deep navy band with soft type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#93c5fd]/60 bg-gradient-to-r from-[#0f172a] via-[#1e40af] to-[#0f172a] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fcd34d]/60 bg-gradient-to-r from-[#1c1917] via-[#7c2d12] to-[#1c1917] py-3 shadow-[0_10px_30px_-12px_rgba(28, 25, 23, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
