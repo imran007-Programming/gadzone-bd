@@ -30,13 +30,13 @@ const ORBS = [
 
 // Glacier Tide snowflakes falling down through the crisp air.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#5eead4" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#67e8f9" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#93c5fd" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#2dd4bf" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#22d3ee" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#67e8f9" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#5eead4" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#fdba74" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fcd34d" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f9a8d4" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fb923c" },
+  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fbbf24" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#fcd34d" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fdba74" },
 ];
 
 // Glacier Tide sparkles scattered through the crisp air.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Glacier Tide glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#082f49] via-[#0f766e] to-[#0891b2]">
+      <div className="relative bg-gradient-to-b from-[#3b0764] via-[#c2410c] to-[#f59e0b]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#0d9488", "#0891b2", "#2dd4bf", "#2563eb"];
+              const colors = ["#ea580c", "#f59e0b", "#fb923c", "#9333ea"];
               return (
                 <span
                   key={i}
@@ -186,11 +186,11 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Glacier Tide ticker: deep espresso band with sand type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#99f6e4]/60 bg-gradient-to-r from-[#082f49] via-[#0f766e] to-[#082f49] py-3 shadow-[0_10px_30px_-12px_rgba(8, 47, 73, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fed7aa]/60 bg-gradient-to-r from-[#431407] via-[#9a3412] to-[#431407] py-3 shadow-[0_10px_30px_-12px_rgba(67, 20, 7, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#ecfeff] drop-shadow-[0_1px_0_rgba(8, 47, 73, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff7ed] drop-shadow-[0_1px_0_rgba(67, 20, 7, 0.35)]">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
