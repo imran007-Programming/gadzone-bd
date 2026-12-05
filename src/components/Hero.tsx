@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Glacier Signal glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#0f172a] via-[#312e81] to-[#0f172a]">
+      <div className="relative bg-gradient-to-b from-[#1c1917] via-[#7c2d12] to-[#1c1917]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -186,11 +186,11 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Glacier Signal ticker: deep plum band with warm cream type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#22d3ee]/60 bg-gradient-to-r from-[#0f172a] via-[#312e81] to-[#0f172a] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#22d3ee]/60 bg-gradient-to-r from-[#1c1917] via-[#7c2d12] to-[#1c1917] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f4f7ff] drop-shadow-[0_1px_0_rgba(15, 23, 42, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff7ed] drop-shadow-[0_1px_0_rgba(15, 23, 42, 0.35)]">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
