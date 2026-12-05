@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Mango Grove: mango sun leaves rising, coral glints and cyan flashes over the night air.
+// Glacier Circuit: mango sun leaves rising, coral glints and cyan flashes over the night air.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(34, 127, 56, 0.28)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(245, 158, 11, 0.30)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(87, 185, 104, 0.28)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251, 146, 60, 0.28)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(8, 145, 178, 0.28)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(14, 165, 233, 0.30)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(103, 232, 249, 0.28)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(29, 78, 216, 0.28)" },
 ];
 
-// Mango Grove leaves rising up through the night air.
+// Glacier Circuit leaves rising up through the night air.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#227f38" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#f59e0b" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#227f38" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#57b968" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fde68a" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#227f38" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#f59e0b" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#0891b2" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0ea5e9" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0891b2" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#22d3ee" },
+  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#bae6fd" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#0891b2" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#0ea5e9" },
 ];
 
-// Mango Grove leaves scattered through the night air.
+// Glacier Circuit leaves scattered through the night air.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Mango Grove glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fdf8ec] via-[#fef6d8] to-[#fdf8ec]">
+      {/* Glacier Circuit glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#f2f8fb] via-[#e0f2fe] to-[#f2f8fb]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Mango Grove haze sweeping the sheet */}
+        {/* Glacier Circuit haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Mango Grove disc: a glowing mango sun disc ringed by a CLOCKWISE spin */}
+        {/* Glacier Circuit disc: a glowing mango sun disc ringed by a CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(34, 127, 56, 0.35), inset 0 0 18px rgba(34, 127, 56, 0.35)",
+                  boxShadow: "0 0 28px 2px rgba(8, 145, 178, 0.35), inset 0 0 18px rgba(8, 145, 178, 0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
             {/* a layered glowing mango sun disc */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Mango Grove fireflies */}
+            {/* Glacier Circuit fireflies */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Mango Grove fireflies glowing around the mango sun disc */}
+            {/* Glacier Circuit fireflies glowing around the mango sun disc */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#227f38", "#f59e0b", "#227f38", "#57b968"];
+              const colors = ["#0891b2", "#0ea5e9", "#0891b2", "#22d3ee"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Mango Grove glow */}
+        {/* Glacier Circuit glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Mango Grove fireflies */}
+        {/* Glacier Circuit fireflies */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Mango Grove leaves rising up */}
+        {/* Glacier Circuit leaves rising up */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in an Mango Grove frame */}
+        {/* 4-banner carousel in an Glacier Circuit frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,12 +185,12 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Mango Grove ticker: deep navy band with warm type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#f59e0b]/60 bg-gradient-to-r from-[#fffdf4] via-[#fde68a]/50 to-[#fffdf4] py-3 shadow-[0_10px_30px_-12px_rgba(30, 43, 26, 0.25)] backdrop-blur">
+        {/* Glacier Circuit ticker: deep navy band with warm type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#22d3ee]/60 bg-gradient-to-r from-[#071a26] via-[#0e7490] to-[#071a26] py-3 shadow-[0_10px_30px_-12px_rgba(7, 26, 38, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#1e2b1a]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-white">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
@@ -198,7 +198,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Mango Grove divider into the page */} 
+        {/* single Glacier Circuit divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Mango Grove divider into the page */} 
+      {/* single Glacier Circuit divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
