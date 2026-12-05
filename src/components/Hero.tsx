@@ -20,7 +20,7 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Mint Lagoon: drifting bubbles, cyan glints and cool flashes over the lagoon water.
+// Glacier Mint: drifting bubbles, cyan glints and cool flashes over the lagoon water.
 const ORBS = [
   { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(16, 185, 129, 0.30)" },
   { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(20, 184, 166, 0.30)" },
@@ -28,18 +28,18 @@ const ORBS = [
   { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(20, 184, 166, 0.28)" },
 ];
 
-// Mint Lagoon bubbles drifting down through the cool lagoon water.
+// Glacier Mint bubbles drifting down through the cool lagoon water.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#f43f5e" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#c2410c" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f43f5e" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#e11d48" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#0d9488" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0ea5e9" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0d9488" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#4f46e5" },
   { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#99f6e4" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#f43f5e" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fbbf24" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#0d9488" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#67e8f9" },
 ];
 
-// Mint Lagoon sparkles scattered through the cool lagoon water.
+// Glacier Mint sparkles scattered through the cool lagoon water.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Mint Lagoon glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#4c0519] via-[#9f1239] to-[#4c0519]">
+      {/* Glacier Mint glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#042f2e] via-[#0f766e] to-[#042f2e]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Mint Lagoon haze sweeping the sheet */}
+        {/* Glacier Mint haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Mint Lagoon disc: a glowing glacier disc ringed by a CLOCKWISE spin */}
+        {/* Glacier Mint disc: a glowing glacier disc ringed by a CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -107,7 +107,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             ))}
             {/* a layered glowing glacier disc */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Mint Lagoon sparkles */}
+            {/* Glacier Mint sparkles */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Mint Lagoon sparkles glowing around the grove disc */}
+            {/* Glacier Mint sparkles glowing around the grove disc */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#f43f5e", "#c2410c", "#f43f5e", "#e11d48"];
+              const colors = ["#0d9488", "#0ea5e9", "#0d9488", "#4f46e5"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Mint Lagoon glow */}
+        {/* Glacier Mint glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Mint Lagoon sparkles */}
+        {/* Glacier Mint sparkles */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Mint Lagoon bubbles drifting down */}
+        {/* Glacier Mint bubbles drifting down */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in a Mint Lagoon frame */}
+        {/* 4-banner carousel in a Glacier Mint frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,12 +185,12 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Mint Lagoon ticker: deep pine band with frost type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fbbf24]/60 bg-gradient-to-r from-[#4c0519] via-[#9f1239] to-[#4c0519] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
+        {/* Glacier Mint ticker: deep pine band with frost type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#67e8f9]/60 bg-gradient-to-r from-[#042f2e] via-[#0f766e] to-[#042f2e] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff7ed] drop-shadow-[0_1px_0_rgba(15, 23, 42, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#ecfeff] drop-shadow-[0_1px_0_rgba(15, 23, 42, 0.35)]">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
@@ -198,7 +198,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Mint Lagoon divider into the page */} 
+        {/* single Glacier Mint divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Mint Lagoon divider into the page */} 
+      {/* single Glacier Mint divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
