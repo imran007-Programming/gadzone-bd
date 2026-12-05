@@ -30,13 +30,13 @@ const ORBS = [
 
 // Mint Lagoon bubbles drifting down through the cool lagoon water.
 const FLAKES = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#14b8a6" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0891b2" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#14b8a6" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#0d9488" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#f43f5e" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#c2410c" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f43f5e" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#e11d48" },
   { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#99f6e4" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#14b8a6" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#34d399" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#f43f5e" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fbbf24" },
 ];
 
 // Mint Lagoon sparkles scattered through the cool lagoon water.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Mint Lagoon glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#042f2e] via-[#0f766e] to-[#042f2e]">
+      <div className="relative bg-gradient-to-b from-[#4c0519] via-[#9f1239] to-[#4c0519]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#14b8a6", "#0891b2", "#14b8a6", "#0d9488"];
+              const colors = ["#f43f5e", "#c2410c", "#f43f5e", "#e11d48"];
               return (
                 <span
                   key={i}
@@ -186,11 +186,11 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Mint Lagoon ticker: deep pine band with frost type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#34d399]/60 bg-gradient-to-r from-[#042f2e] via-[#0f766e] to-[#042f2e] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fbbf24]/60 bg-gradient-to-r from-[#4c0519] via-[#9f1239] to-[#4c0519] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
-                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#f0fdfa] drop-shadow-[0_1px_0_rgba(15, 23, 42, 0.35)]">
+                <span key={i} className="flex items-center gap-8 whitespace-nowrap text-sm font-black uppercase tracking-[0.22em] text-[#fff7ed] drop-shadow-[0_1px_0_rgba(15, 23, 42, 0.35)]">
                   {t} <span className="text-popsky-300">✦</span>
                 </span>
               ))}
