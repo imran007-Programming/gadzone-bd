@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Sunset Sorbet: squares falling, coral glints and rose flashes over the cool paper.
+// Citrus Grove: squares falling, coral glints and rose flashes over the cool paper.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(255, 107, 74, 0.28)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(249, 115, 22, 0.30)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(251, 146, 60, 0.28)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(255, 163, 140, 0.28)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(132, 204, 22, 0.28)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(234, 179, 8, 0.30)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(250, 204, 21, 0.28)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(190, 242, 100, 0.28)" },
 ];
 
-// Sunset Sorbet squares falling through the cool air.
+// Citrus Grove squares falling through the cool air.
 const EMBERS = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#ff6b4a" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fb923c" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#ffa54d" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#f97316" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#f04e2e" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#f04e2e" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ff7a5c" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#84cc16" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#facc15" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fde047" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#eab308" },
+  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#65a30d" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#65a30d" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#a3e635" },
 ];
 
-// Sunset Sorbet squares scattered through the cool air.
+// Citrus Grove squares scattered through the cool air.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Sunset Sorbet glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fff3ef] via-[#ffe4da] to-[#fff3ef]">
+      {/* Citrus Grove glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#f7fee7] via-[#ecfccb] to-[#f7fee7]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Sunset Sorbet haze sweeping the sheet */}
+        {/* Citrus Grove haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Sunset Sorbet disc: a glowing volt orb ringed by a COUNTER-CLOCKWISE spin */}
+        {/* Citrus Grove disc: a glowing volt orb ringed by a COUNTER-CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(240, 78, 46, 0.35), inset 0 0 18px rgba(240, 78, 46, 0.35)",
+                  boxShadow: "0 0 28px 2px rgba(101, 163, 13, 0.35), inset 0 0 18px rgba(101, 163, 13, 0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
             {/* a layered glowing volt orb */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Sunset Sorbet squares */}
+            {/* Citrus Grove squares */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Sunset Sorbet squares glowing around the volt orb */}
+            {/* Citrus Grove squares glowing around the volt orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#ff6b4a", "#fb923c", "#f97316", "#ff7a5c"];
+              const colors = ["#84cc16", "#facc15", "#eab308", "#a3e635"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Sunset Sorbet glow */}
+        {/* Citrus Grove glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Sunset Sorbet squares */}
+        {/* Citrus Grove squares */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Sunset Sorbet squares falling down */}
+        {/* Citrus Grove squares falling down */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {EMBERS.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in an Sunset Sorbet frame */}
+        {/* 4-banner carousel in an Citrus Grove frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,8 +185,8 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Sunset Sorbet ticker: deep ink band with lime type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#ff6b4a]/60 bg-gradient-to-r from-[#3d1f2b] via-[#7a2418] to-[#3d1f2b] py-3 shadow-[0_10px_30px_-12px_rgba(15, 21, 48, 0.25)] backdrop-blur">
+        {/* Citrus Grove ticker: deep ink band with lime type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#84cc16]/60 bg-gradient-to-r from-[#14261a] via-[#365314] to-[#14261a] py-3 shadow-[0_10px_30px_-12px_rgba(15, 21, 48, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -198,7 +198,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Sunset Sorbet divider into the page */} 
+        {/* single Citrus Grove divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Sunset Sorbet divider into the page */} 
+      {/* single Citrus Grove divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
