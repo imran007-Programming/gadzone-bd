@@ -30,13 +30,13 @@ const ORBS = [
 
 // Ember Bazaar embers rising through the warm air.
 const EMBERS = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#ea580c" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#e11d48" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f97316" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#facc15" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#f97316" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#fbbf24" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#e11d48" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#7c3aed" },
+  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0284c7" },
+  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#8b5cf6" },
+  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#38bdf8" },
+  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#8b5cf6" },
+  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#0ea5e9" },
+  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#0284c7" },
 ];
 
 // Ember Bazaar sparks scattered through the warm air.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Ember Bazaar glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fffbeb] via-[#ffedd5] to-[#fffbeb]">
+      <div className="relative bg-gradient-to-b from-[#f5f3ff] via-[#e0e7ff] to-[#f5f3ff]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#fbbf24", "#f97316", "#e11d48", "#facc15"];
+              const colors = ["#38bdf8", "#8b5cf6", "#0284c7", "#67e8f9"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ember Bazaar ticker: deep cocoa band with marigold type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fbbf24]/60 bg-gradient-to-r from-[#431407] via-[#c2410c] to-[#431407] py-3 shadow-[0_10px_30px_-12px_rgba(28, 25, 23, 0.25)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#38bdf8]/60 bg-gradient-to-r from-[#1e1b4b] via-[#6d28d9] to-[#1e1b4b] py-3 shadow-[0_10px_30px_-12px_rgba(30, 27, 75, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
