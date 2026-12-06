@@ -30,7 +30,7 @@ const ORBS = [
 
 // Glacier Lagoon snowflakes falling through the cold air.
 const EMBERS = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#0d9488" },
+  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#ea580c" },
   { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#06b6d4" },
   { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0284c7" },
   { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#0f766e" },
@@ -176,7 +176,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-500 to-popblue-600 p-2 shadow-[0_20px_40px_-18px_rgba(8, 47, 73, 0.4)] rounded-lg">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-500 to-popblue-600 p-2 shadow-[0_20px_40px_-18px_rgba(67, 20, 7, 0.4)] rounded-lg">
                 <div className="overflow-hidden rounded-2xl bg-paper ring-1 ring-brand-950/10">
                   <BannerCarousel />
                 </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Glacier Lagoon ticker: deep ink band with lime type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#0d9488]/60 bg-gradient-to-r from-[#083344] via-[#155e75] to-[#083344] py-3 shadow-[0_10px_30px_-12px_rgba(8, 47, 73, 0.25)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#ea580c]/60 bg-gradient-to-r from-[#431407] via-[#9a3412] to-[#431407] py-3 shadow-[0_10px_30px_-12px_rgba(67, 20, 7, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -215,7 +215,7 @@ export default function Hero({ onQuickView }: HeroProps) {
               <div key={s.l} className="pop-lift relative overflow-hidden p-4 pb-3 pt-5 text-center">
                 <span className="relative block bg-gradient-to-br from-brand-600 via-gold-500 to-popblue-600 bg-clip-text text-2xl font-black tracking-wide text-transparent">{s.v}</span>
                 <span className="relative mt-1 block text-[10px] font-extrabold uppercase tracking-[0.18em] text-mute">{s.l}</span>
-                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-[2px] bg-gradient-to-r from-brand-500 via-gold-400 to-popblue-600 shadow-[0_6px_16px_-6px_rgba(8, 47, 73, 0.3)]" />
+                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-[2px] bg-gradient-to-r from-brand-500 via-gold-400 to-popblue-600 shadow-[0_6px_16px_-6px_rgba(67, 20, 7, 0.3)]" />
               </div>
             ))}
           </motion.div>
@@ -223,7 +223,7 @@ export default function Hero({ onQuickView }: HeroProps) {
 
         <div className="relative mt-12">
           <div className="mb-6">
-            <p className="inline-block rounded-full border border-brand-200 bg-white/80 px-4 py-1.5 text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_6px_16px_-6px_rgba(8, 47, 73, 0.3)] backdrop-blur">Handpicked for you</p>
+            <p className="inline-block rounded-full border border-brand-200 bg-white/80 px-4 py-1.5 text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_6px_16px_-6px_rgba(67, 20, 7, 0.3)] backdrop-blur">Handpicked for you</p>
             <h2 className="mt-3 text-3xl font-black tracking-tight text-ink">Featured <span className="relative bg-gradient-to-r from-brand-500 via-gold-500 to-popblue-800 bg-clip-text text-transparent">Picks<span aria-hidden className="absolute inset-x-0 -bottom-1 h-1 bg-gradient-to-r from-brand-500 to-gold-500 opacity-70" /></span></h2>
             <span className="zigzag mt-4 block w-44" aria-hidden />
           </div>
