@@ -132,7 +132,7 @@ export default function AdminPage() {
             </div>
             {session?.user && (
               <>
-                <Link href="/dashboard" className="hidden shrink-0 rounded-full px-3 py-2 text-sm font-bold text-[#0f172a] hover:bg-[#fffbeb] sm:block">My Dashboard</Link>
+                <Link href="/dashboard" className="hidden shrink-0 rounded-full px-3 py-2 text-sm font-bold text-[#0f172a] hover:bg-gold-50 sm:block">My Dashboard</Link>
                 {session.user.image ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={session.user.image} alt="" className="h-10 w-10 shrink-0 rounded-full object-cover ring-2 ring-brand-200" />
@@ -156,7 +156,7 @@ export default function AdminPage() {
               callbackUrl="/admin"
             />
           ) : !isAdmin ? (
-            <div className="mx-auto max-w-md rounded-lg bg-white p-8 text-center shadow-sm ring-1 ring-[#f59e0b]">
+            <div className="mx-auto max-w-md rounded-lg bg-white p-8 text-center shadow-sm ring-1 ring-brand-200">
               <p className="text-4xl" aria-hidden="true">🔒</p>
               <h1 className="mt-2 text-2xl font-black text-[#0f172a]">Access denied — admin only</h1>
               <p className="mt-2 text-sm text-[#0f172a]">You are signed in as {session.user.email}, but this account does not have admin access.</p>
@@ -185,7 +185,7 @@ export default function AdminPage() {
                     <div className="lg:col-span-3">
                       <WeeklyChart orders={orders} />
                     </div>
-                    <section className="rounded-lg bg-white p-5 shadow-sm ring-1 ring-[#f59e0b] lg:col-span-2">
+                    <section className="rounded-lg bg-white p-5 shadow-sm ring-1 ring-brand-200 lg:col-span-2">
                       <div className="flex items-center justify-between">
                         <h3 className="font-black text-[#0f172a]">Low-stock products</h3>
                         <button onClick={() => setTab("products")} className="text-sm font-bold text-brand-700 hover:text-brand-700">View all →</button>
@@ -217,7 +217,7 @@ export default function AdminPage() {
                     ) : (
                       <div className="space-y-3">
                         {recentOrders.map((o) => (
-                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-lg bg-white p-4 shadow-sm ring-1 ring-[#f59e0b]">
+                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-lg bg-white p-4 shadow-sm ring-1 ring-brand-200">
                             <div className="min-w-0">
                               <p className="font-black text-[#0f172a]">{o.id}</p>
                               <p className="truncate text-sm text-[#0f172a]">{o.name} · {o.email}</p>
@@ -242,7 +242,7 @@ export default function AdminPage() {
                       <p className="mt-1 text-sm text-[#0f172a]">{filteredOrders.length} order{filteredOrders.length === 1 ? "" : "s"} shown</p>
                     </div>
                     {(orderSearch.trim() || statusFilter !== "All") && (
-                      <button onClick={() => { setOrderSearch(""); setStatusFilter("All"); }} className="rounded-full bg-white px-4 py-2 text-sm font-bold text-[#0f172a] ring-1 ring-[#f59e0b] hover:bg-[#fffbeb]">Clear filters ✕</button>
+                      <button onClick={() => { setOrderSearch(""); setStatusFilter("All"); }} className="rounded-full bg-white px-4 py-2 text-sm font-bold text-[#0f172a] ring-1 ring-brand-200 hover:bg-gold-50">Clear filters ✕</button>
                     )}
                   </div>
 
@@ -305,7 +305,7 @@ export default function AdminPage() {
                   ) : (
                     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                       {filteredProducts.map((p) => (
-                        <article key={p.id} className="overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-[#f59e0b] transition hover:shadow-md">
+                        <article key={p.id} className="overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img src={p.img} alt={p.name} loading="lazy" className="h-40 w-full object-cover" />
                           <div className="p-4">
@@ -337,7 +337,7 @@ export default function AdminPage() {
                   ) : (
                     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                       {customers.map((c) => (
-                        <article key={c.email} className="rounded-lg bg-white p-5 shadow-sm ring-1 ring-[#f59e0b]">
+                        <article key={c.email} className="rounded-lg bg-white p-5 shadow-sm ring-1 ring-brand-200">
                           <div className="flex items-center gap-3">
                             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-500 text-base font-black text-white">
                               {initials(c.name, c.email)}
