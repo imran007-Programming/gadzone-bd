@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Glacier Mint: snowflakes drifting downward, mint glints and lime flashes over the icy paper.
+// Ember Dusk: embers drifting upward, amber glints and plum flashes over the warm paper.
 const ORBS = [
   { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(5, 150, 105, 0.28)" },
   { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(163, 230, 53, 0.30)" },
   { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(2, 132, 199, 0.28)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(110, 231, 183, 0.28)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(253, 186, 116, 0.28)" },
 ];
 
-// Glacier Mint flakes falling through the cool air.
+// Ember Dusk embers rising through the warm air.
 const EMBERS = [
-  { left: "8%", top: "4%", delay: "0s", dur: "11.2s", s: 12, c: "#059669" },
-  { left: "21%", top: "8%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#65a30d" },
-  { left: "36%", top: "2%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0284c7" },
-  { left: "53%", top: "10%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a3e635" },
-  { left: "68%", top: "6%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#047857" },
-  { left: "82%", top: "12%", delay: "-2s", dur: "12.2s", s: 14, c: "#38bdf8" },
-  { left: "93%", top: "5%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#064e3b" },
+  { left: "8%", top: "88%", delay: "0s", dur: "11.2s", s: 12, c: "#ea580c" },
+  { left: "21%", top: "84%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#d97706" },
+  { left: "36%", top: "90%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a21caf" },
+  { left: "53%", top: "82%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#f59e0b" },
+  { left: "68%", top: "86%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c2410c" },
+  { left: "82%", top: "80%", delay: "-2s", dur: "12.2s", s: 14, c: "#fbbf24" },
+  { left: "93%", top: "87%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#7c2d12" },
 ];
 
-// Glacier Mint sparks scattered through the cool air.
+// Ember Dusk sparks scattered through the warm air.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Glacier Mint glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#f2fbf7] via-[#d1fae5] to-[#f2fbf7]">
+      {/* Ember Dusk glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#fdf6ec] via-[#ffedd5] to-[#fdf6ec]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Glacier Mint haze sweeping the sheet */}
+        {/* Ember Dusk haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Glacier Mint disc: a glowing glacier orb ringed by a COUNTER-CLOCKWISE spin */}
+        {/* Ember Dusk disc: a glowing ember orb ringed by a CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -107,7 +107,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             ))}
             {/* a layered glowing frost orb */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Glacier Mint sparks */}
+            {/* Ember Dusk sparks */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Glacier Mint sparks glowing around the glacier orb */}
+            {/* Ember Dusk sparks glowing around the ember orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#059669", "#a3e635", "#0284c7", "#65a30d"];
+              const colors = ["#ea580c", "#f59e0b", "#a21caf", "#d97706"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Glacier Mint glow */}
+        {/* Ember Dusk glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Glacier Mint sparks */}
+        {/* Ember Dusk sparks */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Glacier Mint flakes falling down */}
+        {/* Ember Dusk embers rising up */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {EMBERS.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in a cool Glacier Mint frame */}
+        {/* 4-banner carousel in a warm Ember Dusk frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,8 +185,8 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Glacier Mint ticker: deep pine band with mint type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#a3e635]/60 bg-gradient-to-r from-[#022c22] via-[#065f46] to-[#022c22] py-3 shadow-[0_10px_30px_-12px_rgba(2, 44, 34, 0.25)] backdrop-blur">
+        {/* Ember Dusk ticker: deep ember band with warm type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#f59e0b]/60 bg-gradient-to-r from-[#431407] via-[#7c2d12] to-[#431407] py-3 shadow-[0_10px_30px_-12px_rgba(67, 20, 7, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -198,11 +198,11 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Glacier Mint divider into the page */} 
+        {/* single Ember Dusk divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
-      {/* Stats + featured picks under the glacier glow */}
+      {/* Stats + featured picks under the ember glow */}
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-24 pt-10 md:pb-28">
         <motion.div variants={container} initial="hidden" animate="show" {...anim}>
           <motion.div variants={item} className="grid grid-cols-2 gap-6 sm:grid-cols-4">
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Glacier Mint divider into the page */} 
+      {/* single Ember Dusk divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
