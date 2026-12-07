@@ -23,7 +23,7 @@ export default function SectionHeader({ accent, rest, subtitle, showViewAll = tr
           {subtitle && <p className="mt-2.5 text-[15px] leading-relaxed text-mute">{subtitle}</p>}
           <span aria-hidden className="mt-3 flex items-center gap-2">
             <span className="inline-block h-2.5 w-2.5 rounded-full bg-brand-500" />
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-poporange-800" />
+            <span className="inline-block h-2.5 w-2.5 rounded-full bg-popblue-800" />
             <span className="inline-block h-2.5 w-2.5 rounded-full bg-gold-500" />
             <span className="zigzag ml-1 w-40" />
           </span>
