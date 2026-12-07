@@ -18,7 +18,7 @@ export default function BottomNav({ cartCount, onCartOpen, onMenuOpen, onAccount
     { label: "Help", icon: "💬", onClick: onHelpOpen },
   ];
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-[#bbf7d0] bg-white/95 shadow-[0_-8px_24px_rgba(12, 43, 29, 0.35)] backdrop-blur md:hidden">
+    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-[#bbf7d0] bg-white/95 shadow-[0_-8px_24px_rgba(46, 16, 6, 0.35)] backdrop-blur md:hidden">
       <div className="grid grid-cols-4 pb-[env(safe-area-inset-bottom)]">
         {items.map((item) => (
           <motion.button
