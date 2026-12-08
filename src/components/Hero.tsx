@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Velvet Grape: glowing violet orbs, fuchsia flares and lime glints over pale lilac.
+// Coral Ember: glowing coral orbs, amber flares and teal glints over warm cream.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(124, 58, 237, 0.28)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(192, 38, 211, 0.26)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(109, 40, 217, 0.28)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(163, 230, 53, 0.30)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(234, 88, 12, 0.28)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(245, 158, 11, 0.26)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(194, 65, 12, 0.28)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(20, 184, 166, 0.30)" },
 ];
 
-// Velvet Grape snowflakes drifting downward in the cold air.
+// Coral Ember embers rising upward in the warm air.
 const POLLEN = [
-  { left: "8%", top: "72%", delay: "0s", dur: "11.2s", s: 12, c: "#7c3aed" },
-  { left: "21%", top: "82%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#7c3aed" },
-  { left: "36%", top: "66%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#c026d3" },
-  { left: "53%", top: "78%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#7c3aed" },
-  { left: "68%", top: "70%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#a3e635" },
-  { left: "82%", top: "84%", delay: "-2s", dur: "12.2s", s: 14, c: "#c026d3" },
-  { left: "93%", top: "74%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#6d28d9" },
+  { left: "8%", top: "72%", delay: "0s", dur: "11.2s", s: 12, c: "#ea580c" },
+  { left: "21%", top: "82%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ea580c" },
+  { left: "36%", top: "66%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f59e0b" },
+  { left: "53%", top: "78%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#ea580c" },
+  { left: "68%", top: "70%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#14b8a6" },
+  { left: "82%", top: "84%", delay: "-2s", dur: "12.2s", s: 14, c: "#f59e0b" },
+  { left: "93%", top: "74%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#c2410c" },
 ];
 
-// Velvet Grape glints scattered through the cool air.
+// Coral Ember glints scattered through the cool air.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Velvet Grape glow over the stage */}
+      {/* Coral Ember glow over the stage */}
       <div className="relative bg-gradient-to-b from-[#faf5ff] via-[#ede9fe] to-[#faf5ff]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
 
-        {/* Velvet Grape haze sweeping the sheet */}
+        {/* Coral Ember haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Velvet Grape disc: a glowing grape core ringed by a COUNTER-CLOCKWISE spin */}
+        {/* Coral Ember disc: a glowing ember core ringed by a CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -100,20 +100,20 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(124, 58, 237, 0.35), inset 0 0 18px rgba(124, 58, 237, 0.35)",
+                  boxShadow: "0 0 28px 2px rgba(234, 88, 12, 0.35), inset 0 0 18px rgba(234, 88, 12, 0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
-            {/* a layered glowing grape orb */}
+            {/* a layered glowing ember orb */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Velvet Grape glints */}
+            {/* Coral Ember glints */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
               ))}
             </div>
-            {/* grape rays */}
+            {/* ember rays */}
             {[0, 1, 2].map((b) => (
               <span
                 key={b}
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Velvet Grape glints glowing around the grape orb */}
+            {/* Coral Ember glints glowing around the ember orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#7c3aed", "#c026d3", "#a3e635", "#e879f9"];
+              const colors = ["#ea580c", "#f59e0b", "#14b8a6", "#fbbf24"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Velvet Grape glow */}
+        {/* Coral Ember glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Velvet Grape glints */}
+        {/* Coral Ember glints */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Velvet Grape grapes falling downward */}
+        {/* Coral Ember embers rising upward */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {POLLEN.map((r, i) => (
             <StarDrop key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in a fresh Velvet Grape frame */}
+        {/* 4-banner carousel in a fresh Coral Ember frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
@@ -185,8 +185,8 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Velvet Grape ticker: deep slate-navy band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#e879f9]/60 bg-gradient-to-r from-[#2e1065] via-[#6d28d9] to-[#2e1065] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.25)] backdrop-blur">
+        {/* Coral Ember ticker: deep ember band with white type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fbbf24]/60 bg-gradient-to-r from-[#431407] via-[#ea580c] to-[#431407] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -198,11 +198,11 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Velvet Grape divider into the page */} 
+        {/* single Coral Ember divider into the page */} 
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
-      {/* Stats + featured picks under the grape glow */}
+      {/* Stats + featured picks under the ember glow */}
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-24 pt-10 md:pb-28">
         <motion.div variants={container} initial="hidden" animate="show" {...anim}>
           <motion.div variants={item} className="grid grid-cols-2 gap-6 sm:grid-cols-4">
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Velvet Grape divider into the page */} 
+      {/* single Coral Ember divider into the page */} 
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
