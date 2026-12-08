@@ -22,21 +22,21 @@ const item: Variants = {
 
 // Ember Spice: glowing ember orbs, warm flares and amber sparks over golden cream.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(194, 65, 12, 0.28)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(245, 158, 11, 0.26)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(251, 146, 60, 0.28)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(28, 25, 23, 0.30)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(15, 118, 110, 0.28)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(20, 184, 166, 0.26)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(45, 212, 191, 0.28)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(4, 47, 46, 0.30)" },
 ];
 
 // Ember Spice flakes rising upward through the warm dusk air.
 const POLLEN = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#fb923c" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fb923c" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f59e0b" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fb923c" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c2410c" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#f59e0b" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#f59e0b" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#2dd4bf" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#2dd4bf" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#14b8a6" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#2dd4bf" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0f766e" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#14b8a6" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#14b8a6" },
 ];
 
 // Ember Spice sparks scattered through the warm dusk air.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Ember Spice glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fffbeb] via-[#fde68a] to-[#fffbeb]">
+      <div className="relative bg-gradient-to-b from-[#f0fdfa] via-[#a7f3d0] to-[#f0fdfa]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/15" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(194, 65, 12, 0.35), inset 0 0 18px rgba(194, 65, 12, 0.35)",
+                  boxShadow: "0 0 28px 2px rgba(15, 118, 110, 0.35), inset 0 0 18px rgba(15, 118, 110, 0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#f59e0b", "#fb923c", "#c2410c", "#fcd34d"];
+              const colors = ["#14b8a6", "#2dd4bf", "#0f766e", "#5eead4"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ember Spice ticker: deep plum band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#fcd34d]/60 bg-gradient-to-r from-[#1c1917] via-[#9a3412] to-[#1c1917] py-3 shadow-[0_10px_30px_-12px_rgba(2, 6, 23, 0.25)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-[#5eead4]/60 bg-gradient-to-r from-[#042f2e] via-[#115e59] to-[#042f2e] py-3 shadow-[0_10px_30px_-12px_rgba(2, 6, 23, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
