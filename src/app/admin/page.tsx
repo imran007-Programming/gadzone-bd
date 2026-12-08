@@ -117,7 +117,7 @@ export default function AdminPage() {
       />
 
       <div className="min-w-0 flex-1">
-        <header className="sticky top-0 z-20 border-b border-[#ffedd5] bg-white/90 backdrop-blur lg:static">
+        <header className="sticky top-0 z-20 border-b border-[#d8f1ea] bg-white/90 backdrop-blur lg:static">
           <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
             <Link href="/" className="flex shrink-0 items-center gap-2 lg:hidden">
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500 text-xl font-black text-white">G</span>
@@ -253,7 +253,7 @@ export default function AdminPage() {
                       value={orderSearch}
                       onChange={(e) => setOrderSearch(e.target.value)}
                       placeholder="Search by order id, name or email…"
-                      className="w-full rounded-full border border-[#ffedd5] bg-white py-2.5 pr-3 pl-9 text-sm outline-none focus:border-brand-400"
+                      className="w-full rounded-full border border-[#d8f1ea] bg-white py-2.5 pr-3 pl-9 text-sm outline-none focus:border-brand-400"
                     />
                   </label>
 
@@ -296,7 +296,7 @@ export default function AdminPage() {
                       value={productSearch}
                       onChange={(e) => setProductSearch(e.target.value)}
                       placeholder="Search by product name or category…"
-                      className="w-full rounded-full border border-[#ffedd5] bg-white py-2.5 pr-3 pl-9 text-sm outline-none focus:border-brand-400"
+                      className="w-full rounded-full border border-[#d8f1ea] bg-white py-2.5 pr-3 pl-9 text-sm outline-none focus:border-brand-400"
                     />
                   </label>
 
@@ -347,7 +347,7 @@ export default function AdminPage() {
                               <p className="truncate text-sm text-[#0f172a]">{c.email}</p>
                             </div>
                           </div>
-                          <div className="mt-4 flex items-center justify-between border-t border-[#ffedd5] pt-3 text-sm">
+                          <div className="mt-4 flex items-center justify-between border-t border-[#d8f1ea] pt-3 text-sm">
                             <span className="font-semibold text-[#0f172a]">{c.orders} order{c.orders === 1 ? "" : "s"}</span>
                             <span className="font-black text-brand-700">{tk(c.spent)}</span>
                           </div>
