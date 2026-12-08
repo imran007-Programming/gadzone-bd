@@ -24,7 +24,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
       whileHover={undefined}
       className="pop-lift group relative flex h-full flex-col overflow-hidden bg-paper"
     >
-      {/* Ember light rising from the card's bottom edge */}
+      {/* Lagoon light washing in from the card's left edge */}
       <div aria-hidden className="pointer-events-none absolute inset-x-10 top-0 h-24 bg-gradient-to-b from-brand-200/60 via-gold-200/40 to-transparent blur-sm" />
       <div className="relative p-3">
         <div className="relative cursor-pointer overflow-hidden rounded-lg ring-2 ring-brand-300/60" onClick={() => onQuickView(p)}>
