@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_20px_40px_-18px_rgba(69, 26, 3, 0.4)] rounded-[10px]">
-                <div className="overflow-hidden rounded-[10px] bg-paper ring-1 ring-brand-950/10">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_20px_40px_-18px_rgba(69, 26, 3, 0.4)] rounded-3xl">
+                <div className="overflow-hidden rounded-3xl bg-paper ring-1 ring-brand-950/10">
                   <BannerCarousel />
                 </div>
               </div>
