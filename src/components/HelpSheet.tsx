@@ -32,7 +32,7 @@ export default function HelpSheet({ open, onClose, onViewAllFaq }: HelpSheetProp
             animate={{ y: 0, opacity: 1 }}
             exit={reduce ? { opacity: 0 } : { y: "100%" }}
             transition={{ type: "tween", duration: 0.28, ease: "easeOut" }}
-            className="max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-[#b0e4d6] bg-white p-5 shadow-2xl sm:p-6"
+            className="max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-[#ecd9b8] bg-white p-5 shadow-2xl sm:p-6"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mx-auto mb-4 h-1.5 w-12 rounded-full bg-white" />
@@ -42,7 +42,7 @@ export default function HelpSheet({ open, onClose, onViewAllFaq }: HelpSheetProp
             </div>
             <div className="mt-4 space-y-3">
               {QUICK_FAQS.map((f) => (
-                <div key={f.q} className="rounded-3xl border border-[#b0e4d6] bg-white p-4 shadow-sm">
+                <div key={f.q} className="rounded-3xl border border-[#ecd9b8] bg-white p-4 shadow-sm">
                   <p className="font-bold text-ink">{f.q}</p>
                   <p className="mt-1 text-sm text-ink">{f.a}</p>
                 </div>
@@ -54,7 +54,7 @@ export default function HelpSheet({ open, onClose, onViewAllFaq }: HelpSheetProp
             </div>
             <button
               onClick={onViewAllFaq}
-              className="mt-4 w-full rounded-2xl bg-gradient-to-r from-brand-600 to-brand-800 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(112, 26, 117, 0.35)] transition hover:brightness-110 active:scale-[0.99]"
+              className="mt-4 w-full rounded-2xl bg-gradient-to-r from-brand-600 to-brand-800 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(146, 37, 63, 0.35)] transition hover:brightness-110 active:scale-[0.99]"
             >
               View all FAQs
             </button>
