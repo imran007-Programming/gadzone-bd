@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Glacier Cobalt Lab: lab orbs, violet haze and coral glints over lab-blue paper.
+// Emerald Circuit Board: circuit orbs, sky haze and coral glints over mint graph paper.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(59, 95, 224, 0.30)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(6, 182, 212, 0.24)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(219, 39, 119, 0.24)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(143, 171, 255, 0.32)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(5, 150, 105, 0.30)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(14, 165, 233, 0.24)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(225, 29, 72, 0.24)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(163, 230, 53, 0.32)" },
 ];
 
-// Glacier Cobalt Lab sparks rising through the cross-hatched lab.
+// Emerald Circuit Board sparks rising through the graph-paper board.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#1e38a3" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0891b2" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#be185d" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#0891b2" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0891b2" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#3b5fe0" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#dbe6ff" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#065f46" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0284c7" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#be123c" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#0284c7" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0284c7" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#059669" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#d1fae5" },
 ];
 
-// Glacier Cobalt Lab sparks scattered through the lab air.
+// Emerald Circuit Board sparks scattered through the circuit air.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Glacier Cobalt Lab glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#dbe6ff] via-[#e9f0fd] to-[#cffafe]">
+      {/* Emerald Circuit Board glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#d1fae5] via-[#ecfdf5] to-[#e0f2fe]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
 
-        {/* Glacier Cobalt Lab haze sweeping the sheet */}
+        {/* Emerald Circuit Board haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Glacier Cobalt Lab disc: a lab orb ringed by a COUNTER-CLOCKWISE spin */}
+        {/* Emerald Circuit Board disc: a circuit orb ringed by a COUNTER-CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(59, 95, 224, 0.34), inset 0 0 18px rgba(59, 95, 224, 0.34)",
+                  boxShadow: "0 0 28px 2px rgba(5, 150, 105, 0.34), inset 0 0 18px rgba(5, 150, 105, 0.34)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
-            {/* a layered lab orb */}
+            {/* a layered circuit orb */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Glacier Cobalt Lab glints */}
+            {/* Emerald Circuit Board glints */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Glacier Cobalt Lab glints around the lab orb */}
+            {/* Emerald Circuit Board glints around the circuit orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#1e38a3", "#0891b2", "#be185d", "#3b5fe0"];
+              const colors = ["#065f46", "#0284c7", "#be123c", "#059669"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Glacier Cobalt Lab glow */}
+        {/* Emerald Circuit Board glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Glacier Cobalt Lab glints */}
+        {/* Emerald Circuit Board glints */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,14 +165,14 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Glacier Cobalt Lab sparks falling downward */}
+        {/* Emerald Circuit Board sparks falling downward */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <FlakeFall key={i} {...r} />
           ))}
         </div>
 
-        {/* 4-banner carousel in a fresh Glacier Cobalt Lab frame */}
+        {/* 4-banner carousel in a fresh Emerald Circuit Board frame */}
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2.5">
@@ -185,8 +185,8 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Glacier Cobalt Lab ticker: deep-navy band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-brand-300/70 bg-gradient-to-r from-[#380d18] via-[#1e38a3] to-[#380d18] py-3 shadow-[0_10px_30px_-12px_rgba(6, 37, 24, 0.35)] backdrop-blur">
+        {/* Emerald Circuit Board ticker: deep-navy band with white type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-brand-300/70 bg-gradient-to-r from-[#380d18] via-[#065f46] to-[#380d18] py-3 shadow-[0_10px_30px_-12px_rgba(6, 37, 24, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -198,7 +198,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* single Glacier Cobalt Lab divider into the page */}
+        {/* single Emerald Circuit Board divider into the page */}
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
@@ -253,7 +253,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
       </div>
 
-      {/* single Glacier Cobalt Lab divider into the page */}
+      {/* single Emerald Circuit Board divider into the page */}
       <div aria-hidden className="zigzag absolute bottom-0 left-0 w-full opacity-90" />
     </section>
   );
