@@ -86,7 +86,7 @@ export default function DashboardPage() {
 
       <div className="min-w-0 flex-1">
         {/* Top header */}
-        <header className="sticky top-0 z-20 border-b border-[#e0e7ff] bg-white/90 backdrop-blur lg:static">
+        <header className="sticky top-0 z-20 border-b border-[#ffedd5] bg-white/90 backdrop-blur lg:static">
           <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
             <Link href="/" className="flex shrink-0 items-center gap-2 lg:hidden">
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500 text-xl font-black text-white">G</span>
@@ -105,7 +105,7 @@ export default function DashboardPage() {
                     value={search}
                     onChange={(e) => handleSearch(e.target.value)}
                     placeholder="Search orders by id or item…"
-                    className="w-full rounded-full border border-[#e0e7ff] bg-white py-2 pr-3 pl-9 text-sm outline-none focus:border-brand-400 focus:bg-white"
+                    className="w-full rounded-full border border-[#ffedd5] bg-white py-2 pr-3 pl-9 text-sm outline-none focus:border-brand-400 focus:bg-white"
                   />
                 </label>
                 <Link href="/" className="relative shrink-0 rounded-full bg-white px-4 py-2 text-sm font-bold text-[#0f172a] transition hover:bg-[#0f172a]">
@@ -132,7 +132,7 @@ export default function DashboardPage() {
                   value={search}
                   onChange={(e) => handleSearch(e.target.value)}
                   placeholder="Search orders by id or item…"
-                  className="w-full rounded-full border border-[#e0e7ff] bg-white py-2 pr-3 pl-9 text-sm outline-none focus:border-brand-400 focus:bg-white"
+                  className="w-full rounded-full border border-[#ffedd5] bg-white py-2 pr-3 pl-9 text-sm outline-none focus:border-brand-400 focus:bg-white"
                 />
               </label>
             </div>
