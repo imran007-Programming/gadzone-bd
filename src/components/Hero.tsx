@@ -30,12 +30,12 @@ const ORBS = [
 
 // Glacier Terminal sparks rising through the drafting grid.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#0891b2" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#65a30d" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#7c3aed" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#65a30d" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#65a30d" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#22d3ee" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#c2410c" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#d97706" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0f766e" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d97706" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#d97706" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fb923c" },
   { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#cffafe" },
 ];
 
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Glacier Terminal glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#e0f7fa] via-[#ecfeff] to-[#eef6f8]">
+      <div className="relative bg-gradient-to-b from-[#ffedd5] via-[#fff7ed] to-[#fdf3e7]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#0891b2", "#65a30d", "#7c3aed", "#22d3ee"];
+              const colors = ["#c2410c", "#d97706", "#0f766e", "#fb923c"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Glacier Terminal ticker: deep-sea band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-brand-300/70 bg-gradient-to-r from-[#083344] via-[#0e7490] to-[#083344] py-3 shadow-[0_10px_30px_-12px_rgba(8, 51, 68, 0.25)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-brand-300/70 bg-gradient-to-r from-[#431407] via-[#9a3412] to-[#431407] py-3 shadow-[0_10px_30px_-12px_rgba(67, 20, 7, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
