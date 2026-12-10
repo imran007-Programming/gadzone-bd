@@ -18,20 +18,20 @@ export default function SectionHeader({ accent, rest, subtitle, showViewAll = tr
             <span className="starburst pop-bob relative inline-flex h-10 w-10 shrink-0 items-center justify-center" aria-hidden>
               <span className="text-sm font-black">★</span>
             </span>
-            <span><span className="bg-gradient-to-r from-brand-500 to-brand-700 bg-clip-text text-transparent">{accent}</span> {rest}</span>
+            <span><span className="bg-gradient-to-r from-brand-600 to-popblue-700 bg-clip-text text-transparent">{accent}</span> {rest}</span>
           </h2>
           {subtitle && <p className="mt-2.5 text-[15px] leading-relaxed text-mute">{subtitle}</p>}
           <span aria-hidden className="mt-3 flex items-center gap-2">
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-brand-500" />
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-popblue-800" />
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-gold-500" />
+            <span className="inline-block h-2.5 w-2.5 rotate-45 rounded-[1px] bg-brand-600" />
+            <span className="inline-block h-2.5 w-2.5 rotate-45 rounded-[1px] bg-popblue-700" />
+            <span className="inline-block h-2.5 w-2.5 rotate-45 rounded-[1px] bg-gold-500" />
             <span className="zigzag ml-1 w-40" />
           </span>
         </div>
         {showViewAll && (
           <button
             onClick={() => document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" })}
-            className="rounded-2xl border-2 border-brand-800 bg-brand-600 px-6 py-2.5 text-sm font-black text-white shadow-[0_12px_28px_-10px_rgba(112, 26, 117, 0.55)] transition hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-[0_18px_32px_-10px_rgba(112, 26, 117, 0.6)] active:translate-y-0"
+            className="rounded-[4px] border-2 border-brand-900 bg-brand-700 px-6 py-2.5 text-sm font-black text-white shadow-[0_12px_28px_-10px_rgba(112, 26, 117, 0.55)] transition hover:-translate-y-0.5 hover:bg-popblue-700 hover:shadow-[0_18px_32px_-10px_rgba(112, 26, 117, 0.6)] active:translate-y-0"
           >
             All Products →
           </button>
