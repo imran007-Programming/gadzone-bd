@@ -1,83 +1,81 @@
 @import "tailwindcss";
 
 @theme {
-  /* Cobalt Circuit: an original direction —
-     frost-blue paper, midnight ink, cobalt
-     brand, magenta accent and an electric
-     lime counterweight. Cards are CIRCUIT
-     CARDS: near-square 10px corners, a 2px
-     midnight border, a lime-to-magenta bar
-     down the LEFT edge, and a hard offset
-     shadow — on hover the card steps UP-LEFT
-     and the shadow grows like a raised tile.
-     Sparks fall DOWNWARD, the core turns
-     COUNTERCLOCKWISE, the ticker runs
-     LEFTWARD, headlines are uppercase 900
-     with a lime highlighter swipe, and
-     dividers are sharp chevrons. */
+  /* Kiln & Lagoon: an original direction —
+     warm sand paper, cocoa ink, terracotta
+     brand, lagoon-teal accent and a
+     sunflower-amber counterweight. Cards are
+     KILN CARDS: generous 26px corners, a
+     hairline sand border, a terracotta-to-
+     teal bar across the TOP edge, and a soft
+     diffuse shadow — on hover the card floats
+     straight UP. Sparks RISE, the core turns
+     CLOCKWISE, the ticker runs RIGHTWARD,
+     headlines are sentence-case with a wavy
+     amber underline, and dividers are dots. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 
-  /* brand = cobalt scale */
-  --color-brand-50: #eef3ff;
-  --color-brand-100: #dbe6fe;
-  --color-brand-200: #bfd3fe;
-  --color-brand-300: #93b4fd;
-  --color-brand-400: #608cfb;
-  --color-brand-500: #3b62f6;
-  --color-brand-600: #2540eb;
-  --color-brand-700: #1d31d8;
-  --color-brand-800: #1e2aaf;
-  --color-brand-900: #1e2a8a;
-  --color-brand-950: #141a52;
-  --color-brand: #2540eb;
-  --color-brand-dark: #1d31d8;
-  --color-brand-deep: #141a52;
+  /* brand = terracotta scale */
+  --color-brand-50: #fff5ee;
+  --color-brand-100: #ffe8d6;
+  --color-brand-200: #fed0ae;
+  --color-brand-300: #fdaa7a;
+  --color-brand-400: #fb7f45;
+  --color-brand-500: #f25c1d;
+  --color-brand-600: #e04a0f;
+  --color-brand-700: #ba3a0d;
+  --color-brand-800: #94300f;
+  --color-brand-900: #782a10;
+  --color-brand-950: #411306;
+  --color-brand: #e04a0f;
+  --color-brand-dark: #ba3a0d;
+  --color-brand-deep: #3b1d0e;
 
-  /* gold = magenta scale (name kept for legacy class refs) */
-  --color-gold-50: #fdf0fa;
-  --color-gold-100: #fbe0f5;
-  --color-gold-200: #f7c2ec;
-  --color-gold-300: #f194dd;
-  --color-gold-400: #e85cc8;
-  --color-gold-500: #d934b0;
-  --color-gold-600: #c0269a;
-  --color-gold-700: #a21c7e;
-  --color-gold-800: #861a68;
-  --color-gold-900: #701a57;
-  --color-gold-950: #43072f;
-  --color-gold: #c0269a;
-  --color-gold-deep: #861a68;
-  --color-gold-soft: #fbe0f5;
+  /* gold = lagoon teal scale (name kept for legacy class refs) */
+  --color-gold-50: #effaf7;
+  --color-gold-100: #d7f2e9;
+  --color-gold-200: #b2e4d6;
+  --color-gold-300: #7fd0bc;
+  --color-gold-400: #46b49c;
+  --color-gold-500: #27967f;
+  --color-gold-600: #177a67;
+  --color-gold-700: #136253;
+  --color-gold-800: #114f44;
+  --color-gold-900: #0f423a;
+  --color-gold-950: #052521;
+  --color-gold: #177a67;
+  --color-gold-deep: #114f44;
+  --color-gold-soft: #d7f2e9;
 
-  /* popblue = electric lime scale (name kept for legacy class refs) */
-  --color-popblue-50: #f7fee7;
-  --color-popblue-100: #ecfccb;
-  --color-popblue-200: #d9f99d;
-  --color-popblue-300: #bef264;
-  --color-popblue-400: #a3e635;
-  --color-popblue-500: #84cc16;
-  --color-popblue-600: #65a30d;
-  --color-popblue-700: #4d7c0f;
-  --color-popblue-800: #3f6212;
-  --color-popblue-900: #365314;
-  --color-popblue-950: #1a2e05;
-  --color-popblue: #65a30d;
-  --color-popblue-deep: #1a2e05;
-  --color-popblue-soft: #ecfccb;
+  /* popblue = sunflower amber scale (name kept for legacy class refs) */
+  --color-popblue-50: #fffbeb;
+  --color-popblue-100: #fef3c7;
+  --color-popblue-200: #fde68a;
+  --color-popblue-300: #fcd34d;
+  --color-popblue-400: #fbbf24;
+  --color-popblue-500: #f59e0b;
+  --color-popblue-600: #d97706;
+  --color-popblue-700: #b45309;
+  --color-popblue-800: #92400e;
+  --color-popblue-900: #78350f;
+  --color-popblue-950: #451a03;
+  --color-popblue: #d97706;
+  --color-popblue-deep: #451a03;
+  --color-popblue-soft: #fef3c7;
 
-  /* popsky = slate neutral scale (name kept for legacy class refs) */
-  --color-popsky-50: #f4f7fc;
-  --color-popsky-100: #e8eef7;
-  --color-popsky-200: #d3deee;
-  --color-popsky-300: #b0c2dc;
-  --color-popsky-400: #87a0c2;
-  --color-popsky-500: #6882a8;
-  --color-popsky-600: #536a8d;
-  --color-popsky-700: #445673;
-  --color-popsky-800: #3a4960;
-  --color-popsky-900: #323f51;
-  --color-popsky-950: #1e2735;
+  /* popsky = warm stone scale (name kept for legacy class refs) */
+  --color-popsky-50: #faf7f2;
+  --color-popsky-100: #f3ede3;
+  --color-popsky-200: #e6dac7;
+  --color-popsky-300: #d3bfa3;
+  --color-popsky-400: #ba9c7d;
+  --color-popsky-500: #a0805f;
+  --color-popsky-600: #86684d;
+  --color-popsky-700: #6d5540;
+  --color-popsky-800: #5a4636;
+  --color-popsky-900: #4b3a2e;
+  --color-popsky-950: #2a1f16;
 
   /* poprose = rose scale (kept for discount/danger semantics) */
   --color-poprose-200: #fecdd3;
@@ -88,11 +86,11 @@
   --color-poprose-700: #be123c;
   --color-poprose-800: #9f1239;
 
-  --color-ink: #0b1226;
-  --color-paper: #eaf0fa;
-  --color-mute: #5b6b84;
-  --color-card: #ffffff;
-  --color-deep: #141a52;
+  --color-ink: #2b1a10;
+  --color-paper: #faf1e3;
+  --color-mute: #7a6350;
+  --color-card: #fffdf9;
+  --color-deep: #3b1d0e;
 }
 
 html { scroll-behavior: smooth; }
@@ -106,227 +104,226 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #eaf0fa;
+  background-color: #faf1e3;
   background-image:
-    radial-gradient(ellipse 50% 30% at 6% 2%, rgba(59, 98, 246, 0.18) 0%, rgba(59, 98, 246, 0) 70%),
-    radial-gradient(ellipse 44% 30% at 96% 96%, rgba(192, 38, 154, 0.13) 0%, rgba(192, 38, 154, 0) 70%),
-    radial-gradient(ellipse 36% 22% at 88% 8%, rgba(163, 230, 53, 0.20) 0%, rgba(163, 230, 53, 0) 70%),
-    linear-gradient(180deg, rgba(234, 240, 250, 0.97) 0%, rgba(219, 230, 254, 0.55) 45%, rgba(251, 224, 245, 0.45) 88%);
-  color: #0b1226;
+    radial-gradient(ellipse 52% 32% at 4% 0%, rgba(242, 92, 29, 0.16) 0%, rgba(242, 92, 29, 0) 70%),
+    radial-gradient(ellipse 46% 30% at 98% 98%, rgba(23, 122, 103, 0.14) 0%, rgba(23, 122, 103, 0) 70%),
+    radial-gradient(ellipse 38% 24% at 90% 6%, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 70%),
+    linear-gradient(180deg, rgba(250, 241, 227, 0.97) 0%, rgba(255, 232, 214, 0.55) 45%, rgba(215, 242, 233, 0.45) 88%);
+  color: #2b1a10;
 }
-::selection { background: #bef264; color: #1a2e05; }
+::selection { background: #fcd34d; color: #451a03; }
 ::-webkit-scrollbar { width: 10px; height: 8px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #2540eb, #c0269a); border-radius: 2px; border: 2px solid #eaf0fa; }
-::-webkit-scrollbar-track { background: #dbe6fe; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #e04a0f, #177a67); border-radius: 999px; border: 2px solid #faf1e3; }
+::-webkit-scrollbar-track { background: #ffe8d6; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-/* Cobalt Circuit type: section headlines in
-   uppercase 900, wide tracking, with a lime
-   highlighter swipe behind the accent word. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; letter-spacing: 0.01em; line-height: 1.04; text-transform: uppercase; text-wrap: balance; }
-h3 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: 0.005em; line-height: 1.14; text-transform: none; text-wrap: balance; }
-h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #141a52; display: inline-block; padding: 0 0.14em; border-radius: 3px; background: linear-gradient(100deg, #d9f99d, #a3e635); box-shadow: 3px 3px 0 #2540eb; transform: rotate(-1deg); text-decoration: none; }
+/* Kiln & Lagoon type: sentence-case headlines,
+   tight tracking, with a wavy amber underline
+   beneath the accent word. */
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; line-height: 1.08; text-transform: none; text-wrap: balance; }
+h3 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: -0.01em; line-height: 1.16; text-transform: none; text-wrap: balance; }
+h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #136253; display: inline-block; padding: 0 0.05em; border-radius: 0; background: none; box-shadow: none; transform: none; text-decoration: underline wavy #f59e0b 3px; text-underline-offset: 6px; }
 
-/* Cobalt Circuit current: sparks fall
-   DOWNWARD and fade, drifting left. */
+/* Kiln & Lagoon current: embers RISE upward
+   and fade, drifting right. */
 @keyframes flake-fall {
-  0% { transform: translate3d(6vw, -8vh, 0) scale(0.7) rotate(0deg); opacity: 0; }
+  0% { transform: translate3d(-6vw, 8vh, 0) scale(0.7) rotate(0deg); opacity: 0; }
   15% { opacity: 0.95; }
   30% { opacity: 0.6; }
-  50% { transform: translate3d(-2vw, 0, 0) scale(1) rotate(-180deg); opacity: 1; }
+  50% { transform: translate3d(2vw, 0, 0) scale(1) rotate(180deg); opacity: 1; }
   70% { opacity: 0.65; }
-  100% { transform: translate3d(-12vw, 8vh, 0) scale(0.7) rotate(-360deg); opacity: 0; }
+  100% { transform: translate3d(12vw, -8vh, 0) scale(0.7) rotate(360deg); opacity: 0; }
 }
-.pop-fall { animation: flake-fall 24s linear infinite; }
+.pop-fall { animation: flake-fall 26s linear infinite; }
 
-/* Cobalt Circuit sway: a brisk diagonal drift. */
-.pop-drift { animation: flake-sway 16s ease-in-out infinite; }
+/* Kiln & Lagoon sway: a slow, lazy drift. */
+.pop-drift { animation: flake-sway 20s ease-in-out infinite; }
 @keyframes flake-sway {
-  0%, 100% { transform: translate(10px, 4px) rotate(2deg) scale(1); opacity: 0.7; }
-  50% { transform: translate(-10px, -4px) rotate(-2deg) scale(1.04); opacity: 1; }
+  0%, 100% { transform: translate(-8px, -6px) rotate(-1.5deg) scale(1); opacity: 0.75; }
+  50% { transform: translate(8px, 6px) rotate(1.5deg) scale(1.03); opacity: 1; }
 }
 
-/* Cobalt Circuit bob: a quick up-and-down float. */
+/* Kiln & Lagoon bob: a gentle buoyant float. */
 @keyframes flake-float {
-  0%, 100% { transform: translateY(-7px) rotate(2deg) scale(1); }
-  50% { transform: translateY(7px) rotate(-2deg) scale(1.02); }
+  0%, 100% { transform: translateY(6px) rotate(-1.5deg) scale(1); }
+  50% { transform: translateY(-6px) rotate(1.5deg) scale(1.02); }
 }
-.pop-bob { animation: flake-float 5.5s ease-in-out infinite; }
+.pop-bob { animation: flake-float 7s ease-in-out infinite; }
 
-/* Cobalt Circuit spin: a COUNTERCLOCKWISE turn. */
+/* Kiln & Lagoon spin: a slow CLOCKWISE turn. */
 @keyframes flake-turn {
-  from { transform: rotate(360deg); }
-  to { transform: rotate(0deg); }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
-.pop-spin { animation: flake-turn 42s linear infinite; }
+.pop-spin { animation: flake-turn 56s linear infinite; }
 
-/* Cobalt Circuit glint: a lime sparkle —
-   flaring bright, then dimming gently. */
+/* Kiln & Lagoon glint: a warm ember pulse. */
 @keyframes flake-blink {
-  0%, 100% { opacity: 0.5; transform: scale(0.9) rotate(-4deg); }
-  40% { opacity: 1; transform: scale(1.2) rotate(4deg); }
-  60% { opacity: 0.7; transform: scale(1.02); }
-  80% { opacity: 1; transform: scale(1.14); }
+  0%, 100% { opacity: 0.55; transform: scale(0.92) rotate(3deg); }
+  40% { opacity: 1; transform: scale(1.16) rotate(-3deg); }
+  60% { opacity: 0.75; transform: scale(1.02); }
+  80% { opacity: 1; transform: scale(1.1); }
 }
-.pop-twinkle { animation: flake-blink 2.6s ease-in-out infinite; }
+.pop-twinkle { animation: flake-blink 3.4s ease-in-out infinite; }
 
-/* Cobalt Circuit ticker: a LEFTWARD marquee. */
+/* Kiln & Lagoon ticker: a RIGHTWARD marquee. */
 @keyframes flake-ticker {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
 }
-.pop-ticker { animation: flake-ticker 30s linear infinite; }
+.pop-ticker { animation: flake-ticker 36s linear infinite; }
 
-/* Cobalt Circuit stripes: diagonal circuit
-   traces in cobalt and lime on frost. */
+/* Kiln & Lagoon stripes: scattered clay dots
+   in terracotta and teal on sand. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(45deg, rgba(37, 64, 235, 0.45) 0 2px, transparent 2px 12px), repeating-linear-gradient(-45deg, rgba(101, 163, 13, 0.45) 0 2px, transparent 2px 12px);
-  background-size: 24px 24px, 24px 24px;
-  background-position: 0 0, 12px 12px;
+  background-image: radial-gradient(circle, rgba(224, 74, 15, 0.5) 2px, transparent 2.5px), radial-gradient(circle, rgba(23, 122, 103, 0.5) 2px, transparent 2.5px);
+  background-size: 22px 22px, 22px 22px;
+  background-position: 0 0, 11px 11px;
   background-repeat: repeat;
-  border-radius: 3px;
+  border-radius: 999px;
   opacity: 0.9;
 }
 
-/* Cobalt Circuit card: a CIRCUIT CARD in
-   white, near-square 10px corners, a 2px
-   midnight border, a lime-to-magenta bar
-   down the LEFT edge, and a hard offset
-   shadow — on hover it steps up-left. */
+/* Kiln & Lagoon card: a KILN CARD in warm
+   white, generous 26px corners, a hairline
+   sand border, a terracotta-to-teal bar
+   across the TOP edge, and a soft diffuse
+   shadow — on hover it floats straight up. */
 .pop-lift {
   position: relative;
-  border: 2px solid #0b1226;
+  border: 1px solid #ecd9c2;
   outline: none;
   outline-offset: 0;
-  box-shadow: 6px 6px 0 rgba(20, 26, 82, 0.9);
-  background: #ffffff;
-  border-radius: 10px;
-  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  box-shadow: 0 18px 40px -18px rgba(120, 53, 15, 0.35);
+  background: #fffdf9;
+  border-radius: 26px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
   overflow: hidden;
 }
 .pop-lift::before {
   content: "";
   position: absolute;
   left: 0;
+  right: 0;
   top: 0;
-  bottom: 0;
-  width: 6px;
-  background: linear-gradient(180deg, #a3e635, #2540eb 55%, #c0269a);
-  border-radius: 10px 0 0 10px;
+  height: 5px;
+  background: linear-gradient(90deg, #f25c1d, #fbbf24 52%, #177a67);
+  border-radius: 26px 26px 0 0;
   z-index: 1;
 }
 .pop-lift:hover {
-  transform: translate(-3px, -3px);
-  border-color: #2540eb;
-  box-shadow: 10px 10px 0 rgba(20, 26, 82, 0.9), 14px 14px 0 rgba(163, 230, 53, 0.55);
+  transform: translateY(-6px);
+  border-color: #fdaa7a;
+  box-shadow: 0 30px 56px -20px rgba(120, 53, 15, 0.45), 0 0 0 4px rgba(251, 191, 36, 0.22);
 }
 
-/* Cobalt Circuit glass: shared by modals and
-   drawers — a frost glass pane with square
-   10px corners, a midnight border and a
-   hard offset shadow. */
+/* Kiln & Lagoon glass: shared by modals and
+   drawers — a warm sand glass pane with
+   24px corners and a soft shadow. */
 .pop-glass {
-  background: rgba(244, 248, 255, 0.95);
-  backdrop-filter: blur(18px) saturate(1.15);
-  -webkit-backdrop-filter: blur(18px) saturate(1.15);
-  border: 2px solid #0b1226;
-  border-radius: 10px;
-  box-shadow: 8px 8px 0 rgba(20, 26, 82, 0.85);
+  background: rgba(255, 250, 240, 0.95);
+  backdrop-filter: blur(18px) saturate(1.1);
+  -webkit-backdrop-filter: blur(18px) saturate(1.1);
+  border: 1px solid #ecd9c2;
+  border-radius: 24px;
+  box-shadow: 0 28px 60px -24px rgba(120, 53, 15, 0.45);
 }
 
-/* Cobalt Circuit seal: a magenta seal —
-   white type on magenta, tilted counter-
-   clockwise, squared corners, hard shadow. */
+/* Kiln & Lagoon seal: a lagoon-teal disc —
+   white type on teal, tilted clockwise,
+   fully round, with a dashed amber ring. */
 .starburst {
-  background: linear-gradient(135deg, #e85cc8, #c0269a 55%, #861a68);
+  background: linear-gradient(135deg, #46b49c, #177a67 55%, #114f44);
   color: #ffffff;
   text-shadow: none;
   clip-path: none;
-  border-radius: 6px;
-  border: 2px solid #0b1226;
+  border-radius: 999px;
+  border: 2px dashed #fcd34d;
   outline: none;
-  box-shadow: 3px 3px 0 rgba(20, 26, 82, 0.9);
+  box-shadow: 0 14px 28px -12px rgba(17, 79, 68, 0.6);
   padding-left: 14px;
   padding-right: 14px;
-  transform: rotate(-3deg);
+  transform: rotate(6deg);
 }
 
-/* Cobalt Circuit texture: a fine blueprint
-   grid — cobalt and magenta lines on frost. */
+/* Kiln & Lagoon texture: a fine dot grid —
+   terracotta and teal pinpricks on sand. */
 .halftone {
-  background-image: linear-gradient(rgba(37, 64, 235, 0.14) 1px, transparent 1px), linear-gradient(90deg, rgba(192, 38, 154, 0.12) 1px, transparent 1px);
-  background-size: 22px 22px, 22px 22px;
-  background-position: 0 0, 0 0;
+  background-image: radial-gradient(circle, rgba(224, 74, 15, 0.18) 1.5px, transparent 2px), radial-gradient(circle, rgba(23, 122, 103, 0.16) 1.5px, transparent 2px);
+  background-size: 24px 24px, 24px 24px;
+  background-position: 0 0, 12px 12px;
 }
 
-/* Cobalt Circuit rule: a sharp chevron
-   edge, cobalt to lime to magenta. */
+/* Kiln & Lagoon rule: a row of clay beads,
+   terracotta to amber to teal. */
 .zigzag {
   height: 10px;
   border: none;
   border-top: none;
-  background-image: linear-gradient(135deg, #2540eb 25%, transparent 25%), linear-gradient(225deg, #a3e635 25%, transparent 25%), linear-gradient(90deg, #2540eb, #a3e635 50%, #c0269a);
-  background-size: 16px 10px, 16px 10px, 100% 3px;
-  background-position: 0 0, 8px 0, 0 7px;
-  background-repeat: repeat-x, repeat-x, no-repeat;
+  background-image: radial-gradient(circle at 5px 5px, #e04a0f 3.5px, transparent 4px), radial-gradient(circle at 5px 5px, #f59e0b 3.5px, transparent 4px), radial-gradient(circle at 5px 5px, #177a67 3.5px, transparent 4px);
+  background-size: 36px 10px, 36px 10px, 36px 10px;
+  background-position: 0 0, 12px 0, 24px 0;
+  background-repeat: repeat-x, repeat-x, repeat-x;
   opacity: 1;
   padding-bottom: 0;
-  border-radius: 0;
+  border-radius: 999px;
 }
 
-/* Cobalt Circuit band: a midnight band with
-   a lime bottom edge and square corners. */
+/* Kiln & Lagoon band: a sunset gradient band
+   with a rounded lower edge. */
 .bazaar-awning {
-  background: linear-gradient(90deg, #141a52, #0b1226 50%, #141a52);
+  background: linear-gradient(90deg, #ba3a0d, #f25c1d 38%, #fbbf24 62%, #177a67);
   opacity: 1;
-  box-shadow: 0 10px 0 -4px rgba(163, 230, 53, 0.7);
+  box-shadow: 0 8px 20px -8px rgba(186, 58, 13, 0.55);
   border: none;
-  border-bottom: 4px solid #a3e635;
-  border-radius: 0;
+  border-bottom: none;
+  border-radius: 0 0 999px 999px;
 }
 
-/* Cobalt Circuit glow: a frost glow with a magenta rim. */
+/* Kiln & Lagoon glow: a warm kiln glow with
+   a teal rim. */
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.95) 0%, rgba(219, 230, 254, 0.75) 42%, rgba(192, 38, 154, 0.28) 62%, rgba(192, 38, 154, 0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(255, 253, 249, 0.95) 0%, rgba(254, 243, 199, 0.75) 42%, rgba(23, 122, 103, 0.26) 62%, rgba(23, 122, 103, 0) 76%);
 }
 
-/* Cobalt Circuit orb: a cobalt orb with a
-   lime rim and a hard shadow. */
+/* Kiln & Lagoon orb: a sunflower orb with a
+   terracotta heart and a soft shadow. */
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #ffffff 0%, #bfd3fe 30%, #2540eb 62%, #141a52 100%);
-  box-shadow: 0 0 0 3px rgba(234, 240, 250, 0.9), 0 0 0 6px rgba(163, 230, 53, 0.6), 8px 8px 0 rgba(20, 26, 82, 0.55);
-  border: 2px solid rgba(255, 255, 255, 0.85);
+    radial-gradient(circle at 50% 50%, #fffbeb 0%, #fde68a 30%, #f25c1d 62%, #ba3a0d 100%);
+  box-shadow: 0 0 0 3px rgba(250, 241, 227, 0.9), 0 0 0 6px rgba(23, 122, 103, 0.45), 0 24px 44px -16px rgba(186, 58, 13, 0.55);
+  border: 2px solid rgba(255, 253, 249, 0.85);
 }
 
-/* Squared rings around the cobalt orb. */
+/* Soft rings around the sunflower orb. */
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(37, 64, 235, 0.32) 0px,
-    rgba(37, 64, 235, 0.32) 1px,
+    rgba(224, 74, 15, 0.3) 0px,
+    rgba(224, 74, 15, 0.3) 1px,
     transparent 1px,
     transparent 28px,
-    rgba(192, 38, 154, 0.32) 28px,
-    rgba(192, 38, 154, 0.32) 29px,
+    rgba(23, 122, 103, 0.3) 28px,
+    rgba(23, 122, 103, 0.3) 29px,
     transparent 29px,
     transparent 56px
   );
   -webkit-mask: radial-gradient(circle, transparent 8%, black 30%, transparent 88%);
   mask: radial-gradient(circle, transparent 8%, black 30%, transparent 88%);
-  border-radius: 10px;
+  border-radius: 999px;
 }
 .sun-rays {
   background: repeating-conic-gradient(
     from 15deg at 50% 50%,
-    rgba(37, 64, 235, 0.34) 0deg 4deg,
+    rgba(242, 92, 29, 0.32) 0deg 4deg,
     transparent 4deg 30deg,
-    rgba(163, 230, 53, 0.4) 30deg 34deg,
+    rgba(23, 122, 103, 0.36) 30deg 34deg,
     transparent 34deg 60deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
   mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
-  border-radius: 10px;
+  border-radius: 999px;
 }
