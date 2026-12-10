@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Marigold Atelier: glowing violet orbs, lime flares and pink glints over lavender.
+// Cobalt Blueprint: cobalt orbs, signal-red flares and teal glints over blueprint ice.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(15, 111, 95, 0.28)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(217, 119, 6, 0.26)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(209, 43, 113, 0.22)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(129, 140, 248, 0.30)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(79, 70, 229, 0.28)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(220, 38, 38, 0.24)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(13, 148, 136, 0.24)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(99, 102, 241, 0.30)" },
 ];
 
-// Marigold Atelier sparks falling downward and fading.
+// Cobalt Blueprint sparks rising through the drafting grid.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#0f6f5f" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#d97706" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#e84a8a" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d97706" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#d97706" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#43ab97" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fce7f1" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#4f46e5" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#dc2626" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0d9488" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#dc2626" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#dc2626" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#14b8a6" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#e0e7ff" },
 ];
 
-// Marigold Atelier sparks scattered through the neon grid air.
+// Cobalt Blueprint sparks scattered through the blueprint air.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Marigold Atelier glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fff6e3] via-[#ffedb8] to-[#fff6e3]">
+      {/* Cobalt Blueprint glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#eef2ff] via-[#e0e7ff] to-[#edf1f8]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />

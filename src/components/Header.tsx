@@ -35,7 +35,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
             <button onClick={onMenuOpen} className="rounded-lg p-2 text-xl text-mute transition hover:bg-brand-500/15 hover:text-brand-700" aria-label="Open menu">☰</button>
           </div>
           <a href="#" className="flex items-center justify-center gap-2">
-            <span className="flex h-10 w-10 rotate-6 items-center justify-center rounded-full border border-brand-300/50 bg-gradient-to-br from-brand-500 via-brand-700 to-gold-700 text-xl font-black text-white shadow-[0_0_24px_-6px_rgba(20, 18, 51, 0.35)]">G</span>
+            <span className="flex h-10 w-10 -rotate-3 items-center justify-center rounded-md border-2 border-brand-950 bg-gradient-to-br from-brand-500 via-brand-700 to-gold-700 text-xl font-black text-white shadow-[0_0_24px_-6px_rgba(20, 18, 51, 0.35)]">G</span>
             <span className="leading-none"><span className="block text-lg font-black tracking-tight text-ink sm:text-xl">Gad<span className="text-brand-600">Zone</span> BD</span>
             <span className="hidden text-[11px] font-medium text-mute sm:block">Gadgets in Bangladesh</span></span>
           </a>
@@ -61,7 +61,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
                 <button onClick={() => signOut({ callbackUrl: "/" })} className="rounded-lg p-2 text-lg text-mute hover:bg-brand-500/15 md:hidden" aria-label="Sign out">↪</button>
               </>
             ) : (
-              <button onClick={onAccountOpen} className="rounded-full border border-brand-300/60 bg-gradient-to-r from-brand-500 to-brand-700 px-5 py-2 text-sm font-bold text-white shadow-[0_0_24px_-6px_rgba(20, 18, 51, 0.35)] transition hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none">Sign in</button>
+              <button onClick={onAccountOpen} className="rounded-md border-2 border-brand-950 bg-gradient-to-r from-brand-600 to-gold-600 px-5 py-2 text-sm font-bold text-white shadow-[0_0_24px_-6px_rgba(20, 18, 51, 0.35)] transition hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none">Sign in</button>
             )}
             <span className="hidden rounded-lg bg-white px-3 py-1.5 text-xs font-bold text-brand-700 ring-1 ring-brand-400/30 md:inline-flex">bKash ✓</span>
             <span className="hidden rounded-lg bg-white px-3 py-1.5 text-xs font-bold text-brand-700 ring-1 ring-brand-400/30 md:inline-flex">COD ✓</span>
@@ -73,7 +73,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
           </div>
         </div>
         <form
-          className="mt-3 flex items-center gap-2 rounded-full border border-brand-400/20 bg-white p-1.5 pl-3 shadow-[0_0_18px_-6px_rgba(20, 18, 51, 0.35)] transition focus-within:border-brand-400/60"
+          className="mt-3 flex items-center gap-2 rounded-md border-2 border-brand-900/30 bg-white p-1.5 pl-3 shadow-[0_0_18px_-6px_rgba(20, 18, 51, 0.35)] transition focus-within:border-brand-400/60"
           onSubmit={(e) => {
             e.preventDefault();
             document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
