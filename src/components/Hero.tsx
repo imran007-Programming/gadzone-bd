@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Berry Sorbet glow over the stage */}
-      <div className="relative bg-gradient-to-b from-[#fdf2f8] via-[#fce7f3] to-[#fff7f2]">
+      {/* Sunset Bazaar glow over the stage */}
+      <div className="relative bg-gradient-to-b from-[#fffbeb] via-[#fef3c7] to-[#fff7ed]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
 
-        {/* Berry Sorbet haze sweeping the sheet */}
+        {/* Sunset Bazaar haze sweeping the sheet */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Berry Sorbet disc: a raspberry orb ringed by a CLOCKWISE spin */}
+        {/* Sunset Bazaar disc: a terracotta orb ringed by a CLOCKWISE spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="nebula-core absolute inset-8 rounded-full blur-xl" />
@@ -185,8 +185,8 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Berry Sorbet ticker: plum band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-pink-300/70 bg-gradient-to-r from-[#2e0a24] via-[#5b2150] to-[#2e0a24] py-3 shadow-[0_10px_30px_-12px_rgba(88, 28, 66, 0.25)] backdrop-blur">
+        {/* Sunset Bazaar ticker: cocoa band with white type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-amber-300/70 bg-gradient-to-r from-[#2b1a12] via-[#7c2d12] to-[#2b1a12] py-3 shadow-[0_10px_30px_-12px_rgba(124, 45, 18, 0.25)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
