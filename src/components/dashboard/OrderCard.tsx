@@ -19,7 +19,7 @@ export default function OrderCard({ order, showCustomer, statusEditable, onStatu
   const summary = order.items.slice(0, 2).map((it) => `${it.name} × ${it.qty}`).join(" · ") + (order.items.length > 2 ? ` +${order.items.length - 2} more` : "");
 
   return (
-    <article className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-[#c7e3ea] transition hover:shadow-md">
+    <article className="rounded-md bg-white p-5 shadow-sm ring-1 ring-[#c7e3ea] transition hover:shadow-md">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <p className="font-black text-ink">{order.id}</p>
@@ -62,7 +62,7 @@ export default function OrderCard({ order, showCustomer, statusEditable, onStatu
       </div>
 
       {expanded && (
-        <div className="mt-4 space-y-4 rounded-xl bg-white p-4">
+        <div className="mt-4 space-y-4 rounded-md bg-white p-4">
           <ul className="space-y-2 text-sm">
             {order.items.map((it, i) => (
               <li key={i} className="flex justify-between gap-3">

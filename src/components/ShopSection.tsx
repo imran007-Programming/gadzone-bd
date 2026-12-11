@@ -35,7 +35,7 @@ export default function ShopSection({ filtered, category, sort, onSortChange, ma
         </div>
       </Reveal>
       <Reveal delay={0.08}>
-        <div className="mt-6 flex flex-wrap items-center gap-3 rounded-xl border border-[#c7e3ea] bg-white p-4 backdrop-blur-sm sm:p-5">
+        <div className="mt-6 flex flex-wrap items-center gap-3 rounded-md border border-[#c7e3ea] bg-white p-4 backdrop-blur-sm sm:p-5">
           <span className="text-sm font-bold text-ink">Max Price: <span className="text-brand-700">{tk(maxPrice)}</span></span>
           <input type="range" min={400} max={5000} step={50} value={maxPrice} onChange={(e) => onMaxPriceChange(Number(e.target.value))} className="w-48 cursor-pointer accent-brand-400" />
           <span className="text-xs text-mute">৳400 — ৳5,000</span>
@@ -43,7 +43,7 @@ export default function ShopSection({ filtered, category, sort, onSortChange, ma
         </div>
       </Reveal>
       {filtered.length === 0 ? (
-        <p className="mt-10 rounded-xl border border-[#c7e3ea] bg-white p-10 text-center font-semibold text-mute">No products found 😔 — Try a different search or filter.</p>
+        <p className="mt-10 rounded-md border border-[#c7e3ea] bg-white p-10 text-center font-semibold text-mute">No products found 😔 — Try a different search or filter.</p>
       ) : (
         <div className="mt-8 grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">{filtered.map((p, i) => <ProductCard key={p.id} product={p} onQuickView={onQuickView} onAddToCart={onAddToCart} delay={(i % 4) * 0.05} />)}</div>
       )}

@@ -73,7 +73,7 @@ export default function DashboardPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white font-sans text-[#0b2536] lg:flex">
+    <div className="min-h-screen bg-white font-sans text-[#331407] lg:flex">
       <DashboardSidebar
         nav={NAV}
         active={tab}
@@ -89,18 +89,18 @@ export default function DashboardPage() {
         <header className="sticky top-0 z-20 border-b border-[#c7e3ea] bg-white/90 backdrop-blur lg:static">
           <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
             <Link href="/" className="flex shrink-0 items-center gap-2 lg:hidden">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-xl font-black text-white">G</span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-md bg-brand-500 text-xl font-black text-white">G</span>
               <span className="text-base font-black tracking-tight">Gad<span className="text-brand-700">Zone</span> BD</span>
             </Link>
             <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-bold text-[#0b2536] sm:text-base">Hello, {session?.user?.name ?? "Guest"} 👋</p>
-              <p className="hidden text-xs text-[#0b2536] sm:block">Track your orders and manage your account.</p>
+              <p className="truncate text-sm font-bold text-[#331407] sm:text-base">Hello, {session?.user?.name ?? "Guest"} 👋</p>
+              <p className="hidden text-xs text-[#331407] sm:block">Track your orders and manage your account.</p>
             </div>
             {session?.user && (
               <>
                 <label className="relative hidden w-56 shrink-0 sm:block md:w-72">
                   <span className="sr-only">Search orders</span>
-                  <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#0b2536]" aria-hidden="true">🔍</span>
+                  <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#331407]" aria-hidden="true">🔍</span>
                   <input
                     value={search}
                     onChange={(e) => handleSearch(e.target.value)}
@@ -108,7 +108,7 @@ export default function DashboardPage() {
                     className="w-full rounded-full border border-[#c7e3ea] bg-white py-2 pr-3 pl-9 text-sm outline-none focus:border-brand-400 focus:bg-white"
                   />
                 </label>
-                <Link href="/" className="relative shrink-0 rounded-full bg-white px-4 py-2 text-sm font-bold text-[#0b2536] transition hover:bg-[#0b2536]">
+                <Link href="/" className="relative shrink-0 rounded-full bg-white px-4 py-2 text-sm font-bold text-[#331407] transition hover:bg-[#331407]">
                   🛒 <span className="hidden sm:inline">Cart</span>
                 </Link>
                 {session.user.image ? (
@@ -127,7 +127,7 @@ export default function DashboardPage() {
             <div className="px-4 pb-3 sm:hidden">
               <label className="relative block">
                 <span className="sr-only">Search orders</span>
-                <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#0b2536]" aria-hidden="true">🔍</span>
+                <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-[#331407]" aria-hidden="true">🔍</span>
                 <input
                   value={search}
                   onChange={(e) => handleSearch(e.target.value)}
@@ -141,7 +141,7 @@ export default function DashboardPage() {
 
         <main className="mx-auto max-w-5xl px-4 py-6">
           {status === "loading" ? (
-            <p className="py-16 text-center text-[#0b2536]">Checking your session…</p>
+            <p className="py-16 text-center text-[#331407]">Checking your session…</p>
           ) : !session?.user ? (
             <SignInPrompt
               title="My Dashboard"
@@ -155,7 +155,7 @@ export default function DashboardPage() {
               {tab === "overview" && (
                 <div className="space-y-6 pt-4">
                   <Reveal>
-                    <section className="overflow-hidden rounded-xl bg-gradient-to-r from-brand-700 via-brand-600 to-brand-800 p-6 text-white shadow-lg sm:p-8">
+                    <section className="overflow-hidden rounded-md bg-gradient-to-r from-brand-700 via-brand-600 to-brand-800 p-6 text-white shadow-lg sm:p-8">
                       <p className="text-sm font-bold text-brand-100">Welcome back, {firstName} 👋</p>
                       <h1 className="mt-1 text-2xl font-black tracking-tight sm:text-3xl">Everything about your orders, in one place.</h1>
                       <p className="mt-2 max-w-lg text-sm text-white/90">
@@ -179,20 +179,20 @@ export default function DashboardPage() {
 
                   <section>
                     <div className="mb-3 flex items-center justify-between">
-                      <h2 className="text-lg font-black text-[#0b2536]">Recent Orders</h2>
+                      <h2 className="text-lg font-black text-[#331407]">Recent Orders</h2>
                       <button onClick={() => setTab("orders")} className="text-sm font-bold text-brand-700 hover:text-brand-700">View all →</button>
                     </div>
                     {!loaded ? (
-                      <p className="text-sm text-[#0b2536]">Loading orders…</p>
+                      <p className="text-sm text-[#331407]">Loading orders…</p>
                     ) : recent.length === 0 ? (
                       <EmptyState icon="📦" title="No orders yet" text="When you place an order while signed in, it will show up here." actionLabel="Shop now" actionHref="/" />
                     ) : (
                       <div className="space-y-3">
                         {recent.map((o) => (
-                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white p-4 shadow-sm ring-1 ring-brand-200">
+                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-md bg-white p-4 shadow-sm ring-1 ring-brand-200">
                             <div className="min-w-0">
-                              <p className="font-black text-[#0b2536]">{o.id}</p>
-                              <p className="truncate text-sm text-[#0b2536]">{o.items.map((it) => `${it.name} × ${it.qty}`).join(" · ")}</p>
+                              <p className="font-black text-[#331407]">{o.id}</p>
+                              <p className="truncate text-sm text-[#331407]">{o.items.map((it) => `${it.name} × ${it.qty}`).join(" · ")}</p>
                             </div>
                             <div className="flex items-center gap-3">
                               <span className="font-black text-brand-700">{tk(o.total)}</span>
@@ -205,22 +205,22 @@ export default function DashboardPage() {
                   </section>
 
                   <section>
-                    <h2 className="mb-3 text-lg font-black text-[#0b2536]">Quick actions</h2>
+                    <h2 className="mb-3 text-lg font-black text-[#331407]">Quick actions</h2>
                     <div className="grid gap-3 sm:grid-cols-3">
-                      <Link href="/" className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                      <Link href="/" className="rounded-md bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                         <p className="text-2xl" aria-hidden="true">🛍️</p>
-                        <p className="mt-2 font-black text-[#0b2536]">Shop Now</p>
-                        <p className="text-sm text-[#0b2536]">Browse deals and new arrivals.</p>
+                        <p className="mt-2 font-black text-[#331407]">Shop Now</p>
+                        <p className="text-sm text-[#331407]">Browse deals and new arrivals.</p>
                       </Link>
-                      <button onClick={() => setTab("orders")} className="rounded-xl bg-white p-5 text-left shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                      <button onClick={() => setTab("orders")} className="rounded-md bg-white p-5 text-left shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                         <p className="text-2xl" aria-hidden="true">🚚</p>
-                        <p className="mt-2 font-black text-[#0b2536]">Track Order</p>
-                        <p className="text-sm text-[#0b2536]">See the status of every order.</p>
+                        <p className="mt-2 font-black text-[#331407]">Track Order</p>
+                        <p className="text-sm text-[#331407]">See the status of every order.</p>
                       </button>
-                      <Link href="/#faq" className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                      <Link href="/#faq" className="rounded-md bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                         <p className="text-2xl" aria-hidden="true">💬</p>
-                        <p className="mt-2 font-black text-[#0b2536]">Support</p>
-                        <p className="text-sm text-[#0b2536]">Answers to common questions.</p>
+                        <p className="mt-2 font-black text-[#331407]">Support</p>
+                        <p className="text-sm text-[#331407]">Answers to common questions.</p>
                       </Link>
                     </div>
                   </section>
@@ -231,13 +231,13 @@ export default function DashboardPage() {
                 <div className="space-y-5 pt-4">
                   <div className="flex flex-wrap items-end justify-between gap-3">
                     <div>
-                      <h1 className="text-2xl font-black text-[#0b2536]">My Orders</h1>
-                      <p className="mt-1 text-sm text-[#0b2536]">{filtered.length} order{filtered.length === 1 ? "" : "s"} shown</p>
+                      <h1 className="text-2xl font-black text-[#331407]">My Orders</h1>
+                      <p className="mt-1 text-sm text-[#331407]">{filtered.length} order{filtered.length === 1 ? "" : "s"} shown</p>
                     </div>
                     {(search.trim() || statusFilter !== "All") && (
                       <button
                         onClick={() => { setSearch(""); setStatusFilter("All"); }}
-                        className="rounded-full bg-white px-4 py-2 text-sm font-bold text-[#0b2536] ring-1 ring-brand-200 hover:bg-gold-50"
+                        className="rounded-full bg-white px-4 py-2 text-sm font-bold text-[#331407] ring-1 ring-brand-200 hover:bg-gold-50"
                       >
                         Clear filters ✕
                       </button>
@@ -247,7 +247,7 @@ export default function DashboardPage() {
                   <FilterPills options={STATUS_OPTIONS} value={statusFilter} onChange={(v) => setStatusFilter(v as StatusFilter)} counts={statusCounts} />
 
                   {!loaded ? (
-                    <p className="text-sm text-[#0b2536]">Loading orders…</p>
+                    <p className="text-sm text-[#331407]">Loading orders…</p>
                   ) : filtered.length === 0 ? (
                     <EmptyState
                       icon="🔍"
@@ -268,9 +268,9 @@ export default function DashboardPage() {
 
               {tab === "profile" && (
                 <div className="space-y-5 pt-4">
-                  <h1 className="text-2xl font-black text-[#0b2536]">Profile</h1>
+                  <h1 className="text-2xl font-black text-[#331407]">Profile</h1>
                   <Reveal>
-                    <section className="flex flex-col items-start gap-4 rounded-xl bg-white p-6 shadow-sm ring-1 ring-brand-200 sm:flex-row sm:items-center">
+                    <section className="flex flex-col items-start gap-4 rounded-md bg-white p-6 shadow-sm ring-1 ring-brand-200 sm:flex-row sm:items-center">
                       {session.user.image ? (
                         // eslint-disable-next-line @next/next/no-img-element
                         <img src={session.user.image} alt="" className="h-20 w-20 rounded-full object-cover ring-4 ring-brand-100" />
@@ -280,30 +280,30 @@ export default function DashboardPage() {
                         </span>
                       )}
                       <div className="min-w-0 flex-1">
-                        <h2 className="truncate text-xl font-black text-[#0b2536]">{session.user.name ?? "GadZone customer"}</h2>
-                        <p className="truncate text-sm text-[#0b2536]">{session.user.email}</p>
+                        <h2 className="truncate text-xl font-black text-[#331407]">{session.user.name ?? "GadZone customer"}</h2>
+                        <p className="truncate text-sm text-[#331407]">{session.user.email}</p>
                         <span className="mt-2 inline-block rounded-full bg-brand-100 px-3 py-1 text-xs font-bold text-brand-700 capitalize">{session.user.role ?? "customer"}</span>
                       </div>
                       <Link href="/" className="rounded-full bg-brand-500 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-brand-600">Continue Shopping</Link>
                     </section>
                   </Reveal>
 
-                  <section className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-brand-200">
-                    <h2 className="font-black text-[#0b2536]">Account info</h2>
+                  <section className="rounded-md bg-white p-6 shadow-sm ring-1 ring-brand-200">
+                    <h2 className="font-black text-[#331407]">Account info</h2>
                     <dl className="mt-4 grid gap-4 text-sm sm:grid-cols-2">
-                      <div><dt className="font-semibold text-[#0b2536]">Full name</dt><dd className="mt-0.5 font-bold text-[#0b2536]">{session.user.name ?? "—"}</dd></div>
-                      <div><dt className="font-semibold text-[#0b2536]">Email</dt><dd className="mt-0.5 truncate font-bold text-[#0b2536]">{session.user.email ?? "—"}</dd></div>
-                      <div><dt className="font-semibold text-[#0b2536]">Role</dt><dd className="mt-0.5 font-bold text-[#0b2536] capitalize">{session.user.role ?? "customer"}</dd></div>
-                      <div><dt className="font-semibold text-[#0b2536]">Mbloom since</dt><dd className="mt-0.5 font-bold text-[#0b2536]">Google account</dd></div>
+                      <div><dt className="font-semibold text-[#331407]">Full name</dt><dd className="mt-0.5 font-bold text-[#331407]">{session.user.name ?? "—"}</dd></div>
+                      <div><dt className="font-semibold text-[#331407]">Email</dt><dd className="mt-0.5 truncate font-bold text-[#331407]">{session.user.email ?? "—"}</dd></div>
+                      <div><dt className="font-semibold text-[#331407]">Role</dt><dd className="mt-0.5 font-bold text-[#331407] capitalize">{session.user.role ?? "customer"}</dd></div>
+                      <div><dt className="font-semibold text-[#331407]">Mbloom since</dt><dd className="mt-0.5 font-bold text-[#331407]">Google account</dd></div>
                     </dl>
                   </section>
 
-                  <section className="rounded-xl bg-brand-50 p-5 ring-1 ring-brand-100">
-                    <h2 className="font-black text-[#0b2536]">🔒 Signed in with Google</h2>
-                    <p className="mt-1 text-sm text-[#0b2536]">Your account is protected by your Google sign-in. GadZone BD never sees or stores your Google password.</p>
+                  <section className="rounded-md bg-brand-50 p-5 ring-1 ring-brand-100">
+                    <h2 className="font-black text-[#331407]">🔒 Signed in with Google</h2>
+                    <p className="mt-1 text-sm text-[#331407]">Your account is protected by your Google sign-in. GadZone BD never sees or stores your Google password.</p>
                   </section>
 
-                  <section className="rounded-xl bg-brand-50 p-5 ring-1 ring-brand-100">
+                  <section className="rounded-md bg-brand-50 p-5 ring-1 ring-brand-100">
                     <h2 className="font-black text-brand-700">✏️ Profile editing</h2>
                     <p className="mt-1 text-sm text-brand-700">Profile edits are not available yet — there is no backend connected to save changes. Your name, email and photo come from your Google account for now.</p>
                   </section>

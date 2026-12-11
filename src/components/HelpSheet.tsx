@@ -42,19 +42,19 @@ export default function HelpSheet({ open, onClose, onViewAllFaq }: HelpSheetProp
             </div>
             <div className="mt-4 space-y-3">
               {QUICK_FAQS.map((f) => (
-                <div key={f.q} className="rounded-xl border border-[#c7e3ea] bg-white p-4 shadow-sm">
+                <div key={f.q} className="rounded-md border border-[#c7e3ea] bg-white p-4 shadow-sm">
                   <p className="font-bold text-ink">{f.q}</p>
                   <p className="mt-1 text-sm text-ink">{f.a}</p>
                 </div>
               ))}
             </div>
-            <div className="mt-4 rounded-xl bg-brand-400/10 p-4 ring-1 ring-brand-400/30">
+            <div className="mt-4 rounded-md bg-brand-400/10 p-4 ring-1 ring-brand-400/30">
               <p className="font-bold text-ink">Still need help?</p>
               <p className="mt-1 text-sm text-ink">📞 +880 1700-000000<br />✉️ hello@gadzonebd.example</p>
             </div>
             <button
               onClick={onViewAllFaq}
-              className="mt-4 w-full rounded-2xl bg-gradient-to-r from-brand-600 to-brand-800 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(8, 145, 178, 0.35)] transition hover:brightness-110 active:scale-[0.99]"
+              className="mt-4 w-full rounded-lg bg-gradient-to-r from-brand-600 to-brand-800 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(217, 119, 6, 0.35)] transition hover:brightness-110 active:scale-[0.99]"
             >
               View all FAQs
             </button>
