@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Graphite Lime Lab glow over the stage */}
-      <div className="relative bg-gradient-to-br from-[#fbe0cc] via-[#fdf3e7] to-[#e9efd2]">
+      <div className="relative bg-gradient-to-br from-[#dbe7ff] via-[#eef5ff] to-[#d0f7e8]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Graphite Lime Lab ticker: deep-navy band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-brand-300/70 bg-gradient-to-r from-[#2b1608] via-[#7c2d12] to-[#2b1608] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y-2 border-brand-300/70 bg-gradient-to-r from-[#07163d] via-[#1238ad] to-[#07163d] py-3 shadow-[0_10px_30px_-12px_rgba(15, 23, 42, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
