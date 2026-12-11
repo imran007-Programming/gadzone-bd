@@ -49,7 +49,7 @@ export default function CartDrawer({ open, cartDetailed, cartCount, promo, promo
               {cartDetailed.length === 0 ? (
                 <p className="mt-10 text-center text-ink">Your cart is empty 🛍️<br /><button onClick={onClose} className="mt-3 font-bold text-brand-700">Continue Shopping →</button></p>
               ) : cartDetailed.map((i) => (
-                <div key={i.id} className="mb-3 flex gap-3 rounded-[1.35rem] border border-brand-200 bg-white p-3 shadow-sm">
+                <div key={i.id} className="mb-3 flex gap-3 rounded-xl border border-brand-200 bg-white p-3 shadow-sm">
                   <div className="h-20 w-20 shrink-0 overflow-hidden rounded-2xl ring-1 ring-brand-200"><ProductImage product={i} /></div>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-sm font-bold tracking-tight text-ink">{i.name}</p>
@@ -72,7 +72,7 @@ export default function CartDrawer({ open, cartDetailed, cartCount, promo, promo
                 <div className="flex justify-between"><span>Delivery ({district})</span><span className="font-bold">{delivery === 0 ? "FREE 🎉" : tk(delivery)}</span></div>
                 <div className="flex justify-between border-t border-brand-200/25 pt-2 text-base font-black text-ink"><span>Total</span><span className="text-brand-700">{tk(total)}</span></div></div>
                 {subtotal - discountAmt < 2000 && <p className="mt-2 rounded-2xl bg-white/40 p-2.5 text-center text-xs font-semibold text-gold-700 ring-1 ring-gold-400/40">Add {tk(2000 - (subtotal - discountAmt))} more for FREE delivery! 🚚</p>}
-                <motion.button whileTap={{ scale: 0.98 }} onClick={onCheckout} className="mt-3 w-full rounded-full bg-gradient-to-r from-brand-500 to-brand-700 py-3 font-bold text-white shadow-[0_10px_28px_-8px_rgba(230,74,25, 0.35)] transition hover:brightness-110 active:scale-[0.99]">Proceed to Checkout →</motion.button>
+                <motion.button whileTap={{ scale: 0.98 }} onClick={onCheckout} className="mt-3 w-full rounded-full bg-gradient-to-r from-brand-500 to-brand-700 py-3 font-bold text-white shadow-[0_10px_28px_-8px_rgba(20,122,75, 0.35)] transition hover:brightness-110 active:scale-[0.99]">Proceed to Checkout →</motion.button>
               </div>
             )}
           </motion.div>

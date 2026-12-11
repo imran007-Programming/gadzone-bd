@@ -31,7 +31,7 @@ export default function SectionHeader({ accent, rest, subtitle, showViewAll = tr
         {showViewAll && (
           <button
             onClick={() => document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" })}
-            className="rounded-full border border-brand-700 bg-brand-700 px-6 py-2.5 text-sm font-black text-white shadow-[0_12px_28px_-10px_rgba(230,74,25, 0.55)] transition hover:-translate-y-0.5 hover:bg-popblue-700 hover:shadow-[0_18px_32px_-10px_rgba(230,74,25, 0.6)] active:translate-y-0"
+            className="rounded-full border border-brand-700 bg-brand-700 px-6 py-2.5 text-sm font-black text-white shadow-[0_12px_28px_-10px_rgba(20,122,75, 0.55)] transition hover:-translate-y-0.5 hover:bg-popblue-700 hover:shadow-[0_18px_32px_-10px_rgba(20,122,75, 0.6)] active:translate-y-0"
           >
             All Products →
           </button>
