@@ -25,7 +25,7 @@ const ORBS = [
   { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(99, 102, 241, 0.38)" },
   { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(99, 102, 241, 0.26)" },
   { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(79, 70, 229, 0.22)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(176, 114, 5, 0.26)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(124, 58, 237, 0.26)" },
 ];
 
 // Deep Reef sparks rising through the gridded mint field.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Deep Reef glow over the stage */}
-      <div className="relative bg-gradient-to-br from-[#ffe8cc] via-[#faf1de] to-[#eef3d5]">
+      <div className="relative bg-gradient-to-br from-[#cffafe] via-[#eef7f9] to-[#d1fae5]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
