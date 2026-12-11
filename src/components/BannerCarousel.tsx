@@ -115,7 +115,7 @@ export default function BannerCarousel() {
       aria-roledescription="carousel"
       aria-label="Featured offers"
     >
-      <div className="relative overflow-hidden rounded-md border-4 border-gold-400/60 shadow-[0_18px_36px_-18px_rgba(230,74,25, 0.35)] ring-1 ring-brand-400/25">
+      <div className="relative overflow-hidden rounded-[1.35rem] border-4 border-gold-400/60 shadow-[0_18px_36px_-18px_rgba(230,74,25, 0.35)] ring-1 ring-brand-400/25">
         <AnimatePresence initial={false} custom={direction} mode="wait">
           <motion.div
             key={slide.id}
@@ -155,10 +155,10 @@ export default function BannerCarousel() {
             {/* Dark overlay so the light copy reads over any banner art */}
             <div
               aria-hidden
-              className="absolute inset-0 bg-gradient-to-br from-[#2b160f]/92 via-[#2b160f]/55 to-[#2b160f]/20"
+              className="absolute inset-0 bg-gradient-to-br from-[#3b1226]/92 via-[#3b1226]/55 to-[#3b1226]/20"
             />
             <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_82%_18%,rgba(230,74,25, 0.35),transparent)]" />
-            <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#2b160f]/80 via-transparent to-transparent" />
+            <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#3b1226]/80 via-transparent to-transparent" />
             {/* Slide copy */}
             <div className="absolute inset-0 flex flex-col justify-center px-6 text-white sm:px-10 lg:px-14">
               <span className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-gold-700 to-gold-600 px-5 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-white shadow-[0_0_22px_rgba(230,74,25, 0.35)] ring-2 ring-white/30">
@@ -178,7 +178,7 @@ export default function BannerCarousel() {
                 </a>
                 <a
                   href="#flash"
-                  className="rounded-full border-2 border-white/40 bg-[#2b160f]/70 px-7 py-3.5 font-bold text-white backdrop-blur-sm transition hover:bg-[#2b160f] active:scale-[0.98]"
+                  className="rounded-full border-2 border-white/40 bg-[#3b1226]/70 px-7 py-3.5 font-bold text-white backdrop-blur-sm transition hover:bg-[#3b1226] active:scale-[0.98]"
                 >
                   ⚡ Flash Deals
                 </a>

@@ -22,21 +22,21 @@ const item: Variants = {
 
 // Sunset Arcade Bazaar: terracotta sparks, sage haze and marigold glints over striped cream paper.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(255,122,69, 0.38)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(255,122,69, 0.26)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(109,40,217, 0.22)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(255,122,69, 0.26)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(219,39,119, 0.38)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(219,39,119, 0.26)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(217,119,6, 0.22)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(219,39,119, 0.26)" },
 ];
 
 // Sunset Arcade Bazaar sparks rising through the striped cream field.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#e64a19" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#6d28d9" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#6d28d9" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#6d28d9" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#6d28d9" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#f95d2b" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#a78bfa" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#be185d" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#b45309" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#b45309" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#b45309" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#b45309" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#db2777" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#f59e0b" },
 ];
 
 // Sunset Arcade Bazaar sparks scattered through the warm air.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Sunset Arcade Bazaar glow over the stage */}
-      <div className="relative bg-gradient-to-br from-[#ffe8d9] via-[#fff6ec] to-[#ede9fe]">
+      <div className="relative bg-gradient-to-br from-[#ffe3ec] via-[#fff8ef] to-[#fde8d7]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(124,58,237, 0.4), inset 0 0 18px rgba(124,58,237, 0.4)",
+                  boxShadow: "0 0 28px 2px rgba(190,24,93, 0.4), inset 0 0 18px rgba(190,24,93, 0.4)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#8b5cf6", "#e64a19", "#d97706", "#a78bfa"];
+              const colors = ["#db2777", "#be185d", "#0f766e", "#f59e0b"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Sunset Arcade Bazaar ticker: deep-cocoa band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#7c2d12] via-[#e64a19] to-[#6d28d9] py-3 shadow-[0_10px_30px_-12px_rgba(67,20,7, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#831843] via-[#be185d] to-[#b45309] py-3 shadow-[0_10px_30px_-12px_rgba(67,20,7, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
