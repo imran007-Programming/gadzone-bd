@@ -46,15 +46,15 @@ export default function MobileMenu({ open, onClose, category, onCategoryChange }
             animate={{ x: 0, opacity: 1 }}
             exit={reduce ? { opacity: 0 } : { x: "-100%" }}
             transition={{ type: "tween", duration: 0.28, ease: "easeOut" }}
-            className="absolute left-0 top-0 flex h-full w-4/5 max-w-xs flex-col rounded-r-3xl border-r border-[#8fe3ff] bg-white shadow-2xl"
+            className="absolute left-0 top-0 flex h-full w-4/5 max-w-xs flex-col rounded-r-3xl border-r border-[#f6bf99] bg-white shadow-2xl"
           >
-            <div className="flex items-center justify-between border-b border-[#8fe3ff] px-5 py-4">
+            <div className="flex items-center justify-between border-b border-[#f6bf99] px-5 py-4">
               <span className="text-lg font-black text-ink">
                 Gad<span className="text-brand-700">Zone</span> BD
               </span>
               <button onClick={onClose} className="rounded-full px-2 text-2xl text-ink transition hover:bg-white hover:text-brand-600" aria-label="Close menu">×</button>
             </div>
-            <div className="flex border-b border-[#8fe3ff]">
+            <div className="flex border-b border-[#f6bf99]">
               {(["categories", "menu"] as const).map((t) => (
                 <button
                   key={t}
@@ -67,7 +67,7 @@ export default function MobileMenu({ open, onClose, category, onCategoryChange }
             </div>
             <div className="flex-1 overflow-y-auto">
               {tab === "categories" ? (
-                <ul className="divide-y divide-[#8fe3ff]">
+                <ul className="divide-y divide-[#f6bf99]">
                   {CATEGORIES.map((c) => (
                     <li key={c}>
                       <button
@@ -85,7 +85,7 @@ export default function MobileMenu({ open, onClose, category, onCategoryChange }
                   ))}
                 </ul>
               ) : (
-                <ul className="divide-y divide-[#8fe3ff]">
+                <ul className="divide-y divide-[#f6bf99]">
                   {MENU_LINKS.map((link) => (
                     <li key={link.label}>
                       <button
