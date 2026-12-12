@@ -11,7 +11,7 @@ type SignInPromptProps = {
 
 export default function SignInPrompt({ title, text, callbackUrl }: SignInPromptProps) {
   return (
-    <div className="mx-auto max-w-md rounded-md bg-white p-8 text-center shadow-sm ring-1 ring-brand-200">
+    <div className="mx-auto max-w-md rounded-[24px] bg-white p-8 text-center shadow-sm ring-1 ring-brand-200">
       <p className="text-4xl" aria-hidden="true">👋</p>
       <h1 className="mt-3 text-2xl font-black text-ink">{title}</h1>
       <p className="mt-2 text-sm text-mute">{text}</p>
