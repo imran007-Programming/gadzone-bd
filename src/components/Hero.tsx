@@ -30,11 +30,11 @@ const ORBS = [
 
 // Marigold Grove sparks rising through the emerald studio field.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#27603d" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#d97706" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#d97706" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d97706" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#d97706" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#7c3aed" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#db2777" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#db2777" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#db2777" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#db2777" },
   { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#f97316" },
   { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#f59e0b" },
 ];
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Marigold Grove glow over the stage */}
-      <div className="relative bg-gradient-to-br from-[#d7ecdc] via-[#f7f2e4] to-[#ffedd5]">
+      <div className="relative bg-gradient-to-br from-[#ede9fe] via-[#f4f0ff] to-[#cffafe]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#f97316", "#27603d", "#db2777", "#f59e0b"];
+              const colors = ["#f97316", "#7c3aed", "#db2777", "#f59e0b"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Marigold Grove ticker: deep-emerald band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#1e1b4b] via-[#27603d] to-[#d97706] py-3 shadow-[0_10px_30px_-12px_rgba(30,27,75, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#1e1b4b] via-[#7c3aed] to-[#db2777] py-3 shadow-[0_10px_30px_-12px_rgba(30,27,75, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
