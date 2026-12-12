@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  /* Emerald Palm Market: original direction — warm cream paper, deep emerald
-     primary, amber accent, coral-rose highlights and prices. Cards are soft
-     28px pill-cornered tiles with diffuse shadows and a top colour ribbon.
-     Headlines are sentence-case Archivo with an amber underline highlight. */
+  /* Cobalt Blueprint Lab: original direction — icy blueprint paper, deep
+     cobalt primary, cyan accent, violet highlights and prices. Cards are
+     sharp 6px-cornered lab tiles with hard offset shadows and a left edge
+     ribbon. Headlines are uppercase Archivo over a cyan marker sweep. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#ecfdf5; --color-brand-100:#d1fae5; --color-brand-200:#a7f3d0; --color-brand-300:#6ee7b7; --color-brand-400:#34d399; --color-brand-500:#10b981; --color-brand-600:#059669; --color-brand-700:#047857; --color-brand-800:#065f46; --color-brand-900:#064e3b; --color-brand-950:#022c22;
-  --color-brand:#059669; --color-brand-dark:#047857; --color-brand-deep:#022c22;
-  --color-gold-50:#fffbeb; --color-gold-100:#fef3c7; --color-gold-200:#fde68a; --color-gold-300:#fcd34d; --color-gold-400:#fbbf24; --color-gold-500:#f59e0b; --color-gold-600:#d97706; --color-gold-700:#b45309; --color-gold-800:#92400e; --color-gold-900:#78350f; --color-gold-950:#451a03;
-  --color-gold:#d97706; --color-gold-deep:#92400e; --color-gold-soft:#fef3c7;
-  --color-popblue-50:#fff1f2; --color-popblue-100:#ffe4e6; --color-popblue-200:#fecdd3; --color-popblue-300:#fda4af; --color-popblue-400:#fb7185; --color-popblue-500:#f43f5e; --color-popblue-600:#e11d48; --color-popblue-700:#be123c; --color-popblue-800:#9f1239; --color-popblue-900:#881337; --color-popblue-950:#4c0519;
-  --color-popblue:#e11d48; --color-popblue-deep:#9f1239; --color-popblue-soft:#ffe4e6;
-  --color-popsky-50:#fff1f2; --color-popsky-100:#ffe4e6; --color-popsky-200:#fecdd3; --color-popsky-300:#fda4af; --color-popsky-400:#fb7185; --color-popsky-500:#f43f5e; --color-popsky-600:#e11d48; --color-popsky-700:#be123c; --color-popsky-800:#9f1239; --color-popsky-900:#881337; --color-popsky-950:#4c0519;
-  --color-poprose-200:#a7f3d0; --color-poprose-300:#6ee7b7; --color-poprose-400:#34d399; --color-poprose-500:#e11d48; --color-poprose-600:#059669; --color-poprose-700:#047857; --color-poprose-800:#065f46;
-  --color-ink:#12211c; --color-paper:#fff9ed; --color-mute:#5b6b62; --color-card:#fffdf7; --color-deep:#022c22;
+  --color-brand-50:#eff6ff; --color-brand-100:#dbeafe; --color-brand-200:#bfdbfe; --color-brand-300:#93c5fd; --color-brand-400:#60a5fa; --color-brand-500:#3b82f6; --color-brand-600:#2563eb; --color-brand-700:#1d4ed8; --color-brand-800:#1e40af; --color-brand-900:#1e3a8a; --color-brand-950:#172554;
+  --color-brand:#2563eb; --color-brand-dark:#1d4ed8; --color-brand-deep:#172554;
+  --color-gold-50:#ecfeff; --color-gold-100:#cffafe; --color-gold-200:#a5f3fc; --color-gold-300:#67e8f9; --color-gold-400:#22d3ee; --color-gold-500:#06b6d4; --color-gold-600:#0891b2; --color-gold-700:#0e7490; --color-gold-800:#155e75; --color-gold-900:#164e63; --color-gold-950:#083344;
+  --color-gold:#0891b2; --color-gold-deep:#155e75; --color-gold-soft:#cffafe;
+  --color-popblue-50:#f5f3ff; --color-popblue-100:#ede9fe; --color-popblue-200:#ddd6fe; --color-popblue-300:#c4b5fd; --color-popblue-400:#a78bfa; --color-popblue-500:#8b5cf6; --color-popblue-600:#7c3aed; --color-popblue-700:#6d28d9; --color-popblue-800:#5b21b6; --color-popblue-900:#4c1d95; --color-popblue-950:#2e1065;
+  --color-popblue:#7c3aed; --color-popblue-deep:#5b21b6; --color-popblue-soft:#ede9fe;
+  --color-popsky-50:#f5f3ff; --color-popsky-100:#ede9fe; --color-popsky-200:#ddd6fe; --color-popsky-300:#c4b5fd; --color-popsky-400:#a78bfa; --color-popsky-500:#8b5cf6; --color-popsky-600:#7c3aed; --color-popsky-700:#6d28d9; --color-popsky-800:#5b21b6; --color-popsky-900:#4c1d95; --color-popsky-950:#2e1065;
+  --color-poprose-200:#bfdbfe; --color-poprose-300:#93c5fd; --color-poprose-400:#60a5fa; --color-poprose-500:#7c3aed; --color-poprose-600:#2563eb; --color-poprose-700:#1d4ed8; --color-poprose-800:#1e40af;
+  --color-ink:#0b1b33; --color-paper:#edf3fc; --color-mute:#52657d; --color-card:#fbfdff; --color-deep:#172554;
 }
 
 html { scroll-behavior: smooth; }
@@ -29,26 +29,27 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #fff9ed;
+  background-color: #edf3fc;
   background-image:
-    radial-gradient(ellipse 52% 30% at 100% -4%, rgba(245,158,11,0.20) 0%, rgba(245,158,11,0) 70%),
-    radial-gradient(ellipse 44% 26% at 0% 0%, rgba(16,185,129,0.18) 0%, rgba(16,185,129,0) 70%),
-    radial-gradient(rgba(5,150,105,0.10) 1.4px, transparent 1.5px);
-  background-size: auto, auto, 26px 26px;
-  color: #12211c;
+    radial-gradient(ellipse 52% 30% at 100% -4%, rgba(6,182,212,0.18) 0%, rgba(6,182,212,0) 70%),
+    radial-gradient(ellipse 44% 26% at 0% 0%, rgba(59,130,246,0.16) 0%, rgba(59,130,246,0) 70%),
+    linear-gradient(rgba(37,99,235,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37,99,235,0.07) 1px, transparent 1px);
+  background-size: auto, auto, 28px 28px, 28px 28px;
+  color: #0b1b33;
 }
-::selection { background: #059669; color: #ffffff; }
+::selection { background: #7c3aed; color: #ffffff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #047857, #f59e0b, #f43f5e); border-radius: 999px; border: 2px solid #fff9ed; }
-::-webkit-scrollbar-track { background: #fef3c7; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #1d4ed8, #06b6d4, #8b5cf6); border-radius: 3px; border: 2px solid #edf3fc; }
+::-webkit-scrollbar-track { background: #cffafe; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
 /* Market type: sentence-case Archivo headlines;
    the accent word sits on a soft amber marker sweep. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.08; text-transform: none; letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.08; text-transform: uppercase; letter-spacing: 0.01em; text-wrap: balance; }
 h3 { font-family: var(--font-space), ui-sans-serif, system-ui, sans-serif; font-weight: 700; letter-spacing: 0; line-height: 1.25; text-transform: none; text-wrap: balance; }
-h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #065f46; display: inline-block; padding: 0 0.12em; background: linear-gradient(180deg, transparent 58%, rgba(251,191,36,0.65) 58%, rgba(251,191,36,0.65) 94%, transparent 94%); border-radius: 4px; transform: rotate(-1deg); text-decoration: none; }
+h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #1e40af; display: inline-block; padding: 0 0.12em; background: linear-gradient(180deg, transparent 62%, rgba(34,211,238,0.75) 62%, rgba(34,211,238,0.75) 96%, transparent 96%); border-radius: 2px; transform: none; text-decoration: none; }
 
 @keyframes studio-fall {
   0% { transform: translateY(-6px) rotate(-0.4deg); opacity: 0.55; }
@@ -89,8 +90,8 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 
 /* Market ribbon: emerald, amber and coral dashes on a pill track. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(90deg,#047857 0 18px,#f59e0b 18px 26px,#f43f5e 26px 32px,transparent 32px 44px);
-  border-radius: 999px;
+  background-image: repeating-linear-gradient(45deg,#1d4ed8 0 10px,#06b6d4 10px 16px,#8b5cf6 16px 20px,transparent 20px 30px);
+  border-radius: 3px;
   opacity: 0.95;
 }
 
@@ -98,102 +99,102 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
    top emerald-to-coral ribbon; hover floats gently upward. */
 .pop-lift {
   position: relative;
-  border: 1px solid rgba(167,243,208,0.9);
+  border: 1.5px solid rgba(147,197,253,0.95);
   outline: none; outline-offset: 0;
-  box-shadow: 0 18px 38px -22px rgba(6,78,59,0.35), 0 4px 14px -8px rgba(217,119,6,0.25);
-  background: #fffdf7; border-radius: 28px;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: 6px 6px 0 rgba(23,37,84,0.14);
+  background: #fbfdff; border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   overflow: hidden;
 }
 .pop-lift::before {
-  content: ""; position: absolute; left: 12%; right: 12%; top: 0; bottom: auto;
-  width: auto; height: 5px; transform: none;
-  border-radius: 0 0 999px 999px;
-  background: linear-gradient(90deg,#10b981,#f59e0b 55%,#f43f5e);
+  content: ""; position: absolute; left: 0; right: auto; top: 12%; bottom: 12%;
+  width: 5px; height: auto; transform: none;
+  border-radius: 0 999px 999px 0;
+  background: linear-gradient(180deg,#3b82f6,#06b6d4 55%,#8b5cf6);
   z-index: 1;
 }
 .pop-lift:hover {
-  transform: translateY(-6px);
-  border-color: rgba(52,211,153,0.8);
-  box-shadow: 0 30px 52px -24px rgba(6,78,59,0.45), 0 10px 24px -12px rgba(244,63,94,0.30);
+  transform: translate(-2px,-2px);
+  border-color: rgba(59,130,246,0.9);
+  box-shadow: 10px 10px 0 rgba(37,99,235,0.20);
 }
 
 /* Frosted cream pane, pill corners, mint edge, diffuse shadow. */
 .pop-glass {
-  background: rgba(255,249,237,0.88);
+  background: rgba(251,253,255,0.90);
   backdrop-filter: blur(12px) saturate(1.2);
   -webkit-backdrop-filter: blur(12px) saturate(1.2);
-  border: 1px solid rgba(167,243,208,0.9);
-  border-radius: 28px;
-  box-shadow: 0 24px 48px -26px rgba(6,78,59,0.40);
+  border: 1px solid rgba(147,197,253,0.9);
+  border-radius: 6px;
+  box-shadow: 8px 8px 0 rgba(23,37,84,0.16);
 }
 
 /* Price seal: a coral market sticker, tilted counter-clockwise, fully round. */
 .starburst {
-  background: radial-gradient(circle at 35% 30%, #ffe4e6, #fb7185 55%, #e11d48);
+  background: linear-gradient(135deg, #a78bfa, #7c3aed 60%, #5b21b6);
   color: #ffffff;
   text-shadow: none;
   clip-path: none;
-  border-radius: 999px;
-  border: 2px dashed rgba(255,255,255,0.85);
+  border-radius: 6px;
+  border: 1.5px solid rgba(255,255,255,0.85);
   outline: none;
   outline-offset: 0;
-  box-shadow: 0 12px 24px -10px rgba(190,18,60,0.55);
+  box-shadow: 4px 4px 0 rgba(76,29,149,0.35);
   padding-left: 12px;
   padding-right: 12px;
-  transform: rotate(-6deg);
+  transform: rotate(3deg);
 }
 
 /* Market dot scatter. */
 .halftone {
   background-image:
-    radial-gradient(rgba(5,150,105,.16) 1.6px, transparent 1.7px),
-    radial-gradient(rgba(245,158,11,.16) 1.6px, transparent 1.7px);
-  background-size: 24px 24px;
-  background-position: 0 0, 12px 12px;
+    linear-gradient(rgba(37,99,235,.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(6,182,212,.12) 1px, transparent 1px);
+  background-size: 26px 26px;
+  background-position: 0 0, 0 0;
 }
 
 /* Bunting rule: emerald, amber and coral pennant dashes. */
 .zigzag {
   height: 10px;
   border: none;
-  background-image: repeating-linear-gradient(90deg,#047857 0 12px,#f59e0b 12px 20px,#f43f5e 20px 26px,#fff9ed 26px 32px);
+  background-image: repeating-linear-gradient(45deg,#1d4ed8 0 8px,#06b6d4 8px 13px,#8b5cf6 13px 17px,#edf3fc 17px 24px);
   background-size: auto;
   opacity: 0.95;
-  border-radius: 999px;
+  border-radius: 3px;
 }
 
 /* Market band: deep emerald through green to amber, coral bottom rule. */
 .bazaar-awning {
-  background: linear-gradient(90deg,#022c22,#059669 52%,#f59e0b);
+  background: linear-gradient(90deg,#172554,#2563eb 52%,#06b6d4);
   opacity: 1;
-  box-shadow: 0 10px 22px -14px rgba(2,44,34,.55);
+  box-shadow: 0 10px 22px -14px rgba(23,37,84,.55);
   border: none;
-  border-bottom: 4px solid #f43f5e;
+  border-bottom: 4px solid #7c3aed;
   border-radius: 0;
 }
 
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(236,253,245,0.95) 0%, rgba(110,231,183,0.85) 42%, rgba(245,158,11,0.35) 62%, rgba(245,158,11,0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(239,246,255,0.95) 0%, rgba(147,197,253,0.85) 42%, rgba(6,182,212,0.35) 62%, rgba(6,182,212,0) 76%);
 }
 
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #ffffff 0%, #fcd34d 34%, #10b981 66%, #022c22 100%);
-  box-shadow: 0 0 0 4px rgba(255,249,237,0.9), 0 0 0 12px rgba(245,158,11,0.2), 0 24px 40px -18px rgba(2,44,34,0.35);
-  border: 1px solid rgba(5,150,105,0.4);
+    radial-gradient(circle at 50% 50%, #ffffff 0%, #67e8f9 34%, #3b82f6 66%, #172554 100%);
+  box-shadow: 0 0 0 4px rgba(237,243,252,0.9), 0 0 0 12px rgba(6,182,212,0.2), 0 24px 40px -18px rgba(23,37,84,0.35);
+  border: 1px solid rgba(37,99,235,0.4);
 }
 
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(245,158,11,0.38) 0px,
-    rgba(245,158,11,0.38) 1.5px,
+    rgba(6,182,212,0.38) 0px,
+    rgba(6,182,212,0.38) 1.5px,
     transparent 1.5px,
     transparent 30px,
-    rgba(5,150,105,0.34) 30px,
-    rgba(5,150,105,0.34) 31.5px,
+    rgba(37,99,235,0.34) 30px,
+    rgba(37,99,235,0.34) 31.5px,
     transparent 31.5px,
     transparent 60px
   );
@@ -204,9 +205,9 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 .sun-rays {
   background: repeating-conic-gradient(
     from 8deg at 50% 50%,
-    rgba(5,150,105,0.3) 0deg 5deg,
+    rgba(37,99,235,0.3) 0deg 5deg,
     transparent 5deg 32deg,
-    rgba(245,158,11,0.38) 32deg 37deg,
+    rgba(6,182,212,0.38) 32deg 37deg,
     transparent 37deg 64deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);

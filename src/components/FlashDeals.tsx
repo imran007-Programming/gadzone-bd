@@ -34,11 +34,11 @@ export default function FlashDeals({ products, countdown, onQuickView, onAddToCa
             </div>
             <div className="flex items-center gap-2 text-sm font-bold tracking-wide">
               <span className="text-brand-600/80">Ends in</span>
-              {[hh, mm].map((v, i) => <span key={i} className="rounded-xl bg-gradient-to-b from-brand-700 to-brand-900 px-3.5 py-2 text-lg font-black tabular-nums text-white shadow-[0_0_18px_rgba(4,120,87, 0.35)] ring-1 ring-brand-200/50">{v}</span>)}
+              {[hh, mm].map((v, i) => <span key={i} className="rounded-md bg-gradient-to-b from-brand-700 to-brand-900 px-3.5 py-2 text-lg font-black tabular-nums text-white shadow-[0_0_18px_rgba(4,120,87, 0.35)] ring-1 ring-brand-200/50">{v}</span>)}
               <motion.span
                 animate={reduce ? undefined : { scale: [1, 1.08, 1] }}
                 transition={{ duration: 1, repeat: Infinity, ease: "easeInOut" }}
-                className="rounded-xl bg-gradient-to-b from-brand-700 to-brand-900 px-3.5 py-2 text-lg font-black tabular-nums text-white shadow-[0_0_22px_rgba(4,120,87, 0.35)] ring-2 ring-brand-200/60"
+                className="rounded-md bg-gradient-to-b from-brand-700 to-brand-900 px-3.5 py-2 text-lg font-black tabular-nums text-white shadow-[0_0_22px_rgba(4,120,87, 0.35)] ring-2 ring-brand-200/60"
               >
                 {ss}
               </motion.span>

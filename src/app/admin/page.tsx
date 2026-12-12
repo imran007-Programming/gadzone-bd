@@ -120,7 +120,7 @@ export default function AdminPage() {
         <header className="sticky top-0 z-20 border-b border-[#cffafe] bg-white/90 backdrop-blur lg:static">
           <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3">
             <Link href="/" className="flex shrink-0 items-center gap-2 lg:hidden">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-xl font-black text-white">G</span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-md bg-brand-500 text-xl font-black text-white">G</span>
               <span className="text-base font-black tracking-tight">Gad<span className="text-brand-700">Zone</span> BD</span>
             </Link>
             <div className="min-w-0 flex-1">
@@ -156,7 +156,7 @@ export default function AdminPage() {
               callbackUrl="/admin"
             />
           ) : !isAdmin ? (
-            <div className="mx-auto max-w-md rounded-xl bg-white p-8 text-center shadow-sm ring-1 ring-brand-200">
+            <div className="mx-auto max-w-md rounded-md bg-white p-8 text-center shadow-sm ring-1 ring-brand-200">
               <p className="text-4xl" aria-hidden="true">🔒</p>
               <h1 className="mt-2 text-2xl font-black text-[#1e1b4b]">Access denied — admin only</h1>
               <p className="mt-2 text-sm text-[#1e1b4b]">You are signed in as {session.user.email}, but this account does not have admin access.</p>
@@ -167,7 +167,7 @@ export default function AdminPage() {
               <MobileTabs nav={NAV} active={tab} onSelect={(id) => setTab(id as AdminTab)} />
 
               <Reveal>
-                <p className="mt-4 rounded-xl bg-brand-50 p-3 text-xs font-semibold text-brand-700 ring-1 ring-brand-100">
+                <p className="mt-4 rounded-md bg-brand-50 p-3 text-xs font-semibold text-brand-700 ring-1 ring-brand-100">
                   Demo data — orders are stored in this browser only (localStorage). A real database is needed for multi-device / multi-user orders.
                 </p>
               </Reveal>
@@ -185,7 +185,7 @@ export default function AdminPage() {
                     <div className="lg:col-span-3">
                       <WeeklyChart orders={orders} />
                     </div>
-                    <section className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-brand-200 lg:col-span-2">
+                    <section className="rounded-md bg-white p-5 shadow-sm ring-1 ring-brand-200 lg:col-span-2">
                       <div className="flex items-center justify-between">
                         <h3 className="font-black text-[#1e1b4b]">Low-stock products</h3>
                         <button onClick={() => setTab("products")} className="text-sm font-bold text-brand-700 hover:text-brand-700">View all →</button>
@@ -217,7 +217,7 @@ export default function AdminPage() {
                     ) : (
                       <div className="space-y-3">
                         {recentOrders.map((o) => (
-                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white p-4 shadow-sm ring-1 ring-brand-200">
+                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-md bg-white p-4 shadow-sm ring-1 ring-brand-200">
                             <div className="min-w-0">
                               <p className="font-black text-[#1e1b4b]">{o.id}</p>
                               <p className="truncate text-sm text-[#1e1b4b]">{o.name} · {o.email}</p>
@@ -284,7 +284,7 @@ export default function AdminPage() {
                   </div>
 
                   {showAddNote && (
-                    <p className="rounded-xl bg-brand-50 p-4 text-sm font-semibold text-brand-700 ring-1 ring-brand-100">
+                    <p className="rounded-md bg-brand-50 p-4 text-sm font-semibold text-brand-700 ring-1 ring-brand-100">
                       Adding products is not wired up yet — there is no backend to save a new product. The catalogue below is read-only for now.
                     </p>
                   )}
@@ -305,7 +305,7 @@ export default function AdminPage() {
                   ) : (
                     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                       {filteredProducts.map((p) => (
-                        <article key={p.id} className="overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                        <article key={p.id} className="overflow-hidden rounded-md bg-white shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img src={p.img} alt={p.name} loading="lazy" className="h-40 w-full object-cover" />
                           <div className="p-4">
@@ -337,7 +337,7 @@ export default function AdminPage() {
                   ) : (
                     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                       {customers.map((c) => (
-                        <article key={c.email} className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-brand-200">
+                        <article key={c.email} className="rounded-md bg-white p-5 shadow-sm ring-1 ring-brand-200">
                           <div className="flex items-center gap-3">
                             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-500 text-base font-black text-white">
                               {initials(c.name, c.email)}

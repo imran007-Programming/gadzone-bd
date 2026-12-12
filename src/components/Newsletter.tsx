@@ -26,7 +26,7 @@ export default function Newsletter({ email, onEmailChange, subscribed, onSubscri
           <h2 className="mt-2 text-2xl font-black leading-tight tracking-tight sm:text-[1.75rem]">Get Exclusive Deals 🎁</h2>
           <p className="mt-2.5 text-sm leading-relaxed text-white/90">Newsletter-e join korun — notun product, flash sale ar secret discount code age paben.</p>
           {subscribed ? (
-            <p className="mt-5 rounded-xl bg-white/15 p-4 font-bold text-white ring-1 ring-white/25">✅ Subscribed! Welcome to GadZone BD family.</p>
+            <p className="mt-5 rounded-md bg-white/15 p-4 font-bold text-white ring-1 ring-white/25">✅ Subscribed! Welcome to GadZone BD family.</p>
           ) : (
             <form className="mt-5 flex flex-col gap-3 sm:flex-row" onSubmit={onSubscribe}>
               <input type="email" required value={email} onChange={(e) => onEmailChange(e.target.value)} placeholder="Your email address" className="flex-1 rounded-full bg-white px-5 py-3.5 text-sm text-ink outline-none ring-1 ring-white/40 placeholder:text-mute transition focus:ring-2 focus:ring-white/80" />

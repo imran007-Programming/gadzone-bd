@@ -89,7 +89,7 @@ export default function DashboardPage() {
         <header className="sticky top-0 z-20 border-b border-[#cffafe] bg-white/90 backdrop-blur lg:static">
           <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
             <Link href="/" className="flex shrink-0 items-center gap-2 lg:hidden">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-xl font-black text-white">G</span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-md bg-brand-500 text-xl font-black text-white">G</span>
               <span className="text-base font-black tracking-tight">Gad<span className="text-brand-700">Zone</span> BD</span>
             </Link>
             <div className="min-w-0 flex-1">
@@ -155,7 +155,7 @@ export default function DashboardPage() {
               {tab === "overview" && (
                 <div className="space-y-6 pt-4">
                   <Reveal>
-                    <section className="overflow-hidden rounded-xl bg-gradient-to-r from-brand-700 via-brand-600 to-brand-800 p-6 text-white shadow-lg sm:p-8">
+                    <section className="overflow-hidden rounded-md bg-gradient-to-r from-brand-700 via-brand-600 to-brand-800 p-6 text-white shadow-lg sm:p-8">
                       <p className="text-sm font-bold text-brand-100">Welcome back, {firstName} 👋</p>
                       <h1 className="mt-1 text-2xl font-black tracking-tight sm:text-3xl">Everything about your orders, in one place.</h1>
                       <p className="mt-2 max-w-lg text-sm text-white/90">
@@ -189,7 +189,7 @@ export default function DashboardPage() {
                     ) : (
                       <div className="space-y-3">
                         {recent.map((o) => (
-                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white p-4 shadow-sm ring-1 ring-brand-200">
+                          <div key={o.id} className="flex flex-wrap items-center justify-between gap-3 rounded-md bg-white p-4 shadow-sm ring-1 ring-brand-200">
                             <div className="min-w-0">
                               <p className="font-black text-[#1e1b4b]">{o.id}</p>
                               <p className="truncate text-sm text-[#1e1b4b]">{o.items.map((it) => `${it.name} × ${it.qty}`).join(" · ")}</p>
@@ -207,17 +207,17 @@ export default function DashboardPage() {
                   <section>
                     <h2 className="mb-3 text-lg font-black text-[#1e1b4b]">Quick actions</h2>
                     <div className="grid gap-3 sm:grid-cols-3">
-                      <Link href="/" className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                      <Link href="/" className="rounded-md bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                         <p className="text-2xl" aria-hidden="true">🛍️</p>
                         <p className="mt-2 font-black text-[#1e1b4b]">Shop Now</p>
                         <p className="text-sm text-[#1e1b4b]">Browse deals and new arrivals.</p>
                       </Link>
-                      <button onClick={() => setTab("orders")} className="rounded-xl bg-white p-5 text-left shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                      <button onClick={() => setTab("orders")} className="rounded-md bg-white p-5 text-left shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                         <p className="text-2xl" aria-hidden="true">🚚</p>
                         <p className="mt-2 font-black text-[#1e1b4b]">Track Order</p>
                         <p className="text-sm text-[#1e1b4b]">See the status of every order.</p>
                       </button>
-                      <Link href="/#faq" className="rounded-xl bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
+                      <Link href="/#faq" className="rounded-md bg-white p-5 shadow-sm ring-1 ring-brand-200 transition hover:shadow-md">
                         <p className="text-2xl" aria-hidden="true">💬</p>
                         <p className="mt-2 font-black text-[#1e1b4b]">Support</p>
                         <p className="text-sm text-[#1e1b4b]">Answers to common questions.</p>
@@ -270,7 +270,7 @@ export default function DashboardPage() {
                 <div className="space-y-5 pt-4">
                   <h1 className="text-2xl font-black text-[#1e1b4b]">Profile</h1>
                   <Reveal>
-                    <section className="flex flex-col items-start gap-4 rounded-xl bg-white p-6 shadow-sm ring-1 ring-brand-200 sm:flex-row sm:items-center">
+                    <section className="flex flex-col items-start gap-4 rounded-md bg-white p-6 shadow-sm ring-1 ring-brand-200 sm:flex-row sm:items-center">
                       {session.user.image ? (
                         // eslint-disable-next-line @next/next/no-img-element
                         <img src={session.user.image} alt="" className="h-20 w-20 rounded-full object-cover ring-4 ring-brand-100" />
@@ -288,7 +288,7 @@ export default function DashboardPage() {
                     </section>
                   </Reveal>
 
-                  <section className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-brand-200">
+                  <section className="rounded-md bg-white p-6 shadow-sm ring-1 ring-brand-200">
                     <h2 className="font-black text-[#1e1b4b]">Account info</h2>
                     <dl className="mt-4 grid gap-4 text-sm sm:grid-cols-2">
                       <div><dt className="font-semibold text-[#1e1b4b]">Full name</dt><dd className="mt-0.5 font-bold text-[#1e1b4b]">{session.user.name ?? "—"}</dd></div>
@@ -298,12 +298,12 @@ export default function DashboardPage() {
                     </dl>
                   </section>
 
-                  <section className="rounded-xl bg-brand-50 p-5 ring-1 ring-brand-100">
+                  <section className="rounded-md bg-brand-50 p-5 ring-1 ring-brand-100">
                     <h2 className="font-black text-[#1e1b4b]">🔒 Signed in with Google</h2>
                     <p className="mt-1 text-sm text-[#1e1b4b]">Your account is protected by your Google sign-in. GadZone BD never sees or stores your Google password.</p>
                   </section>
 
-                  <section className="rounded-xl bg-brand-50 p-5 ring-1 ring-brand-100">
+                  <section className="rounded-md bg-brand-50 p-5 ring-1 ring-brand-100">
                     <h2 className="font-black text-brand-700">✏️ Profile editing</h2>
                     <p className="mt-1 text-sm text-brand-700">Profile edits are not available yet — there is no backend connected to save changes. Your name, email and photo come from your Google account for now.</p>
                   </section>

@@ -49,7 +49,7 @@ export default function CartDrawer({ open, cartDetailed, cartCount, promo, promo
               {cartDetailed.length === 0 ? (
                 <p className="mt-10 text-center text-ink">Your cart is empty 🛍️<br /><button onClick={onClose} className="mt-3 font-bold text-brand-700">Continue Shopping →</button></p>
               ) : cartDetailed.map((i) => (
-                <div key={i.id} className="mb-3 flex gap-3 rounded-xl border border-brand-200 bg-white p-3 shadow-sm">
+                <div key={i.id} className="mb-3 flex gap-3 rounded-md border border-brand-200 bg-white p-3 shadow-sm">
                   <div className="h-20 w-20 shrink-0 overflow-hidden rounded-2xl ring-1 ring-brand-200"><ProductImage product={i} /></div>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-sm font-bold tracking-tight text-ink">{i.name}</p>
