@@ -30,13 +30,13 @@ const ORBS = [
 
 // Terracotta Clay Atelier sparks rising through the emerald studio field.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#ea580c" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#4d662e" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#4d662e" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#4d662e" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#4d662e" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#5f7d3a" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ca8a04" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#4f46e5" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0891b2" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0891b2" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#0891b2" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0891b2" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#06b6d4" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#c026d3" },
 ];
 
 // Terracotta Clay Atelier sparks scattered through the cool air.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Terracotta Clay Atelier glow over the stage */}
-      <div className="relative bg-gradient-to-br from-[#ffedd5] via-[#fff4e6] to-[#ffe4e6]">
+      <div className="relative bg-gradient-to-br from-[#e0e7ff] via-[#eef2f7] to-[#fae8ff]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#5f7d3a", "#ea580c", "#4d662e", "#ca8a04"];
+              const colors = ["#06b6d4", "#4f46e5", "#0891b2", "#c026d3"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Terracotta Clay Atelier ticker: deep-emerald band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#431407] via-[#ea580c] to-[#4d662e] py-3 shadow-[0_10px_30px_-12px_rgba(67,20,7, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#1e1b4b] via-[#4f46e5] to-[#0891b2] py-3 shadow-[0_10px_30px_-12px_rgba(67,20,7, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
