@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Indigo Lantern ticker: deep-plum band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#064e3b] via-[#059669] to-[#e11d48] py-3 shadow-[0_10px_30px_-12px_rgba(6,35,26, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#571b0d] via-[#c7431f] to-[#0f766e] py-3 shadow-[0_10px_30px_-12px_rgba(6,35,26, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
