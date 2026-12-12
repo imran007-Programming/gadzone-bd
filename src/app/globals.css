@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  /* Cobalt Blueprint Observatory: original direction — cool slate paper,
-     cobalt-indigo primary, cyan accent, fuchsia highlights and prices.
-     Cards are sharp 14px blueprint tiles with a hard offset shadow and left bar.
-     Headlines are uppercase Archivo with indigo block accents. */
+  /* Emerald Palm Market: original direction — warm cream paper, deep emerald
+     primary, amber accent, coral-rose highlights and prices. Cards are soft
+     28px pill-cornered tiles with diffuse shadows and a top colour ribbon.
+     Headlines are sentence-case Archivo with an amber underline highlight. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#eef2ff; --color-brand-100:#e0e7ff; --color-brand-200:#c7d2fe; --color-brand-300:#a5b4fc; --color-brand-400:#818cf8; --color-brand-500:#6366f1; --color-brand-600:#4f46e5; --color-brand-700:#4338ca; --color-brand-800:#3730a3; --color-brand-900:#312e81; --color-brand-950:#1e1b4b;
-  --color-brand:#4f46e5; --color-brand-dark:#4338ca; --color-brand-deep:#1e1b4b;
-  --color-gold-50:#ecfeff; --color-gold-100:#cffafe; --color-gold-200:#a5f3fc; --color-gold-300:#67e8f9; --color-gold-400:#22d3ee; --color-gold-500:#06b6d4; --color-gold-600:#0891b2; --color-gold-700:#0e7490; --color-gold-800:#155e75; --color-gold-900:#164e63; --color-gold-950:#083344;
-  --color-gold:#0891b2; --color-gold-deep:#155e75; --color-gold-soft:#cffafe;
-  --color-popblue-50:#fdf4ff; --color-popblue-100:#fae8ff; --color-popblue-200:#f5d0fe; --color-popblue-300:#f0abfc; --color-popblue-400:#e879f9; --color-popblue-500:#d946ef; --color-popblue-600:#c026d3; --color-popblue-700:#a21caf; --color-popblue-800:#86198f; --color-popblue-900:#701a75; --color-popblue-950:#4a044e;
-  --color-popblue:#c026d3; --color-popblue-deep:#86198f; --color-popblue-soft:#fae8ff;
-  --color-popsky-50:#fdf4ff; --color-popsky-100:#fae8ff; --color-popsky-200:#f5d0fe; --color-popsky-300:#f0abfc; --color-popsky-400:#e879f9; --color-popsky-500:#d946ef; --color-popsky-600:#c026d3; --color-popsky-700:#a21caf; --color-popsky-800:#86198f; --color-popsky-900:#701a75; --color-popsky-950:#4a044e;
-  --color-poprose-200:#c7d2fe; --color-poprose-300:#a5b4fc; --color-poprose-400:#818cf8; --color-poprose-500:#c026d3; --color-poprose-600:#4f46e5; --color-poprose-700:#4338ca; --color-poprose-800:#3730a3;
-  --color-ink:#0f172a; --color-paper:#eef2f7; --color-mute:#475569; --color-card:#ffffff; --color-deep:#1e1b4b;
+  --color-brand-50:#ecfdf5; --color-brand-100:#d1fae5; --color-brand-200:#a7f3d0; --color-brand-300:#6ee7b7; --color-brand-400:#34d399; --color-brand-500:#10b981; --color-brand-600:#059669; --color-brand-700:#047857; --color-brand-800:#065f46; --color-brand-900:#064e3b; --color-brand-950:#022c22;
+  --color-brand:#059669; --color-brand-dark:#047857; --color-brand-deep:#022c22;
+  --color-gold-50:#fffbeb; --color-gold-100:#fef3c7; --color-gold-200:#fde68a; --color-gold-300:#fcd34d; --color-gold-400:#fbbf24; --color-gold-500:#f59e0b; --color-gold-600:#d97706; --color-gold-700:#b45309; --color-gold-800:#92400e; --color-gold-900:#78350f; --color-gold-950:#451a03;
+  --color-gold:#d97706; --color-gold-deep:#92400e; --color-gold-soft:#fef3c7;
+  --color-popblue-50:#fff1f2; --color-popblue-100:#ffe4e6; --color-popblue-200:#fecdd3; --color-popblue-300:#fda4af; --color-popblue-400:#fb7185; --color-popblue-500:#f43f5e; --color-popblue-600:#e11d48; --color-popblue-700:#be123c; --color-popblue-800:#9f1239; --color-popblue-900:#881337; --color-popblue-950:#4c0519;
+  --color-popblue:#e11d48; --color-popblue-deep:#9f1239; --color-popblue-soft:#ffe4e6;
+  --color-popsky-50:#fff1f2; --color-popsky-100:#ffe4e6; --color-popsky-200:#fecdd3; --color-popsky-300:#fda4af; --color-popsky-400:#fb7185; --color-popsky-500:#f43f5e; --color-popsky-600:#e11d48; --color-popsky-700:#be123c; --color-popsky-800:#9f1239; --color-popsky-900:#881337; --color-popsky-950:#4c0519;
+  --color-poprose-200:#a7f3d0; --color-poprose-300:#6ee7b7; --color-poprose-400:#34d399; --color-poprose-500:#e11d48; --color-poprose-600:#059669; --color-poprose-700:#047857; --color-poprose-800:#065f46;
+  --color-ink:#12211c; --color-paper:#fff9ed; --color-mute:#5b6b62; --color-card:#fffdf7; --color-deep:#022c22;
 }
 
 html { scroll-behavior: smooth; }
@@ -29,27 +29,26 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #eef2f7;
+  background-color: #fff9ed;
   background-image:
-    radial-gradient(ellipse 50% 30% at 100% -4%, rgba(6,182,212,0.22) 0%, rgba(6,182,212,0) 70%),
-    radial-gradient(ellipse 42% 26% at 0% 0%, rgba(217,70,239,0.16) 0%, rgba(217,70,239,0) 70%),
-    linear-gradient(rgba(79,70,229,0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(79,70,229,0.07) 1px, transparent 1px);
-  background-size: auto, auto, 28px 28px, 28px 28px;
-  color: #0f172a;
+    radial-gradient(ellipse 52% 30% at 100% -4%, rgba(245,158,11,0.20) 0%, rgba(245,158,11,0) 70%),
+    radial-gradient(ellipse 44% 26% at 0% 0%, rgba(16,185,129,0.18) 0%, rgba(16,185,129,0) 70%),
+    radial-gradient(rgba(5,150,105,0.10) 1.4px, transparent 1.5px);
+  background-size: auto, auto, 26px 26px;
+  color: #12211c;
 }
-::selection { background: #4f46e5; color: #ffffff; }
+::selection { background: #059669; color: #ffffff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #1e1b4b, #4f46e5, #d946ef); border-radius: 4px; border: 2px solid #eef2f7; }
-::-webkit-scrollbar-track { background: #c7d2fe; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #047857, #f59e0b, #f43f5e); border-radius: 999px; border: 2px solid #fff9ed; }
+::-webkit-scrollbar-track { background: #fef3c7; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-/* Blueprint type: uppercase Archivo headlines;
-   the accent word is a solid indigo block. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.04; text-transform: uppercase; letter-spacing: -0.01em; text-wrap: balance; }
+/* Market type: sentence-case Archivo headlines;
+   the accent word sits on a soft amber marker sweep. */
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.08; text-transform: none; letter-spacing: -0.02em; text-wrap: balance; }
 h3 { font-family: var(--font-space), ui-sans-serif, system-ui, sans-serif; font-weight: 700; letter-spacing: 0; line-height: 1.25; text-transform: none; text-wrap: balance; }
-h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #ffffff; display: inline-block; padding: 0.02em 0.34em; border: 2px solid #1e1b4b; background: linear-gradient(135deg,#4f46e5,#c026d3); box-shadow: 5px 5px 0 rgba(6,182,212,0.55); border-radius: 6px; transform: rotate(1deg); text-decoration: none; }
+h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #065f46; display: inline-block; padding: 0 0.12em; background: linear-gradient(180deg, transparent 58%, rgba(251,191,36,0.65) 58%, rgba(251,191,36,0.65) 94%, transparent 94%); border-radius: 4px; transform: rotate(-1deg); text-decoration: none; }
 
 @keyframes studio-fall {
   0% { transform: translateY(-6px) rotate(-0.4deg); opacity: 0.55; }
@@ -88,112 +87,113 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 }
 .pop-ticker { animation: studio-ticker 48s linear infinite; }
 
-/* Blueprint stripe: indigo, cyan and fuchsia ticks. */
+/* Market ribbon: emerald, amber and coral dashes on a pill track. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(90deg,#1e1b4b 0 18px,#06b6d4 18px 26px,#d946ef 26px 32px,transparent 32px 44px);
-  border-radius: 2px;
+  background-image: repeating-linear-gradient(90deg,#047857 0 18px,#f59e0b 18px 26px,#f43f5e 26px 32px,transparent 32px 44px);
+  border-radius: 999px;
   opacity: 0.95;
 }
 
-/* Blueprint tile: sharp 14px corners, navy hairline border,
-   hard offset shadow, left indigo-to-cyan bar; hover shifts into the shadow. */
+/* Market tile: soft 28px corners, mint hairline border, diffuse warm shadow,
+   top emerald-to-coral ribbon; hover floats gently upward. */
 .pop-lift {
   position: relative;
-  border: 1.5px solid rgba(30,27,75,0.55);
+  border: 1px solid rgba(167,243,208,0.9);
   outline: none; outline-offset: 0;
-  box-shadow: 7px 7px 0 rgba(79,70,229,0.20), 0 14px 28px -18px rgba(49,46,129,0.45);
-  background: #ffffff; border-radius: 14px;
+  box-shadow: 0 18px 38px -22px rgba(6,78,59,0.35), 0 4px 14px -8px rgba(217,119,6,0.25);
+  background: #fffdf7; border-radius: 28px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   overflow: hidden;
 }
 .pop-lift::before {
-  content: ""; position: absolute; left: 0; right: auto; top: 14%; bottom: 14%;
-  width: 5px; height: auto; transform: none;
-  border-radius: 0 999px 999px 0;
-  background: linear-gradient(180deg,#d946ef,#4f46e5 55%,#06b6d4);
+  content: ""; position: absolute; left: 12%; right: 12%; top: 0; bottom: auto;
+  width: auto; height: 5px; transform: none;
+  border-radius: 0 0 999px 999px;
+  background: linear-gradient(90deg,#10b981,#f59e0b 55%,#f43f5e);
   z-index: 1;
 }
 .pop-lift:hover {
-  transform: translate(-3px,-3px);
-  border-color: rgba(79,70,229,0.85);
-  box-shadow: 11px 11px 0 rgba(6,182,212,0.35), 0 22px 36px -20px rgba(55,48,163,0.55);
+  transform: translateY(-6px);
+  border-color: rgba(52,211,153,0.8);
+  box-shadow: 0 30px 52px -24px rgba(6,78,59,0.45), 0 10px 24px -12px rgba(244,63,94,0.30);
 }
 
-/* Frosted blueprint pane, sharp corners, navy edge, offset shadow. */
+/* Frosted cream pane, pill corners, mint edge, diffuse shadow. */
 .pop-glass {
-  background: rgba(238,242,255,0.88);
+  background: rgba(255,249,237,0.88);
   backdrop-filter: blur(12px) saturate(1.2);
   -webkit-backdrop-filter: blur(12px) saturate(1.2);
-  border: 1.5px solid rgba(30,27,75,0.45);
-  border-radius: 14px;
-  box-shadow: 8px 8px 0 rgba(79,70,229,0.18), 0 20px 40px -24px rgba(49,46,129,0.45);
+  border: 1px solid rgba(167,243,208,0.9);
+  border-radius: 28px;
+  box-shadow: 0 24px 48px -26px rgba(6,78,59,0.40);
 }
 
-/* Price seal: a cyan blueprint tag, tilted clockwise, squarish corners. */
+/* Price seal: a coral market sticker, tilted counter-clockwise, fully round. */
 .starburst {
-  background: radial-gradient(circle at 35% 30%, #ecfeff, #22d3ee 55%, #0891b2);
-  color: #1e1b4b;
+  background: radial-gradient(circle at 35% 30%, #ffe4e6, #fb7185 55%, #e11d48);
+  color: #ffffff;
   text-shadow: none;
   clip-path: none;
-  border-radius: 8px;
-  border: 2px solid #1e1b4b;
+  border-radius: 999px;
+  border: 2px dashed rgba(255,255,255,0.85);
   outline: none;
   outline-offset: 0;
-  box-shadow: 4px 4px 0 rgba(30,27,75,0.85);
+  box-shadow: 0 12px 24px -10px rgba(190,18,60,0.55);
   padding-left: 12px;
   padding-right: 12px;
-  transform: rotate(5deg);
+  transform: rotate(-6deg);
 }
 
-/* Blueprint crosshatch scatter. */
+/* Market dot scatter. */
 .halftone {
   background-image:
-    linear-gradient(rgba(79,70,229,.14) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(6,182,212,.14) 1px, transparent 1px);
-  background-size: 20px 20px;
+    radial-gradient(rgba(5,150,105,.16) 1.6px, transparent 1.7px),
+    radial-gradient(rgba(245,158,11,.16) 1.6px, transparent 1.7px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
 }
 
-/* Drafting rule: navy, cyan and fuchsia ticks. */
+/* Bunting rule: emerald, amber and coral pennant dashes. */
 .zigzag {
   height: 10px;
   border: none;
-  background-image: repeating-linear-gradient(90deg,#1e1b4b 0 12px,#06b6d4 12px 20px,#d946ef 20px 26px,#ffffff 26px 32px);
+  background-image: repeating-linear-gradient(90deg,#047857 0 12px,#f59e0b 12px 20px,#f43f5e 20px 26px,#fff9ed 26px 32px);
   background-size: auto;
   opacity: 0.95;
   border-radius: 999px;
 }
 
-/* Blueprint band: deep navy through indigo to cyan, fuchsia bottom rule. */
+/* Market band: deep emerald through green to amber, coral bottom rule. */
 .bazaar-awning {
-  background: linear-gradient(90deg,#1e1b4b,#4f46e5 52%,#0891b2);
+  background: linear-gradient(90deg,#022c22,#059669 52%,#f59e0b);
   opacity: 1;
-  box-shadow: 0 10px 22px -14px rgba(30,27,75,.55);
+  box-shadow: 0 10px 22px -14px rgba(2,44,34,.55);
   border: none;
-  border-bottom: 4px solid #d946ef;
+  border-bottom: 4px solid #f43f5e;
   border-radius: 0;
 }
 
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(238,242,255,0.95) 0%, rgba(165,180,252,0.85) 42%, rgba(6,182,212,0.35) 62%, rgba(6,182,212,0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(236,253,245,0.95) 0%, rgba(110,231,183,0.85) 42%, rgba(245,158,11,0.35) 62%, rgba(245,158,11,0) 76%);
 }
 
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #ffffff 0%, #67e8f9 34%, #6366f1 66%, #1e1b4b 100%);
-  box-shadow: 0 0 0 4px rgba(238,242,255,0.9), 0 0 0 12px rgba(6,182,212,0.2), 0 24px 40px -18px rgba(30,27,75,0.35);
-  border: 1px solid rgba(79,70,229,0.4);
+    radial-gradient(circle at 50% 50%, #ffffff 0%, #fcd34d 34%, #10b981 66%, #022c22 100%);
+  box-shadow: 0 0 0 4px rgba(255,249,237,0.9), 0 0 0 12px rgba(245,158,11,0.2), 0 24px 40px -18px rgba(2,44,34,0.35);
+  border: 1px solid rgba(5,150,105,0.4);
 }
 
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(6,182,212,0.38) 0px,
-    rgba(6,182,212,0.38) 1.5px,
+    rgba(245,158,11,0.38) 0px,
+    rgba(245,158,11,0.38) 1.5px,
     transparent 1.5px,
     transparent 30px,
-    rgba(79,70,229,0.34) 30px,
-    rgba(79,70,229,0.34) 31.5px,
+    rgba(5,150,105,0.34) 30px,
+    rgba(5,150,105,0.34) 31.5px,
     transparent 31.5px,
     transparent 60px
   );
@@ -204,9 +204,9 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 .sun-rays {
   background: repeating-conic-gradient(
     from 8deg at 50% 50%,
-    rgba(79,70,229,0.3) 0deg 5deg,
+    rgba(5,150,105,0.3) 0deg 5deg,
     transparent 5deg 32deg,
-    rgba(6,182,212,0.38) 32deg 37deg,
+    rgba(245,158,11,0.38) 32deg 37deg,
     transparent 37deg 64deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
