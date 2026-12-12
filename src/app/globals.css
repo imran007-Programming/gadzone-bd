@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  /* Terracotta Kiln: original direction — warm sand ground with a fine
-     dot grid, fired-clay terracotta primary, sage accent, plum prices.
-     Cards are soft arch-topped panels with a top kiln stripe and a warm
-     dropped shadow. Headlines are sentence-case Archivo, tightly tracked. */
+  /* Cobalt Circuit: original direction — icy blueprint ground with a fine
+     line grid, cobalt primary, chartreuse accent, fuchsia prices.
+     Cards are near-square panels with a hard offset shadow and a top
+     circuit stripe. Headlines are uppercase Archivo. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#fff4ed; --color-brand-100:#ffe6d5; --color-brand-200:#fdccab; --color-brand-300:#fba677; --color-brand-400:#f67a3c; --color-brand-500:#e85a17; --color-brand-600:#c2410c; --color-brand-700:#9a3412; --color-brand-800:#7c2d12; --color-brand-900:#5b210d; --color-brand-950:#2b1006;
-  --color-brand:#9a3412; --color-brand-dark:#7c2d12; --color-brand-deep:#2b1006;
-  --color-gold-50:#f4f7ed; --color-gold-100:#e6edd6; --color-gold-200:#cdd9b0; --color-gold-300:#aebf84; --color-gold-400:#8aa15c; --color-gold-500:#6b8342; --color-gold-600:#526733; --color-gold-700:#415228; --color-gold-800:#344221; --color-gold-900:#1e2a12; --color-gold-950:#101806;
-  --color-gold:#526733; --color-gold-deep:#415228; --color-gold-soft:#e6edd6;
-  --color-popblue-50:#faf0f5; --color-popblue-100:#f3dcea; --color-popblue-200:#e5b8d0; --color-popblue-300:#d189b0; --color-popblue-400:#b95c8c; --color-popblue-500:#9d3f70; --color-popblue-600:#7f2d58; --color-popblue-700:#662347; --color-popblue-800:#4d1a36; --color-popblue-900:#2e0f20; --color-popblue-950:#1a0812;
-  --color-popblue:#7f2d58; --color-popblue-deep:#662347; --color-popblue-soft:#f3dcea;
-  --color-popsky-50:#fdf6ec; --color-popsky-100:#fae8c8; --color-popsky-200:#f3d194; --color-popsky-300:#e9b45e; --color-popsky-400:#d99432; --color-popsky-500:#bc7418; --color-popsky-600:#96590f; --color-popsky-700:#74450c; --color-popsky-800:#543209; --color-popsky-900:#331f05; --color-popsky-950:#1d1102;
-  --color-poprose-200:#cdd9b0; --color-poprose-300:#aebf84; --color-poprose-400:#8aa15c; --color-poprose-500:#6b8342; --color-poprose-600:#526733; --color-poprose-700:#415228; --color-poprose-800:#344221;
-  --color-ink:#2b1810; --color-paper:#faf3e8; --color-mute:#7a5c4d; --color-card:#fffdf8; --color-deep:#2b1006;
+  --color-brand-50:#eff6ff; --color-brand-100:#dbeafe; --color-brand-200:#bfdbfe; --color-brand-300:#93c5fd; --color-brand-400:#60a5fa; --color-brand-500:#2563eb; --color-brand-600:#1d4ed8; --color-brand-700:#1e40af; --color-brand-800:#1e3a8a; --color-brand-900:#172554; --color-brand-950:#0a1128;
+  --color-brand:#1e40af; --color-brand-dark:#1e3a8a; --color-brand-deep:#0a1128;
+  --color-gold-50:#f7fee7; --color-gold-100:#ecfccb; --color-gold-200:#d9f99d; --color-gold-300:#bef264; --color-gold-400:#a3e635; --color-gold-500:#65a30d; --color-gold-600:#4d7c0f; --color-gold-700:#3f6212; --color-gold-800:#365314; --color-gold-900:#1a2e05; --color-gold-950:#0f1d02;
+  --color-gold:#4d7c0f; --color-gold-deep:#3f6212; --color-gold-soft:#ecfccb;
+  --color-popblue-50:#fdf4ff; --color-popblue-100:#fae8ff; --color-popblue-200:#f5d0fe; --color-popblue-300:#e879f9; --color-popblue-400:#d946ef; --color-popblue-500:#c026d3; --color-popblue-600:#a21caf; --color-popblue-700:#86198f; --color-popblue-800:#701a75; --color-popblue-900:#4a044e; --color-popblue-950:#2e0233;
+  --color-popblue:#a21caf; --color-popblue-deep:#86198f; --color-popblue-soft:#fae8ff;
+  --color-popsky-50:#ecfeff; --color-popsky-100:#cffafe; --color-popsky-200:#a5f3fc; --color-popsky-300:#67e8f9; --color-popsky-400:#22d3ee; --color-popsky-500:#06b6d4; --color-popsky-600:#0891b2; --color-popsky-700:#0e7490; --color-popsky-800:#155e75; --color-popsky-900:#164e63; --color-popsky-950:#083344;
+  --color-poprose-200:#d9f99d; --color-poprose-300:#bef264; --color-poprose-400:#a3e635; --color-poprose-500:#65a30d; --color-poprose-600:#4d7c0f; --color-poprose-700:#3f6212; --color-poprose-800:#365314;
+  --color-ink:#0f172a; --color-paper:#e8eef7; --color-mute:#475569; --color-card:#ffffff; --color-deep:#0a1128;
 }
 
 html { scroll-behavior: smooth; }
@@ -29,23 +29,24 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #faf3e8;
+  background-color: #e8eef7;
   background-image:
-    radial-gradient(ellipse 55% 32% at 100% -4%, rgba(232,90,23,0.16) 0%, rgba(232,90,23,0) 70%),
-    radial-gradient(ellipse 50% 30% at 0% 0%, rgba(107,131,66,0.16) 0%, rgba(107,131,66,0) 70%),
-    radial-gradient(rgba(154,52,18,0.13) 1.2px, transparent 1.3px);
-  background-size: auto, auto, 22px 22px;
-  color: #2b1810;
+    radial-gradient(ellipse 55% 32% at 100% -4%, rgba(37,99,235,0.18) 0%, rgba(37,99,235,0) 70%),
+    radial-gradient(ellipse 50% 30% at 0% 0%, rgba(101,163,13,0.16) 0%, rgba(101,163,13,0) 70%),
+    linear-gradient(rgba(30,64,175,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30,64,175,0.07) 1px, transparent 1px);
+  background-size: auto, auto, 28px 28px, 28px 28px;
+  color: #0f172a;
 }
-::selection { background: #6b8342; color: #ffffff; }
+::selection { background: #65a30d; color: #ffffff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #e85a17, #6b8342); border-radius: 999px; border: 2px solid #faf3e8; }
-::-webkit-scrollbar-track { background: #ffe6d5; border-radius: 999px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #2563eb, #65a30d); border-radius: 999px; border: 2px solid #e8eef7; }
+::-webkit-scrollbar-track { background: #dbeafe; border-radius: 999px; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-/* Kiln type: sentence-case Archivo headlines, tight tracking. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.12; text-transform: none; letter-spacing: -0.02em; text-wrap: balance; }
+/* Circuit type: uppercase Archivo headlines. */
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.12; text-transform: uppercase; letter-spacing: 0.01em; text-wrap: balance; }
 .pop-fall { animation: studio-fall 9s ease-in-out infinite alternate; }
 @keyframes studio-fall {
   0% { transform: translateY(-6px); opacity: 0.75; }
@@ -82,111 +83,111 @@ h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 }
 .pop-ticker { animation: studio-ticker 48s linear infinite; }
 
-/* Kiln ribbon: terracotta, sage and plum fired stripes. */
+/* Circuit ribbon: cobalt, chartreuse and fuchsia stripes. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(90deg,#e85a17 0 18px,transparent 18px 24px,#6b8342 24px 42px,transparent 42px 48px,#7f2d58 48px 66px,transparent 66px 72px);
+  background-image: repeating-linear-gradient(90deg,#2563eb 0 18px,transparent 18px 24px,#65a30d 24px 42px,transparent 42px 48px,#a21caf 48px 66px,transparent 66px 72px);
   border-radius: 999px;
   opacity: 0.95;
 }
 
-/* Terracotta Kiln panel: arch top, warm border, top kiln stripe,
-   soft dropped shadow; hover lifts straight up. */
+/* Cobalt Circuit panel: near-square, hard offset shadow, top stripe;
+   hover shifts up-left and the shadow grows. */
 .pop-lift {
   position: relative;
-  border: 1px solid rgba(154,52,18,0.20);
+  border: 2px solid rgba(30,64,175,0.28);
   outline: none; outline-offset: 0;
-  box-shadow: 0 20px 36px -22px rgba(67,20,7,0.38);
-  background: #fffdf8; border-radius: 30px 30px 18px 18px;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: 6px 6px 0 rgba(10,17,40,0.16);
+  background: #ffffff; border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   overflow: hidden;
 }
 .pop-lift::before {
-  content: ""; position: absolute; left: 22px; right: 22px; top: 0; bottom: auto;
+  content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: auto;
   width: auto; height: 5px; transform: none;
-  border-radius: 0 0 999px 999px;
-  background: linear-gradient(90deg,#e85a17,#d99432 48%,#6b8342);
+  border-radius: 0;
+  background: linear-gradient(90deg,#2563eb,#22d3ee 48%,#a3e635);
   z-index: 2;
 }
 .pop-lift:hover {
-  transform: translateY(-6px);
-  border-color: rgba(232,90,23,0.5);
-  box-shadow: 0 30px 48px -22px rgba(67,20,7,0.45);
+  transform: translate(-2px,-4px);
+  border-color: rgba(37,99,235,0.65);
+  box-shadow: 10px 12px 0 rgba(10,17,40,0.20);
 }
 
-/* Warm frosted pane, arch corners. */
+/* Icy frosted pane, square corners. */
 .pop-glass {
-  background: rgba(253,246,236,0.92);
+  background: rgba(236,254,255,0.92);
   backdrop-filter: blur(16px) saturate(1.25);
   -webkit-backdrop-filter: blur(16px) saturate(1.25);
-  border: 1px solid rgba(154,52,18,0.22);
-  border-radius: 30px 30px 18px 18px;
-  box-shadow: 0 24px 44px -24px rgba(67,20,7,0.38);
+  border: 1px solid rgba(30,64,175,0.22);
+  border-radius: 8px;
+  box-shadow: 8px 8px 0 rgba(10,17,40,0.38);
 }
 
-/* Price tag: a sage leaf badge, tilted counter-clockwise. */
+/* Price tag: a chartreuse square badge, tilted clockwise. */
 .starburst {
-  background: radial-gradient(circle at 32% 28%, #aebf84, #526733 80%);
+  background: radial-gradient(circle at 32% 28%, #bef264, #4d7c0f 80%);
   color: #ffffff;
   text-shadow: none;
   clip-path: none;
-  border-radius: 999px 6px 999px 6px;
-  border: 2px solid rgba(253,246,236,0.9);
-  outline: 2px dashed rgba(232,90,23,0.55);
+  border-radius: 6px;
+  border: 2px solid rgba(236,254,255,0.9);
+  outline: 2px solid rgba(37,99,235,0.55);
   outline-offset: 3px;
-  box-shadow: 0 14px 28px -12px rgba(30,42,18,0.55);
+  box-shadow: 0 14px 28px -12px rgba(26,46,5,0.55);
   padding-left: 10px;
   padding-right: 10px;
-  transform: rotate(-8deg);
+  transform: rotate(6deg);
 }
 
-/* Kiln dot field. */
+/* Circuit dot field. */
 .halftone {
-  background-image: radial-gradient(rgba(194,65,12,.18) 1.4px, transparent 1.5px), radial-gradient(rgba(107,131,66,.16) 1.2px, transparent 1.3px);
+  background-image: radial-gradient(rgba(29,78,216,.18) 1.4px, transparent 1.5px), radial-gradient(rgba(101,163,13,.16) 1.2px, transparent 1.3px);
   background-size: 20px 20px, 28px 28px;
   background-position: 0 0, 10px 14px;
 }
 
-/* Striped kiln rule. */
+/* Striped circuit rule. */
 .zigzag {
   height: 8px;
   border: none;
-  background-image: repeating-linear-gradient(90deg,#e85a17 0 18px,transparent 18px 24px,#6b8342 24px 42px,transparent 42px 48px,#7f2d58 48px 66px,transparent 66px 72px);
+  background-image: repeating-linear-gradient(90deg,#2563eb 0 18px,transparent 18px 24px,#65a30d 24px 42px,transparent 42px 48px,#a21caf 48px 66px,transparent 66px 72px);
   background-size: auto;
   opacity: 0.95;
   border-radius: 999px;
 }
 
-/* Kiln band: deep fired brown through terracotta to sage. */
+/* Circuit band: deep navy through cobalt to chartreuse. */
 .bazaar-awning {
-  background: linear-gradient(90deg,#2b1006,#9a3412 45%,#e85a17 72%,#6b8342);
+  background: linear-gradient(90deg,#0a1128,#1e40af 45%,#2563eb 72%,#65a30d);
   opacity: 1;
-  box-shadow: 0 16px 32px -18px rgba(67,20,7,.55);
+  box-shadow: 0 16px 32px -18px rgba(10,17,40,.55);
   border: none;
-  border-bottom: 3px solid #aebf84;
+  border-bottom: 3px solid #bef264;
   border-radius: 0;
 }
 
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(253,246,236,0.95) 0%, rgba(253,204,171,0.85) 42%, rgba(174,191,132,0.34) 62%, rgba(174,191,132,0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(236,254,255,0.95) 0%, rgba(191,219,254,0.85) 42%, rgba(190,242,100,0.34) 62%, rgba(190,242,100,0) 76%);
 }
 
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #fffdf8 0%, #fae8c8 34%, #e85a17 66%, #2b1006 100%);
-  box-shadow: 0 0 0 4px rgba(250,243,232,0.9), 0 0 0 12px rgba(107,131,66,0.22), 0 24px 40px -18px rgba(67,20,7,0.42);
-  border: 1px solid rgba(154,52,18,0.45);
+    radial-gradient(circle at 50% 50%, #ffffff 0%, #cffafe 34%, #2563eb 66%, #0a1128 100%);
+  box-shadow: 0 0 0 4px rgba(232,238,247,0.9), 0 0 0 12px rgba(101,163,13,0.22), 0 24px 40px -18px rgba(10,17,40,0.42);
+  border: 1px solid rgba(30,64,175,0.45);
 }
 
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(232,90,23,0.4) 0px,
-    rgba(232,90,23,0.4) 1.5px,
+    rgba(37,99,235,0.4) 0px,
+    rgba(37,99,235,0.4) 1.5px,
     transparent 1.5px,
     transparent 30px,
-    rgba(107,131,66,0.38) 30px,
-    rgba(107,131,66,0.38) 31.5px,
+    rgba(101,163,13,0.38) 30px,
+    rgba(101,163,13,0.38) 31.5px,
     transparent 31.5px,
     transparent 60px
   );
@@ -197,9 +198,9 @@ h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 .sun-rays {
   background: repeating-conic-gradient(
     from 8deg at 50% 50%,
-    rgba(232,90,23,0.3) 0deg 5deg,
+    rgba(37,99,235,0.3) 0deg 5deg,
     transparent 5deg 32deg,
-    rgba(107,131,66,0.38) 32deg 37deg,
+    rgba(101,163,13,0.38) 32deg 37deg,
     transparent 37deg 64deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
