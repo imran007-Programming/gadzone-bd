@@ -1,23 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  /* Emerald Observatory: original direction — pale mint paper ruled with a
-     fine survey grid, emerald primary, lime accent, deep-teal prices.
-     Cards have asymmetric corners (12px, sweeping to 34px bottom-right),
-     a vertical emerald-to-lime spine on the left edge and a hard offset
-     shadow. Headlines are uppercase Archivo; the accent word is dark
-     type on a lime marker tag. */
+  /* Velvet Copper Arcade: original direction — warm blush paper with a
+     fine dot field, wine-rose primary, copper-amber accent, indigo prices.
+     Cards are pillowy 28px rounds with a gradient ribbon across the top
+     and a soft diffuse shadow. Headlines are sentence-case Archivo; the
+     accent word is white type in a tilted plum pill. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#ecfdf5; --color-brand-100:#d1fae5; --color-brand-200:#a7f3d0; --color-brand-300:#6ee7b7; --color-brand-400:#34d399; --color-brand-500:#10b981; --color-brand-600:#059669; --color-brand-700:#047857; --color-brand-800:#065f46; --color-brand-900:#064e3b; --color-brand-950:#022c22;
-  --color-brand:#047857; --color-brand-dark:#065f46; --color-brand-deep:#022c22;
-  --color-gold-50:#f7fee7; --color-gold-100:#ecfccb; --color-gold-200:#d9f99d; --color-gold-300:#bef264; --color-gold-400:#a3e635; --color-gold-500:#84cc16; --color-gold-600:#65a30d; --color-gold-700:#4d7c0f; --color-gold-800:#3f6212; --color-gold-900:#365314; --color-gold-950:#1a2e05;
-  --color-gold:#4d7c0f; --color-gold-deep:#3f6212; --color-gold-soft:#ecfccb;
-  --color-popblue-50:#ecfeff; --color-popblue-100:#cffafe; --color-popblue-200:#a5f3fc; --color-popblue-300:#67e8f9; --color-popblue-400:#22d3ee; --color-popblue-500:#06b6d4; --color-popblue-600:#0891b2; --color-popblue-700:#0e7490; --color-popblue-800:#155e75; --color-popblue-900:#164e63; --color-popblue-950:#083344;
-  --color-popblue:#0e7490; --color-popblue-deep:#155e75; --color-popblue-soft:#cffafe;
-  --color-popsky-50:#ecfeff; --color-popsky-100:#cffafe; --color-popsky-200:#a5f3fc; --color-popsky-300:#67e8f9; --color-popsky-400:#22d3ee; --color-popsky-500:#06b6d4; --color-popsky-600:#0891b2; --color-popsky-700:#0e7490; --color-popsky-800:#155e75; --color-popsky-900:#164e63; --color-popsky-950:#083344;
-  --color-poprose-200:#a7f3d0; --color-poprose-300:#6ee7b7; --color-poprose-400:#34d399; --color-poprose-500:#0e7490; --color-poprose-600:#047857; --color-poprose-700:#065f46; --color-poprose-800:#064e3b;
-  --color-ink:#052e22; --color-paper:#f2fbf5; --color-mute:#52796a; --color-card:#ffffff; --color-deep:#021f17;
+  --color-brand-50:#fff1f2; --color-brand-100:#ffe4e6; --color-brand-200:#fecdd3; --color-brand-300:#fda4af; --color-brand-400:#fb7185; --color-brand-500:#f43f5e; --color-brand-600:#e11d48; --color-brand-700:#be123c; --color-brand-800:#9f1239; --color-brand-900:#881337; --color-brand-950:#4c0519;
+  --color-brand:#be123c; --color-brand-dark:#9f1239; --color-brand-deep:#4c0519;
+  --color-gold-50:#fffbeb; --color-gold-100:#fef3c7; --color-gold-200:#fde68a; --color-gold-300:#fcd34d; --color-gold-400:#fbbf24; --color-gold-500:#f59e0b; --color-gold-600:#d97706; --color-gold-700:#b45309; --color-gold-800:#92400e; --color-gold-900:#78350f; --color-gold-950:#451a03;
+  --color-gold:#b45309; --color-gold-deep:#92400e; --color-gold-soft:#fef3c7;
+  --color-popblue-50:#eef2ff; --color-popblue-100:#e0e7ff; --color-popblue-200:#c7d2fe; --color-popblue-300:#a5b4fc; --color-popblue-400:#818cf8; --color-popblue-500:#6366f1; --color-popblue-600:#4f46e5; --color-popblue-700:#4338ca; --color-popblue-800:#3730a3; --color-popblue-900:#312e81; --color-popblue-950:#1e1b4b;
+  --color-popblue:#4338ca; --color-popblue-deep:#3730a3; --color-popblue-soft:#e0e7ff;
+  --color-popsky-50:#eef2ff; --color-popsky-100:#e0e7ff; --color-popsky-200:#c7d2fe; --color-popsky-300:#a5b4fc; --color-popsky-400:#818cf8; --color-popsky-500:#6366f1; --color-popsky-600:#4f46e5; --color-popsky-700:#4338ca; --color-popsky-800:#3730a3; --color-popsky-900:#312e81; --color-popsky-950:#1e1b4b;
+  --color-poprose-200:#fecdd3; --color-poprose-300:#fda4af; --color-poprose-400:#fb7185; --color-poprose-500:#e11d48; --color-poprose-600:#be123c; --color-poprose-700:#9f1239; --color-poprose-800:#881337;
+  --color-ink:#3b0a1e; --color-paper:#fff8f6; --color-mute:#8a5a68; --color-card:#ffffff; --color-deep:#2a0512;
 }
 
 html { scroll-behavior: smooth; }
@@ -31,27 +30,26 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #f2fbf5;
+  background-color: #fff8f6;
   background-image:
-    radial-gradient(ellipse 55% 32% at 100% -4%, rgba(6,182,212,0.16) 0%, rgba(6,182,212,0) 70%),
-    radial-gradient(ellipse 46% 28% at 0% 0%, rgba(132,204,22,0.18) 0%, rgba(132,204,22,0) 70%),
-    linear-gradient(rgba(4,120,87,0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(4,120,87,0.07) 1px, transparent 1px);
-  background-size: auto, auto, 36px 36px, 36px 36px;
-  color: #052e22;
+    radial-gradient(ellipse 55% 32% at 100% -4%, rgba(99,102,241,0.14) 0%, rgba(99,102,241,0) 70%),
+    radial-gradient(ellipse 46% 28% at 0% 0%, rgba(245,158,11,0.20) 0%, rgba(245,158,11,0) 70%),
+    radial-gradient(rgba(190,18,60,0.10) 1.2px, transparent 1.3px);
+  background-size: auto, auto, 22px 22px;
+  color: #3b0a1e;
 }
-::selection { background: #047857; color: #ffffff; }
+::selection { background: #be123c; color: #ffffff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #059669, #06b6d4, #84cc16); border-radius: 999px; border: 2px solid #f2fbf5; }
-::-webkit-scrollbar-track { background: #d1fae5; border-radius: 999px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #e11d48, #6366f1, #f59e0b); border-radius: 999px; border: 2px solid #fff8f6; }
+::-webkit-scrollbar-track { background: #ffe4e6; border-radius: 999px; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
 /* Observatory type: sentence-case Archivo headlines;
    the accent word is white type in a tilted sunset pill. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.08; text-transform: uppercase; letter-spacing: -0.01em; text-wrap: balance; }
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.08; text-transform: none; letter-spacing: -0.035em; text-wrap: balance; }
 h3 { font-family: var(--font-space), ui-sans-serif, system-ui, sans-serif; font-weight: 700; letter-spacing: 0; line-height: 1.25; text-transform: none; text-wrap: balance; }
-h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #052e22; display: inline-block; padding: 0.04em 0.38em; background: linear-gradient(120deg,#bef264,#a3e635 55%,#34d399); border-radius: 6px 16px 6px 16px; transform: rotate(1deg); text-decoration: none; box-shadow: 4px 4px 0 rgba(4,120,87,0.35); }
+h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; color: #ffffff; display: inline-block; padding: 0.04em 0.42em; background: linear-gradient(120deg,#be123c,#e11d48 45%,#4338ca); border-radius: 999px; transform: rotate(-1.5deg); text-decoration: none; box-shadow: 0 10px 24px -10px rgba(136,19,55,0.55); }
 
 @keyframes studio-fall {
   0% { transform: translateY(-6px) rotate(-0.4deg); opacity: 0.55; }
@@ -92,7 +90,7 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 
 /* Sunset ribbon: terracotta, rose and plum segments on a pill track. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(90deg,#047857 0 14px,#06b6d4 14px 24px,#4d7c0f 24px 32px,transparent 32px 44px);
+  background-image: repeating-linear-gradient(90deg,#be123c 0 14px,#6366f1 14px 24px,#b45309 24px 32px,transparent 32px 44px);
   border-radius: 999px;
   opacity: 0.95;
 }
@@ -101,24 +99,24 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
    shadow, full-width sunset ribbon on top; hover floats straight up. */
 .pop-lift {
   position: relative;
-  border: 1.5px solid rgba(4,120,87,0.45);
+  border: 1px solid rgba(190,18,60,0.16);
   outline: none; outline-offset: 0;
-  box-shadow: 7px 7px 0 rgba(163,230,53,0.45), 0 18px 36px -20px rgba(6,78,59,0.4);
-  background: #ffffff; border-radius: 12px 12px 34px 12px;
+  box-shadow: 0 20px 44px -24px rgba(136,19,55,0.38), 0 4px 14px -8px rgba(180,83,9,0.25);
+  background: #ffffff; border-radius: 28px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   overflow: hidden;
 }
 .pop-lift::before {
-  content: ""; position: absolute; left: 0; right: auto; top: 0; bottom: 0;
-  width: 7px; height: auto; transform: none;
-  border-radius: 12px 0 0 12px;
-  background: linear-gradient(180deg,#10b981,#0891b2 52%,#65a30d);
+  content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: auto;
+  width: auto; height: 6px; transform: none;
+  border-radius: 28px 28px 0 0;
+  background: linear-gradient(90deg,#be123c,#f59e0b 52%,#4338ca);
   z-index: 1;
 }
 .pop-lift:hover {
-  transform: translate(-3px,-3px);
-  border-color: rgba(4,120,87,0.9);
-  box-shadow: 11px 11px 0 rgba(163,230,53,0.55), 0 24px 44px -22px rgba(6,78,59,0.45);
+  transform: translateY(-5px);
+  border-color: rgba(190,18,60,0.45);
+  box-shadow: 0 30px 56px -26px rgba(136,19,55,0.45), 0 8px 20px -10px rgba(180,83,9,0.3);
 }
 
 /* Warm frosted pane, pillowy, soft shadow. */
@@ -126,39 +124,39 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
   background: rgba(255,255,255,0.88);
   backdrop-filter: blur(12px) saturate(1.15);
   -webkit-backdrop-filter: blur(12px) saturate(1.15);
-  border: 1px solid rgba(167,243,208,0.95);
-  border-radius: 14px 14px 30px 14px;
-  box-shadow: 6px 6px 0 rgba(6,182,212,0.22), 0 18px 38px -18px rgba(6,78,59,0.35);
+  border: 1px solid rgba(254,205,211,0.95);
+  border-radius: 24px;
+  box-shadow: 0 20px 42px -22px rgba(136,19,55,0.4);
 }
 
 /* Price tag: a plum-rose pill, tilted counter-clockwise. */
 .starburst {
-  background: linear-gradient(135deg, #059669, #0e7490 60%, #164e63);
+  background: linear-gradient(135deg, #e11d48, #d97706 60%, #b45309);
   color: #ffffff;
   text-shadow: none;
   clip-path: none;
-  border-radius: 8px 18px 8px 18px;
-  border: 2px dashed rgba(190,242,100,0.95);
+  border-radius: 999px;
+  border: 2px solid rgba(255,255,255,0.95);
   outline: none;
   outline-offset: 0;
-  box-shadow: 5px 5px 0 rgba(101,163,13,0.4);
+  box-shadow: 0 14px 28px -12px rgba(136,19,55,0.55);
   padding-left: 14px;
   padding-right: 14px;
-  transform: rotate(3deg);
+  transform: rotate(-6deg);
 }
 
 /* Warm halftone dot field. */
 .halftone {
-  background-image: repeating-linear-gradient(45deg, rgba(4,120,87,.14) 0 1.5px, transparent 1.5px 18px);
-  background-size: auto;
+  background-image: radial-gradient(rgba(190,18,60,.16) 1.4px, transparent 1.5px);
+  background-size: 18px 18px;
   background-position: 0 0;
 }
 
 /* Segmented sunset rule. */
 .zigzag {
-  height: 12px;
+  height: 8px;
   border: none;
-  background-image: repeating-linear-gradient(90deg,#047857 0 14px,#06b6d4 14px 24px,#4d7c0f 24px 32px,#f2fbf5 32px 44px);
+  background-image: repeating-linear-gradient(90deg,#be123c 0 14px,#6366f1 14px 24px,#b45309 24px 32px,#fff8f6 32px 44px);
   background-size: auto;
   opacity: 0.95;
   border-radius: 999px;
@@ -166,35 +164,35 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 
 /* Observatory band: deep cocoa through terracotta to plum, amber bottom rule. */
 .bazaar-awning {
-  background: linear-gradient(90deg,#021f17,#047857 48%,#4d7c0f);
+  background: linear-gradient(90deg,#2a0512,#be123c 48%,#b45309);
   opacity: 1;
   box-shadow: 0 10px 22px -14px rgba(42,14,4,.55);
   border: none;
-  border-bottom: 5px solid #a3e635;
+  border-bottom: 5px solid #fbbf24;
   border-radius: 0;
 }
 
 .nebula-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(255,247,237,0.95) 0%, rgba(167,243,208,0.85) 42%, rgba(6,182,212,0.35) 62%, rgba(6,182,212,0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(255,247,237,0.95) 0%, rgba(254,205,211,0.85) 42%, rgba(99,102,241,0.35) 62%, rgba(99,102,241,0) 76%);
 }
 
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #ffffff 0%, #a5f3fc 34%, #059669 66%, #021f17 100%);
-  box-shadow: 0 0 0 4px rgba(236,253,245,0.9), 0 0 0 12px rgba(6,182,212,0.2), 0 24px 40px -18px rgba(42,14,4,0.35);
-  border: 1px solid rgba(4,120,87,0.4);
+    radial-gradient(circle at 50% 50%, #ffffff 0%, #c7d2fe 34%, #e11d48 66%, #2a0512 100%);
+  box-shadow: 0 0 0 4px rgba(236,253,245,0.9), 0 0 0 12px rgba(99,102,241,0.2), 0 24px 40px -18px rgba(42,14,4,0.35);
+  border: 1px solid rgba(190,18,60,0.4);
 }
 
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(6,182,212,0.38) 0px,
-    rgba(6,182,212,0.38) 1.5px,
+    rgba(99,102,241,0.38) 0px,
+    rgba(99,102,241,0.38) 1.5px,
     transparent 1.5px,
     transparent 30px,
-    rgba(4,120,87,0.34) 30px,
-    rgba(4,120,87,0.34) 31.5px,
+    rgba(190,18,60,0.34) 30px,
+    rgba(190,18,60,0.34) 31.5px,
     transparent 31.5px,
     transparent 60px
   );
@@ -205,9 +203,9 @@ h1 em, h2 em, h3 em { font-style: normal; font-family: var(--font-archivo), ui-s
 .sun-rays {
   background: repeating-conic-gradient(
     from 8deg at 50% 50%,
-    rgba(4,120,87,0.3) 0deg 5deg,
+    rgba(190,18,60,0.3) 0deg 5deg,
     transparent 5deg 32deg,
-    rgba(6,182,212,0.38) 32deg 37deg,
+    rgba(99,102,241,0.38) 32deg 37deg,
     transparent 37deg 64deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
