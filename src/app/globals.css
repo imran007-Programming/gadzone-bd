@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  /* Berry Sorbet: an original direction built on blush-cream
-     paper, raspberry ink, apricot warmth and indigo depth.
-     Panels are plump 26px cards with a top sorbet ribbon and
-     soft diffused shadows. Headlines are sentence-case, tight. */
+  /* Deep Sea Mint: an original direction built on mint paper,
+     deep-teal ink, amber warmth and navy depth. Panels are
+     squared 16px cards with a left teal spine and hard offset
+     shadows. Headlines are uppercase and wide-tracked. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#fff1f5; --color-brand-100:#ffe0ea; --color-brand-200:#ffc2d6; --color-brand-300:#ff94b8; --color-brand-400:#fb5e93; --color-brand-500:#f43f72; --color-brand-600:#e11d5a; --color-brand-700:#be1248; --color-brand-800:#9d123f; --color-brand-900:#831337; --color-brand-950:#500724;
-  --color-brand:#be1248; --color-brand-dark:#9d123f; --color-brand-deep:#500724;
-  --color-gold-50:#fff7ed; --color-gold-100:#ffedd5; --color-gold-200:#fed7aa; --color-gold-300:#fdba74; --color-gold-400:#fb923c; --color-gold-500:#f97316; --color-gold-600:#ea580c; --color-gold-700:#c2410c; --color-gold-800:#9a3412; --color-gold-900:#7c2d12; --color-gold-950:#431407;
-  --color-gold:#c2410c; --color-gold-deep:#9a3412; --color-gold-soft:#ffedd5;
-  --color-popblue-50:#eef2ff; --color-popblue-100:#e0e7ff; --color-popblue-200:#c7d2fe; --color-popblue-300:#a5b4fc; --color-popblue-400:#818cf8; --color-popblue-500:#6366f1; --color-popblue-600:#4f46e5; --color-popblue-700:#4338ca; --color-popblue-800:#3730a3; --color-popblue-900:#312e81; --color-popblue-950:#1e1b4b;
-  --color-popblue:#4338ca; --color-popblue-deep:#3730a3; --color-popblue-soft:#e0e7ff;
-  --color-popsky-50:#fdf2f8; --color-popsky-100:#fce7f3; --color-popsky-200:#fbcfe8; --color-popsky-300:#f9a8d4; --color-popsky-400:#f472b6; --color-popsky-500:#ec4899; --color-popsky-600:#db2777; --color-popsky-700:#be185d; --color-popsky-800:#9d174d; --color-popsky-900:#831843; --color-popsky-950:#500724;
-  --color-poprose-200:#fecdc2; --color-poprose-300:#fda29b; --color-poprose-400:#f97066; --color-poprose-500:#f04438; --color-poprose-600:#d92d20; --color-poprose-700:#b42318; --color-poprose-800:#912018;
-  --color-ink:#33101f; --color-paper:#fff7f0; --color-mute:#7a5566; --color-card:#ffffff; --color-deep:#500724;
+  --color-brand-50:#f0fdfa; --color-brand-100:#ccfbf1; --color-brand-200:#99f6e4; --color-brand-300:#5eead4; --color-brand-400:#2dd4bf; --color-brand-500:#14b8a6; --color-brand-600:#0d9488; --color-brand-700:#0f766e; --color-brand-800:#115e59; --color-brand-900:#134e4a; --color-brand-950:#042f2e;
+  --color-brand:#0f766e; --color-brand-dark:#115e59; --color-brand-deep:#042f2e;
+  --color-gold-50:#fffbeb; --color-gold-100:#fef3c7; --color-gold-200:#fde68a; --color-gold-300:#fcd34d; --color-gold-400:#fbbf24; --color-gold-500:#f59e0b; --color-gold-600:#d97706; --color-gold-700:#b45309; --color-gold-800:#92400e; --color-gold-900:#78350f; --color-gold-950:#451a03;
+  --color-gold:#b45309; --color-gold-deep:#92400e; --color-gold-soft:#fef3c7;
+  --color-popblue-50:#eff6ff; --color-popblue-100:#dbeafe; --color-popblue-200:#bfdbfe; --color-popblue-300:#93c5fd; --color-popblue-400:#60a5fa; --color-popblue-500:#3b82f6; --color-popblue-600:#2563eb; --color-popblue-700:#1d4ed8; --color-popblue-800:#1e40af; --color-popblue-900:#1e3a8a; --color-popblue-950:#172554;
+  --color-popblue:#1d4ed8; --color-popblue-deep:#1e40af; --color-popblue-soft:#dbeafe;
+  --color-popsky-50:#ecfeff; --color-popsky-100:#cffafe; --color-popsky-200:#a5f3fc; --color-popsky-300:#67e8f9; --color-popsky-400:#22d3ee; --color-popsky-500:#06b6d4; --color-popsky-600:#0891b2; --color-popsky-700:#0e7490; --color-popsky-800:#155e75; --color-popsky-900:#164e63; --color-popsky-950:#042f2e;
+  --color-poprose-200:#fecdd3; --color-poprose-300:#fda4af; --color-poprose-400:#fb7185; --color-poprose-500:#f43f5e; --color-poprose-600:#e11d48; --color-poprose-700:#be123c; --color-poprose-800:#9f1239;
+  --color-ink:#062a2a; --color-paper:#f2fbf7; --color-mute:#4b6b6b; --color-card:#ffffff; --color-deep:#042f2e;
 }
 
 html { scroll-behavior: smooth; }
@@ -29,162 +29,161 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #fff7f0;
+  background-color: #f2fbf7;
   background-image:
-    radial-gradient(circle, rgba(244,63,114,0.10) 1.6px, transparent 1.7px),
-    radial-gradient(ellipse 55% 32% at 0% -8%, rgba(251,146,60,0.22) 0%, rgba(251,146,60,0) 70%),
-    radial-gradient(ellipse 45% 28% at 100% 0%, rgba(129,140,248,0.18) 0%, rgba(129,140,248,0) 70%);
-  background-size: 26px 26px, auto, auto;
-  color: #33101f;
+    linear-gradient(rgba(13,148,136,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13,148,136,0.07) 1px, transparent 1px),
+    radial-gradient(ellipse 55% 32% at 0% -8%, rgba(251,191,36,0.20) 0%, rgba(251,191,36,0) 70%),
+    radial-gradient(ellipse 45% 28% at 100% 0%, rgba(96,165,250,0.16) 0%, rgba(96,165,250,0) 70%);
+  background-size: 34px 34px, 34px 34px, auto, auto;
+  color: #062a2a;
 }
-::selection { background: #be1248; color: #fff1f5; }
+::selection { background: #0f766e; color: #f0fdfa; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #e11d5a, #f97316, #6366f1); border-radius: 999px; border: 2px solid #fff7f0; }
-::-webkit-scrollbar-track { background: #ffe0ea; border-radius: 999px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #0d9488, #f59e0b, #3b82f6); border-radius: 999px; border: 2px solid #f2fbf7; }
+::-webkit-scrollbar-track { background: #ccfbf1; border-radius: 999px; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-/* Sorbet type: sentence-case Archivo headlines, tight and round. */
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.05; text-transform: none; letter-spacing: -0.02em; text-wrap: balance; }
-.pop-fall { animation: sorbet-rise 10s ease-in-out infinite alternate; }
-@keyframes sorbet-rise {
+/* Mint type: uppercase Archivo headlines, wide and workshop-like. */
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.08; text-transform: uppercase; letter-spacing: 0.015em; text-wrap: balance; }
+.pop-fall { animation: mint-rise 10s ease-in-out infinite alternate; }
+@keyframes mint-rise {
   0% { transform: translateY(10px); opacity: 0.65; }
   100% { transform: translateY(-12px); opacity: 1; }
 }
-.pop-drift { animation: sorbet-sway 13s ease-in-out infinite; }
-@keyframes sorbet-sway {
+.pop-drift { animation: mint-sway 13s ease-in-out infinite; }
+@keyframes mint-sway {
   0%, 100% { transform: translate(-8px, 0) scale(1); opacity: 0.8; }
   50% { transform: translate(8px, -6px) scale(1.03); opacity: 1; }
 }
-@keyframes sorbet-float {
+@keyframes mint-float {
   0%, 100% { transform: translateY(-4px) rotate(-3deg); }
   50% { transform: translateY(4px) rotate(3deg); }
 }
-.pop-bob { animation: sorbet-float 5.5s ease-in-out infinite; }
-@keyframes sorbet-turn {
+.pop-bob { animation: mint-float 5.5s ease-in-out infinite; }
+@keyframes mint-turn {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
-.pop-spin { animation: sorbet-turn 80s linear infinite; }
-@keyframes sorbet-blink {
+.pop-spin { animation: mint-turn 80s linear infinite; }
+@keyframes mint-blink {
   0%, 100% { opacity: 0.4; transform: scale(0.85); }
   50% { opacity: 1; transform: scale(1.2); }
 }
-.pop-twinkle { animation: sorbet-blink 3.4s ease-in-out infinite; }
-@keyframes sorbet-ticker {
+.pop-twinkle { animation: mint-blink 3.4s ease-in-out infinite; }
+@keyframes mint-ticker {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
-.pop-ticker { animation: sorbet-ticker 52s linear infinite; }
+.pop-ticker { animation: mint-ticker 52s linear infinite; }
 
-/* Sorbet ribbon: raspberry, apricot and indigo melt. */
+/* Mint ribbon: teal, amber and navy melt. */
 .pop-stripes {
-  background-image: linear-gradient(90deg,#e11d5a,#f97316 55%,#6366f1);
-  border-radius: 999px;
+  background-image: linear-gradient(90deg,#0d9488,#f59e0b 55%,#3b82f6);
+  border-radius: 3px;
   opacity: 0.95;
 }
 
-/* Berry Sorbet panel: plump white card, top ribbon,
-   soft diffused shadow that deepens as it floats up. */
+/* Deep Sea Mint panel: squared white card, left spine,
+   hard offset shadow that grows as it lifts. */
 .pop-lift {
   position: relative;
-  border: 1.5px solid rgba(255,148,184,0.45);
+  border: 1.5px solid rgba(13,148,136,0.35);
   outline: none; outline-offset: 0;
-  box-shadow: 0 18px 38px -18px rgba(80,7,36,0.28);
-  background: #ffffff; border-radius: 26px;
+  box-shadow: 6px 6px 0 rgba(13,148,136,0.16);
+  background: #ffffff; border-radius: 16px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   overflow: hidden;
 }
 .pop-lift::before {
-  content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: auto;
-  width: auto; height: 6px; transform: none;
-  border-radius: 26px 26px 0 0;
-  background: linear-gradient(90deg,#e11d5a,#f97316 55%,#6366f1);
+  content: ""; position: absolute; left: 0; right: auto; top: 0; bottom: 0;
+  width: 6px; height: auto; transform: none;
+  border-radius: 16px 0 0 16px;
+  background: linear-gradient(180deg,#0d9488,#f59e0b 55%,#3b82f6);
   z-index: 2;
 }
 .pop-lift:hover {
-  transform: translateY(-5px);
-  border-color: rgba(249,115,22,0.65);
-  box-shadow: 0 30px 52px -20px rgba(80,7,36,0.38);
+  transform: translate(-2px,-3px);
+  border-color: rgba(245,158,11,0.75);
+  box-shadow: 10px 10px 0 rgba(13,148,136,0.22);
 }
 
-/* Blush frosted pane with plump corners. */
+/* Mint frosted pane with squared corners. */
 .pop-glass {
   background: rgba(255,255,255,0.86);
   backdrop-filter: blur(14px) saturate(1.25);
   -webkit-backdrop-filter: blur(14px) saturate(1.25);
-  border: 1.5px solid rgba(255,194,214,0.95);
-  border-radius: 26px;
-  box-shadow: 0 18px 38px -18px rgba(80,7,36,0.28);
+  border: 1.5px solid rgba(153,246,228,0.95);
+  border-radius: 16px;
+  box-shadow: 6px 6px 0 rgba(13,148,136,0.16);
 }
 
-/* Price tag: a round apricot scoop with plum type. */
+/* Price tag: a tilted amber ticket with deep-teal type. */
 .starburst {
-  background: radial-gradient(circle at 35% 30%, #fdba74, #f97316 60%, #ea580c);
-  color: #33101f;
+  background: radial-gradient(circle at 35% 30%, #fcd34d, #f59e0b 60%, #d97706);
+  color: #062a2a;
   text-shadow: none;
   clip-path: none;
-  border-radius: 999px;
+  border-radius: 12px;
   border: 2px solid rgba(255,255,255,0.92);
-  outline: 2px dashed rgba(190,18,72,0.8);
+  outline: 2px dashed rgba(15,118,110,0.8);
   outline-offset: 3px;
-  box-shadow: 0 14px 28px -12px rgba(80,7,36,0.45);
+  box-shadow: 0 14px 28px -12px rgba(4,47,46,0.45);
   padding-left: 10px;
   padding-right: 10px;
-  transform: rotate(8deg);
+  transform: rotate(-6deg);
 }
 
-/* Sorbet dot field. */
+/* Mint drafting grid. */
 .halftone {
   background-image:
-    radial-gradient(circle, rgba(225,29,90,.16) 1.8px, transparent 1.9px),
-    radial-gradient(circle, rgba(249,115,22,.14) 1.8px, transparent 1.9px);
-  background-size: 24px 24px, 24px 24px;
-  background-position: 0 0, 12px 12px;
+    linear-gradient(rgba(13,148,136,.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245,158,11,.12) 1px, transparent 1px);
+  background-size: 28px 28px, 28px 28px;
+  background-position: 0 0, 0 0;
 }
 
-/* Sorbet rule: alternating raspberry, apricot and indigo dots. */
+/* Mint rule: alternating teal, amber and navy segments. */
 .zigzag {
-  height: 8px;
+  height: 6px;
   border: none;
-  background-image: radial-gradient(circle at 4px 4px, #e11d5a 3.4px, transparent 3.6px), radial-gradient(circle at 20px 4px, #f97316 3.4px, transparent 3.6px), radial-gradient(circle at 36px 4px, #6366f1 3.4px, transparent 3.6px);
-  background-size: 48px 8px;
-  background-repeat: repeat-x;
+  background-image: repeating-linear-gradient(90deg,#0d9488 0 16px,transparent 16px 20px,#f59e0b 20px 36px,transparent 36px 40px,#3b82f6 40px 56px,transparent 56px 60px);
   opacity: 0.95;
-  border-radius: 999px;
+  border-radius: 2px;
 }
 
-/* Sorbet band: diagonal raspberry, apricot and indigo stripes. */
+/* Mint band: upright teal, amber and navy stripes. */
 .bazaar-awning {
-  background: repeating-linear-gradient(45deg,#be1248 0 18px,#f97316 18px 36px,#6366f1 36px 54px);
+  background: repeating-linear-gradient(90deg,#0f766e 0 18px,#f59e0b 18px 36px,#1d4ed8 36px 54px);
   opacity: 1;
-  box-shadow: 0 10px 22px -12px rgba(51,16,31,.55);
+  box-shadow: 0 10px 22px -12px rgba(6,42,42,.55);
   border: none;
-  border-bottom: 2px solid #500724;
+  border-bottom: 2px solid #042f2e;
   border-radius: 0;
 }
 
 .nebula-core, .ledger-core {
   background:
-    radial-gradient(circle at 50% 42%, rgba(255,241,245,0.95) 0%, rgba(255,194,214,0.86) 42%, rgba(254,215,170,0.36) 62%, rgba(254,215,170,0) 76%);
+    radial-gradient(circle at 50% 42%, rgba(240,253,250,0.95) 0%, rgba(153,246,228,0.86) 42%, rgba(253,230,138,0.36) 62%, rgba(253,230,138,0) 76%);
 }
 
 .sun-disc {
   background:
-    radial-gradient(circle at 50% 50%, #fff1f5 0%, #ff94b8 34%, #e11d5a 66%, #c2410c 100%);
-  box-shadow: 0 0 0 4px rgba(255,255,255,0.92), 0 0 0 12px rgba(225,29,90,0.22), 0 18px 36px -16px rgba(80,7,36,0.4);
-  border: 1px solid rgba(157,18,63,0.45);
+    radial-gradient(circle at 50% 50%, #f0fdfa 0%, #5eead4 34%, #0d9488 66%, #b45309 100%);
+  box-shadow: 0 0 0 4px rgba(255,255,255,0.92), 0 0 0 12px rgba(13,148,136,0.22), 0 18px 36px -16px rgba(4,47,46,0.4);
+  border: 1px solid rgba(17,94,89,0.45);
 }
 
 .orbit-rings {
   background: repeating-radial-gradient(
     circle at 50% 50%,
-    rgba(244,63,114,0.38) 0px,
-    rgba(244,63,114,0.38) 1.5px,
+    rgba(20,184,166,0.38) 0px,
+    rgba(20,184,166,0.38) 1.5px,
     transparent 1.5px,
     transparent 30px,
-    rgba(99,102,241,0.36) 30px,
-    rgba(99,102,241,0.36) 31.5px,
+    rgba(37,99,235,0.36) 30px,
+    rgba(37,99,235,0.36) 31.5px,
     transparent 31.5px,
     transparent 60px
   );
@@ -195,9 +194,9 @@ h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 .sun-rays {
   background: repeating-conic-gradient(
     from 8deg at 50% 50%,
-    rgba(244,63,114,0.28) 0deg 5deg,
+    rgba(20,184,166,0.28) 0deg 5deg,
     transparent 5deg 32deg,
-    rgba(249,115,22,0.36) 32deg 37deg,
+    rgba(245,158,11,0.36) 32deg 37deg,
     transparent 37deg 64deg
   );
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%);
