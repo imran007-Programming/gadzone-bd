@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Velvet Plum: coral glow, plum haze and violet glints over warm ivory.
+// Clay & Marigold: coral glow, plum haze and violet glints over warm ivory.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(194,55,133, 0.38)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(194,55,133, 0.26)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(249,93,43, 0.24)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(194,55,133, 0.26)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(232,93,31, 0.38)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(232,93,31, 0.26)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(245,158,11, 0.24)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(232,93,31, 0.26)" },
 ];
 
-// Velvet Plum seals drifting through ivory light.
+// Clay & Marigold seals drifting through warm sand light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#bb3410" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#a31e6d" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a31e6d" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a31e6d" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#a31e6d" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#5d2ce0" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#5d2ce0" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#a83a10" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#c94a14" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#c94a14" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#c94a14" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c94a14" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#146757" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#146757" },
 ];
 
-// Velvet Plum seals scattered through ivory light.
+// Clay & Marigold seals scattered through warm sand light.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Emerald Ledger glow over the ledger counter */}
-      <div className="relative bg-gradient-to-br from-[#fef3c7] via-[#f2fbf7] to-[#dbeafe]">
+      {/* Clay & Marigold glow over the sand counter */}
+      <div className="relative bg-gradient-to-br from-[#fff1d6] via-[#fff8ee] to-[#d7f5ec]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#bb3410", "#a31e6d", "#14b8a6", "#2563eb"];
+              const colors = ["#a83a10", "#c94a14", "#f59e0b", "#146757"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Emerald Ledger ticker: deep-clay band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#06183d] via-[#0f766e] to-[#b45309] py-3 shadow-[0_10px_30px_-12px_rgba(4,47,46, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#3d1506] via-[#84300f] to-[#146757] py-3 shadow-[0_10px_30px_-12px_rgba(4,47,46, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
