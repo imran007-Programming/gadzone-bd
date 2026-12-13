@@ -58,7 +58,7 @@ export default function AccountModal({ open, onClose }: AccountModalProps) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.96, y: 8 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="max-h-[92vh] w-full max-w-md overflow-y-auto rounded-t-[12px] border border-[#bae6fd] bg-white p-6 shadow-2xl sm:rounded-[10px]"
+            className="max-h-[92vh] w-full max-w-md overflow-y-auto rounded-t-[12px] border border-[#bae6fd] bg-white p-6 shadow-2xl sm:rounded-[22px]"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between">
@@ -70,7 +70,7 @@ export default function AccountModal({ open, onClose }: AccountModalProps) {
               <p className="mt-6 text-center text-sm text-ink">Checking your session…</p>
             ) : session?.user ? (
               <div className="mt-5">
-                <div className="flex items-center gap-3 rounded-[10px] bg-white p-4 ring-1 ring-[#bae6fd]">
+                <div className="flex items-center gap-3 rounded-[22px] bg-white p-4 ring-1 ring-[#bae6fd]">
                   {session.user.image ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={session.user.image} alt="" className="h-12 w-12 rounded-full object-cover" />
@@ -111,7 +111,7 @@ export default function AccountModal({ open, onClose }: AccountModalProps) {
                   {loading ? "Connecting to Google…" : "Continue with Google"}
                 </button>
                 {error && (
-                  <p className="mt-4 rounded-[10px] bg-brand-400/10 p-4 text-center text-sm font-semibold text-brand-700 ring-1 ring-brand-400/30">{error}</p>
+                  <p className="mt-4 rounded-[22px] bg-brand-400/10 p-4 text-center text-sm font-semibold text-brand-700 ring-1 ring-brand-400/30">{error}</p>
                 )}
                 <p className="mt-4 text-center text-xs text-ink">
                   By continuing you agree to use your Google profile only for sign-in on this store.
