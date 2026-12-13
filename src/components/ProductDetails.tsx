@@ -79,7 +79,7 @@ export default function ProductDetails({
       <div className="mt-5 grid gap-8 lg:grid-cols-2">
         {/* Gallery */}
         <div>
-          <div className="relative overflow-hidden rounded-[24px] border border-[#ccfbf1] bg-white shadow-[0_20px_50px_-16px_rgba(13,148,136, 0.35)]">
+          <div className="relative overflow-hidden rounded-[8px] border border-[#ccfbf1] bg-white shadow-[0_20px_50px_-16px_rgba(18,63,156, 0.35)]">
             {imgErr ? (
               <div className="flex h-80 items-center justify-center bg-gradient-to-br from-brand-100 via-brand-50 to-brand-100 sm:h-96">
                 <span className="text-6xl">🔌</span>
@@ -111,7 +111,7 @@ export default function ProductDetails({
                 key={v.label}
                 onClick={() => setView(i)}
                 aria-label={`View ${v.label}`}
-                className={`overflow-hidden rounded-[24px] bg-white shadow-sm ring-2 transition ${view === i ? "ring-brand-400" : "ring-[#ccfbf1] hover:ring-brand-400/40"}`}
+                className={`overflow-hidden rounded-[8px] bg-white shadow-sm ring-2 transition ${view === i ? "ring-brand-400" : "ring-[#ccfbf1] hover:ring-brand-400/40"}`}
               >
                 {imgErr ? (
                   <div className="flex h-20 items-center justify-center bg-gradient-to-br from-brand-100 via-brand-50 to-brand-100"><span className="text-2xl">🔌</span></div>
@@ -197,7 +197,7 @@ export default function ProductDetails({
               <span className="w-8 text-center font-bold">{qty}</span>
               <button onClick={() => setQty(Math.min(99, qty + 1))} className="px-4 py-3 text-lg" aria-label="Increase quantity">+</button>
             </div>
-            <motion.button whileTap={{ scale: 0.97 }} onClick={() => onAddToCart(p.id, qty)} className="rounded-full bg-gradient-to-r from-brand-500 to-brand-700 px-7 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(13,148,136, 0.35)] transition hover:brightness-110">
+            <motion.button whileTap={{ scale: 0.97 }} onClick={() => onAddToCart(p.id, qty)} className="rounded-full bg-gradient-to-r from-brand-500 to-brand-700 px-7 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(18,63,156, 0.35)] transition hover:brightness-110">
               Add To Cart
             </motion.button>
             <motion.button whileTap={{ scale: 0.97 }} onClick={() => onAddToCart(p.id, qty, true)} className="rounded-full bg-white px-7 py-3 font-bold text-ink transition ring-1 ring-brand-400/40 hover:bg-[#ccfbf1]">
@@ -206,7 +206,7 @@ export default function ProductDetails({
           </div>
 
           {/* Delivery box */}
-          <div className="mt-6 rounded-[24px] border border-[#ccfbf1] bg-white p-4 shadow-sm">
+          <div className="mt-6 rounded-[8px] border border-[#ccfbf1] bg-white p-4 shadow-sm">
             <h2 className="text-sm font-bold text-ink">🚚 Delivery & Returns</h2>
             <ul className="mt-2 space-y-1.5 text-sm text-mute">
               <li>Cash on Delivery available across Bangladesh.</li>
@@ -220,7 +220,7 @@ export default function ProductDetails({
       </div>
 
       {/* Tabs */}
-      <div className="mt-10 rounded-[24px] border border-[#ccfbf1] bg-white p-5 shadow-sm sm:p-6">
+      <div className="mt-10 rounded-[8px] border border-[#ccfbf1] bg-white p-5 shadow-sm sm:p-6">
         <div className="flex flex-wrap gap-2 border-b border-[#ccfbf1] pb-3" role="tablist" aria-label="Product information">
           {TABS.map((t) => (
             <button

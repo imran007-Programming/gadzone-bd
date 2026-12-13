@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Emerald Ledger ticker: deep-clay band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#042f2e] via-[#0f766e] to-[#b45309] py-3 shadow-[0_10px_30px_-12px_rgba(4,47,46, 0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#06183d] via-[#0f766e] to-[#b45309] py-3 shadow-[0_10px_30px_-12px_rgba(4,47,46, 0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
