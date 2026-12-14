@@ -32,7 +32,7 @@ export default function HelpSheet({ open, onClose, onViewAllFaq }: HelpSheetProp
             animate={{ y: 0, opacity: 1 }}
             exit={reduce ? { opacity: 0 } : { y: "100%" }}
             transition={{ type: "tween", duration: 0.28, ease: "easeOut" }}
-            className="max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-t-[12px] border border-[#a7f3c5] bg-white p-5 shadow-2xl sm:p-6"
+            className="max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-t-[12px] border border-[#dccbff] bg-white p-5 shadow-2xl sm:p-6"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mx-auto mb-4 h-1.5 w-12 rounded-full bg-white" />
@@ -42,19 +42,19 @@ export default function HelpSheet({ open, onClose, onViewAllFaq }: HelpSheetProp
             </div>
             <div className="mt-4 space-y-3">
               {QUICK_FAQS.map((f) => (
-                <div key={f.q} className="rounded-[10px] border border-[#a7f3c5] bg-white p-4 shadow-sm">
+                <div key={f.q} className="rounded-[22px] border border-[#dccbff] bg-white p-4 shadow-sm">
                   <p className="font-bold text-ink">{f.q}</p>
                   <p className="mt-1 text-sm text-ink">{f.a}</p>
                 </div>
               ))}
             </div>
-            <div className="mt-4 rounded-[10px] bg-brand-400/10 p-4 ring-1 ring-brand-400/30">
+            <div className="mt-4 rounded-[22px] bg-brand-400/10 p-4 ring-1 ring-brand-400/30">
               <p className="font-bold text-ink">Still need help?</p>
               <p className="mt-1 text-sm text-ink">📞 +880 1700-000000<br />✉️ hello@gadzonebd.example</p>
             </div>
             <button
               onClick={onViewAllFaq}
-              className="mt-4 w-full rounded-[10px] bg-gradient-to-r from-brand-600 to-brand-800 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(180,83,9, 0.35)] transition hover:brightness-110 active:scale-[0.99]"
+              className="mt-4 w-full rounded-[22px] bg-gradient-to-r from-brand-600 to-brand-800 py-3 font-bold text-white shadow-[0_8px_24px_-8px_rgba(179,18,63, 0.35)] transition hover:brightness-110 active:scale-[0.99]"
             >
               View all FAQs
             </button>
