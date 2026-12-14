@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  /* Midnight Orchid Arcade: indigo-violet primary, coral-rose signal accent
-     and sky tertiary on cool lavender, pill-soft 26px corners, diffuse
-     layered shadows and a dotted starfield ground. */
+  /* Saffron Ledger: forest-green primary, terracotta signal accent and
+     deep teal tertiary on warm sand paper, squared 10px corners, hard
+     offset ledger shadows and a ruled grid ground. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#eef2ff; --color-brand-100:#e0e7ff; --color-brand-200:#c7d2fe; --color-brand-300:#a5b4fc; --color-brand-400:#818cf8; --color-brand-500:#6366f1; --color-brand-600:#4f46e5; --color-brand-700:#4338ca; --color-brand-800:#3730a3; --color-brand-900:#312e81; --color-brand-950:#1e1b4b;
-  --color-brand:#4338ca; --color-brand-dark:#3730a3; --color-brand-deep:#1e1b4b;
-  --color-gold-50:#fff1f2; --color-gold-100:#ffe4e6; --color-gold-200:#fecdd3; --color-gold-300:#fda4af; --color-gold-400:#fb7185; --color-gold-500:#f43f5e; --color-gold-600:#e11d48; --color-gold-700:#be123c; --color-gold-800:#9f1239; --color-gold-900:#881337; --color-gold-950:#4c0519;
-  --color-gold:#be123c; --color-gold-deep:#9f1239; --color-gold-soft:#ffe4e6;
-  --color-popblue-50:#f0f9ff; --color-popblue-100:#e0f2fe; --color-popblue-200:#bae6fd; --color-popblue-300:#7dd3fc; --color-popblue-400:#38bdf8; --color-popblue-500:#0ea5e9; --color-popblue-600:#0284c7; --color-popblue-700:#0369a1; --color-popblue-800:#075985; --color-popblue-900:#0c4a6e; --color-popblue-950:#082f49;
-  --color-popblue:#0369a1; --color-popblue-deep:#075985; --color-popblue-soft:#e0f2fe;
-  --color-popsky-50:#eef2ff; --color-popsky-100:#e0e7ff; --color-popsky-200:#c7d2fe; --color-popsky-300:#a5b4fc; --color-popsky-400:#818cf8; --color-popsky-500:#818cf8; --color-popsky-600:#4338ca; --color-popsky-700:#3730a3; --color-popsky-800:#312e81; --color-popsky-900:#1e1b4b; --color-popsky-950:#171233;
-  --color-poprose-200:#fecdd3; --color-poprose-300:#fda4af; --color-poprose-400:#fb7185; --color-poprose-500:#f43f5e; --color-poprose-600:#e11d48; --color-poprose-700:#be123c; --color-poprose-800:#9f1239;
-  --color-ink:#1e1b2e; --color-paper:#fbfaff; --color-mute:#5f5a72; --color-card:#ffffff; --color-deep:#1e1b4b;
+  --color-brand-50:#f0fdf4; --color-brand-100:#dcfce7; --color-brand-200:#bbf7d0; --color-brand-300:#86efac; --color-brand-400:#4ade80; --color-brand-500:#16a34a; --color-brand-600:#15803d; --color-brand-700:#166534; --color-brand-800:#14532d; --color-brand-900:#052e16; --color-brand-950:#022c22;
+  --color-brand:#166534; --color-brand-dark:#14532d; --color-brand-deep:#052e16;
+  --color-gold-50:#fffbeb; --color-gold-100:#ffedd5; --color-gold-200:#fed7aa; --color-gold-300:#fcd34d; --color-gold-400:#fb923c; --color-gold-500:#ea580c; --color-gold-600:#f97316; --color-gold-700:#c2410c; --color-gold-800:#9a3412; --color-gold-900:#7c2d12; --color-gold-950:#431407;
+  --color-gold:#c2410c; --color-gold-deep:#9a3412; --color-gold-soft:#ffedd5;
+  --color-popblue-50:#f0fdfa; --color-popblue-100:#ccfbf1; --color-popblue-200:#99f6e4; --color-popblue-300:#5eead4; --color-popblue-400:#2dd4bf; --color-popblue-500:#0d9488; --color-popblue-600:#0f766e; --color-popblue-700:#115e59; --color-popblue-800:#134e4a; --color-popblue-900:#042f2e; --color-popblue-950:#042f2e;
+  --color-popblue:#115e59; --color-popblue-deep:#134e4a; --color-popblue-soft:#ccfbf1;
+  --color-popsky-50:#f0fdf4; --color-popsky-100:#dcfce7; --color-popsky-200:#bbf7d0; --color-popsky-300:#86efac; --color-popsky-400:#4ade80; --color-popsky-500:#4ade80; --color-popsky-600:#166534; --color-popsky-700:#14532d; --color-popsky-800:#052e16; --color-popsky-900:#052e16; --color-popsky-950:#022c22;
+  --color-poprose-200:#fed7aa; --color-poprose-300:#fcd34d; --color-poprose-400:#fb923c; --color-poprose-500:#ea580c; --color-poprose-600:#f97316; --color-poprose-700:#c2410c; --color-poprose-800:#9a3412;
+  --color-ink:#292018; --color-paper:#fffdf5; --color-mute:#78716c; --color-card:#ffffff; --color-deep:#052e16;
 }
 
 html { scroll-behavior: smooth; }
@@ -23,23 +23,23 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #e9e7f7;
+  background-color: #f3ead3;
   background-image:
-    radial-gradient(circle, rgba(67,56,202,0.16) 1.3px, transparent 1.4px),
-    radial-gradient(circle, rgba(244,63,94,0.12) 1px, transparent 1.1px),
-    radial-gradient(ellipse 60% 36% at 0% -8%, rgba(165,180,252,0.5) 0%, rgba(165,180,252,0) 70%),
-    radial-gradient(ellipse 55% 32% at 100% 0%, rgba(253,164,175,0.45) 0%, rgba(253,164,175,0) 70%);
-  background-size: 26px 26px, 38px 38px, auto, auto;
-  color: #1e1b2e;
+    linear-gradient(rgba(22,101,52,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(194,65,12,0.06) 1px, transparent 1px),
+    radial-gradient(ellipse 60% 36% at 0% -8%, rgba(252,211,77,0.55) 0%, rgba(252,211,77,0) 70%),
+    radial-gradient(ellipse 55% 32% at 100% 0%, rgba(134,239,172,0.4) 0%, rgba(134,239,172,0) 70%);
+  background-size: 34px 34px, 34px 34px, auto, auto;
+  color: #292018;
 }
-::selection { background: #4338ca; color: #fbfaff; }
+::selection { background: #166534; color: #fffbeb; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #4f46e5, #f43f5e, #0284c7); border-radius: 999px; border: 2px solid #e9e7f7; }
-::-webkit-scrollbar-track { background: #e0e7ff; border-radius: 999px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #15803d, #ea580c, #0f766e); border-radius: 2px; border: 2px solid #f3ead3; }
+::-webkit-scrollbar-track { background: #e3d3ae; border-radius: 2px; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance; }
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.08; letter-spacing: -0.02em; text-transform: uppercase; text-wrap: balance; }
 .pop-fall { animation: garden-drop 9s ease-in-out infinite alternate; }
 @keyframes garden-drop { 0% { transform: translateY(-6px) rotate(-4deg); opacity: 0.55; } 100% { transform: translateY(16px) rotate(6deg); opacity: 1; } }
 .pop-drift { animation: garden-sway 13s ease-in-out infinite; }
@@ -53,66 +53,66 @@ h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 @keyframes garden-ticker { from { transform: translateX(0);} to { transform: translateX(-50%);} }
 .pop-ticker { animation: garden-ticker 44s linear infinite; }
 
-/* Signal ribbon: an indigo to coral to sky sweep with pill ends. */
+/* Ledger ribbon: forest to terracotta to teal, squared ends. */
 .pop-stripes {
-  background-image: linear-gradient(90deg,#4338ca,#f43f5e 55%,#0ea5e9);
-  border-radius: 999px; opacity: .95;
+  background-image: linear-gradient(90deg,#166534,#ea580c 55%,#0d9488);
+  border-radius: 2px; opacity: .95;
 }
 
-/* Arcade panel: pill-soft 26px corners, a violet frame, diffuse layered
-   shadows and an inset gradient capsule along the top edge. */
+/* Ledger panel: squared corners, a warm ink frame, a hard offset
+   shadow and a dashed rule along the top edge. */
 .pop-lift {
-  position: relative; border: 1px solid rgba(67,56,202,0.28); outline: none;
-  box-shadow: 0 18px 38px -18px rgba(67,56,202,0.45), 0 6px 18px -10px rgba(244,63,94,0.35);
-  background: linear-gradient(165deg, #ffffff, #eef2ff 72%, #fff1f2); border-radius: 26px;
+  position: relative; border: 2px solid rgba(41,32,24,0.75); outline: none;
+  box-shadow: 6px 6px 0 rgba(22,101,52,0.85), 12px 12px 24px -14px rgba(194,65,12,0.5);
+  background: linear-gradient(165deg, #fffdf5, #fffbeb 68%, #f0fdf4); border-radius: 10px;
   transition: transform .25s ease, box-shadow .25s ease; overflow: hidden;
 }
 .pop-lift::before {
-  content:""; position:absolute; left:18px; right:18px; top:0; height:5px; z-index:2; border-radius:0 0 999px 999px;
-  background: linear-gradient(90deg,#4338ca,#f43f5e 55%,#0ea5e9);
+  content:""; position:absolute; left:0; right:0; top:0; height:6px; z-index:2;
+  background: repeating-linear-gradient(90deg,#166534 0 26px,#fcd34d 26px 40px,#ea580c 40px 66px,#fffbeb 66px 80px);
 }
-.pop-lift:hover { transform: translateY(-6px) rotate(-0.4deg); box-shadow: 0 28px 48px -20px rgba(67,56,202,0.55), 0 10px 24px -12px rgba(225,29,72,0.45); }
+.pop-lift:hover { transform: translate(-2px,-3px); box-shadow: 9px 10px 0 rgba(194,65,12,0.85), 16px 18px 28px -14px rgba(22,101,52,0.55); }
 
-/* Price tag: a round coral orb tag, tilted clockwise. */
+/* Price tag: a squared terracotta stamp, tilted counter-clockwise. */
 .starburst {
-  background: radial-gradient(circle at 32% 28%, #fecdd3, #f43f5e 55%, #be123c); color:#fff;
-  text-shadow: 0 1px 2px rgba(76,5,25,.55); clip-path:none; border-radius: 999px;
-  border: 2px solid rgba(255,241,242,.95); outline: none; box-shadow: 0 12px 24px -10px rgba(159,18,57,.6);
-  padding-left:12px; padding-right:12px; transform: rotate(5deg);
+  background: radial-gradient(circle at 32% 28%, #fde68a, #ea580c 55%, #c2410c); color:#fff;
+  text-shadow: 0 1px 2px rgba(67,20,7,.55); clip-path:none; border-radius: 10px;
+  border: 2px dashed rgba(255,251,235,.95); outline: 2px solid rgba(154,52,18,.8); box-shadow: 4px 4px 0 rgba(41,32,24,.55);
+  padding-left:12px; padding-right:12px; transform: rotate(-6deg);
 }
 
 .halftone {
-  background-image: radial-gradient(circle, rgba(67,56,202,.18) 1.4px, transparent 1.5px), radial-gradient(circle, rgba(244,63,94,.14) 1.2px, transparent 1.3px);
-  background-size: 20px 20px, 28px 28px; background-position: 0 0, 10px 14px;
+  background-image: linear-gradient(rgba(22,101,52,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(194,65,12,.1) 1px, transparent 1px);
+  background-size: 28px 28px, 28px 28px; background-position: 0 0, 0 0;
 }
 
-/* Orbit rule: indigo and coral nodes on a sky hairline. */
+/* Ledger rule: a dashed forest line with terracotta ticks. */
 .zigzag {
-  height:14px; border:none; border-radius:999px;
-  background-image: radial-gradient(circle at 6px 50%, #4338ca 4px, transparent 4.5px), radial-gradient(circle at 18px 50%, #f43f5e 4px, transparent 4.5px), linear-gradient(90deg, rgba(2,132,199,.45), rgba(2,132,199,.45));
-  background-size: 24px 12px, 24px 12px, 100% 2px; background-position: 0 0, 0 0, 0 50%;
-  background-repeat: repeat-x, repeat-x, no-repeat;
+  height:12px; border:none; border-radius:0;
+  background-image: repeating-linear-gradient(90deg,#c2410c 0 3px, transparent 3px 18px), linear-gradient(90deg, rgba(22,101,52,.65), rgba(22,101,52,.65));
+  background-size: 18px 8px, 100% 2px; background-position: 0 0, 0 50%;
+  background-repeat: repeat-x, no-repeat;
   opacity:.95;
 }
 
 .bazaar-awning {
-  background: linear-gradient(90deg,#1e1b4b,#4338ca 30%,#f43f5e 62%,#0ea5e9); opacity:1;
-  box-shadow: 0 10px 24px -12px rgba(55,48,163,.55); border:none; border-radius:0;
+  background: repeating-linear-gradient(90deg,#14532d 0 44px,#fffbeb 44px 66px,#c2410c 66px 110px,#fcd34d 110px 132px); opacity:1;
+  box-shadow: 0 6px 0 rgba(41,32,24,.35); border:none; border-radius:0;
 }
 
 .nebula-core, .ledger-core {
-  background: radial-gradient(circle at 50% 42%, rgba(251,250,255,.96) 0%, rgba(199,210,254,.88) 42%, rgba(253,164,175,.42) 62%, rgba(253,164,175,0) 76%);
+  background: radial-gradient(circle at 50% 42%, rgba(255,253,245,.96) 0%, rgba(253,230,138,.9) 42%, rgba(134,239,172,.45) 62%, rgba(134,239,172,0) 76%);
 }
 .sun-disc {
-  background: radial-gradient(circle at 50% 50%, #fff1f2 0%, #fecdd3 34%, #a5b4fc 62%, #4338ca 100%);
-  box-shadow: 0 0 0 4px rgba(251,250,255,.92), 0 0 0 12px rgba(67,56,202,.22), 0 18px 36px -16px rgba(30,27,46,.5);
-  border: 3px solid rgba(255,241,242,.85);
+  background: radial-gradient(circle at 50% 50%, #fffbeb 0%, #fde68a 34%, #fb923c 62%, #c2410c 100%);
+  box-shadow: 0 0 0 4px rgba(255,253,245,.92), 0 0 0 12px rgba(22,101,52,.25), 0 18px 36px -16px rgba(41,32,24,.5);
+  border: 3px dashed rgba(255,251,235,.9);
 }
 .orbit-rings {
-  background: repeating-radial-gradient(circle at 50% 50%, rgba(67,56,202,.32) 0px, rgba(67,56,202,.32) 1.5px, transparent 1.5px, transparent 30px, rgba(244,63,94,.3) 30px, rgba(244,63,94,.3) 31.5px, transparent 31.5px, transparent 60px);
+  background: repeating-radial-gradient(circle at 50% 50%, rgba(22,101,52,.32) 0px, rgba(22,101,52,.32) 1.5px, transparent 1.5px, transparent 30px, rgba(234,88,12,.3) 30px, rgba(234,88,12,.3) 31.5px, transparent 31.5px, transparent 60px);
   -webkit-mask: radial-gradient(circle, transparent 8%, black 30%, transparent 88%); mask: radial-gradient(circle, transparent 8%, black 30%, transparent 88%); border-radius:999px;
 }
 .sun-rays {
-  background: repeating-conic-gradient(from 24deg at 50% 50%, rgba(244,63,94,.2) 0deg 4deg, transparent 4deg 30deg, rgba(253,164,175,.3) 30deg 34deg, transparent 34deg 60deg);
+  background: repeating-conic-gradient(from 24deg at 50% 50%, rgba(234,88,12,.2) 0deg 4deg, transparent 4deg 30deg, rgba(252,211,77,.35) 30deg 34deg, transparent 34deg 60deg);
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%); mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%); border-radius:999px;
 }
