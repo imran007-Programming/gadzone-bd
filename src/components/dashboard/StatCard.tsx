@@ -15,7 +15,7 @@ type StatCardProps = {
 export default function StatCard({ label, value, icon, sub, accent = "bg-brand-100 text-brand-700", delay = 0 }: StatCardProps) {
   return (
     <Reveal delay={delay}>
-      <div className="rounded-[18px] bg-white p-5 shadow-sm ring-1 ring-[#b8cfff] transition hover:shadow-md">
+      <div className="rounded-[18px] bg-white p-5 shadow-sm ring-1 ring-[#a6f4c5] transition hover:shadow-md">
         <div className="flex items-start justify-between gap-3">
           <p className="text-sm font-semibold text-mute">{label}</p>
           <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-[18px] text-lg ${accent}`}>{icon}</span>
