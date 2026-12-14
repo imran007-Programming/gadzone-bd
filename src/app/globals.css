@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  /* Ember Forge Workshop: deep forest green and burnt amber on warm
-     sand paper, steel-blue price ink, crisp 8-14px corners, hard
-     offset workshop shadows and a diagonal hatch ground. */
+  /* Violet Orchid Lab: indigo-violet and magenta on pale lavender,
+     cyan price ink, pillowy 18-28px corners, soft diffuse orchid
+     shadows and a fine dotted laboratory ground. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#eef7ee; --color-brand-100:#d9edd8; --color-brand-200:#b5dbb2; --color-brand-300:#86c183; --color-brand-400:#54a25e; --color-brand-500:#358544; --color-brand-600:#256b36; --color-brand-700:#1d562c; --color-brand-800:#174525; --color-brand-900:#12361f; --color-brand-950:#0a2414;
-  --color-brand:#256b36; --color-brand-dark:#1d562c; --color-brand-deep:#0a2414;
-  --color-gold-50:#fff6e8; --color-gold-100:#ffe8c2; --color-gold-200:#ffd28a; --color-gold-300:#ffb84d; --color-gold-400:#f59a1d; --color-gold-500:#e07f06; --color-gold-600:#c26404; --color-gold-700:#9c4f06; --color-gold-800:#7d3f0a; --color-gold-900:#65330c; --color-gold-950:#3d1c04;
-  --color-gold:#9c4f06; --color-gold-deep:#7d3f0a; --color-gold-soft:#ffe8c2;
-  --color-popblue-50:#eef4fb; --color-popblue-100:#d9e7f5; --color-popblue-200:#b3cfe9; --color-popblue-300:#84add6; --color-popblue-400:#5587bd; --color-popblue-500:#38699f; --color-popblue-600:#2b5483; --color-popblue-700:#24456b; --color-popblue-800:#1f3a59; --color-popblue-900:#1a304a; --color-popblue-950:#0f1e30;
-  --color-popblue:#24456b; --color-popblue-deep:#1f3a59; --color-popblue-soft:#d9e7f5;
-  --color-popsky-50:#eef7ee; --color-popsky-100:#d9edd8; --color-popsky-200:#b5dbb2; --color-popsky-300:#86c183; --color-popsky-400:#54a25e; --color-popsky-500:#54a25e; --color-popsky-600:#256b36; --color-popsky-700:#1d562c; --color-popsky-800:#174525; --color-popsky-900:#12361f; --color-popsky-950:#0a2414;
-  --color-poprose-200:#ffd28a; --color-poprose-300:#ffb84d; --color-poprose-400:#f59a1d; --color-poprose-500:#e07f06; --color-poprose-600:#c26404; --color-poprose-700:#9c4f06; --color-poprose-800:#7d3f0a;
-  --color-ink:#0a2414; --color-paper:#fffaf0; --color-mute:#5f6b5a; --color-card:#ffffff; --color-deep:#0a2414;
+  --color-brand-50:#f4f0ff; --color-brand-100:#e9e2ff; --color-brand-200:#d3c4ff; --color-brand-300:#b79cff; --color-brand-400:#9770f7; --color-brand-500:#7d4ae8; --color-brand-600:#6633d1; --color-brand-700:#5226b3; --color-brand-800:#3f1e8c; --color-brand-900:#2e1666; --color-brand-950:#1a0b3d;
+  --color-brand:#6633d1; --color-brand-dark:#5226b3; --color-brand-deep:#1a0b3d;
+  --color-gold-50:#fff0f7; --color-gold-100:#ffd9ec; --color-gold-200:#ffb3d6; --color-gold-300:#ff82b8; --color-gold-400:#f94f9a; --color-gold-500:#ec277d; --color-gold-600:#cf1464; --color-gold-700:#a90e50; --color-gold-800:#7f0d3e; --color-gold-900:#5c0a2e; --color-gold-950:#38051c;
+  --color-gold:#a90e50; --color-gold-deep:#7f0d3e; --color-gold-soft:#ffd9ec;
+  --color-popblue-50:#e8fbff; --color-popblue-100:#c9f3ff; --color-popblue-200:#93e6f5; --color-popblue-300:#55cfe6; --color-popblue-400:#22aed1; --color-popblue-500:#0e8fb3; --color-popblue-600:#0a7294; --color-popblue-700:#085a77; --color-popblue-800:#07465e; --color-popblue-900:#053446; --color-popblue-950:#03222e;
+  --color-popblue:#085a77; --color-popblue-deep:#07465e; --color-popblue-soft:#c9f3ff;
+  --color-popsky-50:#f4f0ff; --color-popsky-100:#e9e2ff; --color-popsky-200:#d3c4ff; --color-popsky-300:#b79cff; --color-popsky-400:#9770f7; --color-popsky-500:#9770f7; --color-popsky-600:#6633d1; --color-popsky-700:#5226b3; --color-popsky-800:#3f1e8c; --color-popsky-900:#2e1666; --color-popsky-950:#1a0b3d;
+  --color-poprose-200:#ffb3d6; --color-poprose-300:#ff82b8; --color-poprose-400:#f94f9a; --color-poprose-500:#ec277d; --color-poprose-600:#cf1464; --color-poprose-700:#a90e50; --color-poprose-800:#7f0d3e;
+  --color-ink:#1a0b3d; --color-paper:#fdfaff; --color-mute:#6b6285; --color-card:#ffffff; --color-deep:#1a0b3d;
 }
 
 html { scroll-behavior: smooth; }
@@ -23,23 +23,24 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #f3ecd9;
+  background-color: #efeafd;
   background-image:
-    repeating-linear-gradient(45deg, rgba(37,107,54,0.07) 0 2px, transparent 2px 14px),
-    repeating-linear-gradient(-45deg, rgba(224,127,6,0.06) 0 2px, transparent 2px 18px),
-    radial-gradient(ellipse 60% 36% at 0% -8%, rgba(134,193,131,0.45) 0%, rgba(134,193,131,0) 70%),
-    radial-gradient(ellipse 55% 32% at 100% 0%, rgba(255,184,77,0.4) 0%, rgba(255,184,77,0) 70%);
-  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%;
-  color: #0a2414;
+    radial-gradient(rgba(102,51,209,0.16) 1.4px, transparent 1.5px),
+    radial-gradient(rgba(236,39,125,0.12) 1.2px, transparent 1.3px),
+    radial-gradient(ellipse 60% 36% at 0% -8%, rgba(183,156,255,0.5) 0%, rgba(183,156,255,0) 70%),
+    radial-gradient(ellipse 55% 32% at 100% 0%, rgba(255,130,184,0.42) 0%, rgba(255,130,184,0) 70%);
+  background-size: 26px 26px, 38px 38px, 100% 100%, 100% 100%;
+  background-position: 0 0, 13px 19px, 0 0, 0 0;
+  color: #1a0b3d;
 }
-::selection { background: #256b36; color: #eef7ee; }
+::selection { background: #6633d1; color: #f4f0ff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #54a25e, #e07f06, #38699f); border-radius: 999px; border: 2px solid #f3ecd9; }
-::-webkit-scrollbar-track { background: #d9edd8; border-radius: 999px; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #9770f7, #ec277d, #0e8fb3); border-radius: 999px; border: 2px solid #efeafd; }
+::-webkit-scrollbar-track { background: #e9e2ff; border-radius: 999px; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.12; letter-spacing: -0.03em; text-wrap: balance; }
 .pop-fall { animation: dusk-drop 9s ease-in-out infinite alternate; }
 @keyframes dusk-drop { 0% { transform: translateY(-6px) rotate(-4deg); opacity: 0.55; } 100% { transform: translateY(16px) rotate(6deg); opacity: 1; } }
 .pop-drift { animation: dusk-sway 13s ease-in-out infinite; }
@@ -53,63 +54,65 @@ h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 @keyframes dusk-ticker { from { transform: translateX(0);} to { transform: translateX(-50%);} }
 .pop-ticker { animation: dusk-ticker 44s linear infinite; }
 
-/* Forge ribbon: diagonal hazard stripes in forest, amber and steel. */
+/* Orchid ribbon: a smooth violet-to-magenta-to-cyan gradient bar. */
 .pop-stripes {
-  background-image: repeating-linear-gradient(45deg,#256b36 0 14px,#e07f06 14px 28px,#38699f 28px 42px);
-  border-radius: 4px; opacity: .95;
+  background-image: linear-gradient(90deg,#6633d1,#ec277d 55%,#0e8fb3);
+  border-radius: 999px; opacity: .95;
 }
 
-/* Workshop panel: crisp corners, sturdy forest frame, hard offset
-   shadow and a full-width striped forge bar along the top edge. */
+/* Orchid panel: pillowy corners, a hairline violet frame, soft
+   diffuse shadows and a slim gradient capsule along the top edge. */
 .pop-lift {
-  position: relative; border: 2px solid rgba(23,69,37,0.55); outline: none;
-  box-shadow: 7px 7px 0 0 rgba(29,86,44,0.85), 14px 14px 28px -18px rgba(224,127,6,0.5);
-  background: linear-gradient(180deg, #ffffff, #fffaf0 78%); border-radius: 14px;
+  position: relative; border: 1px solid rgba(102,51,209,0.22); outline: none;
+  box-shadow: 0 18px 38px -18px rgba(82,38,179,0.38), 0 6px 18px -10px rgba(236,39,125,0.32);
+  background: linear-gradient(180deg, #ffffff, #fdfaff 78%); border-radius: 28px;
   transition: transform .25s ease, box-shadow .25s ease; overflow: hidden;
 }
 .pop-lift::before {
-  content:""; position:absolute; left:0; right:0; top:0; height:7px;
-  background: repeating-linear-gradient(45deg,#256b36 0 16px,#e07f06 16px 32px,#38699f 32px 48px); z-index:2;
+  content:""; position:absolute; left:22px; right:22px; top:0; height:5px; border-radius:0 0 999px 999px;
+  background: linear-gradient(90deg,#6633d1,#ec277d 55%,#0e8fb3); z-index:2;
 }
-.pop-lift:hover { transform: translate(-3px,-3px); box-shadow: 11px 11px 0 0 rgba(29,86,44,0.9), 18px 18px 32px -18px rgba(224,127,6,0.55); }
+.pop-lift:hover { transform: translateY(-5px); box-shadow: 0 28px 48px -18px rgba(82,38,179,0.46), 0 10px 24px -10px rgba(236,39,125,0.4); }
 
-/* Price tag: a squared amber workshop tag, tilted, hard shadow. */
+/* Price tag: a round magenta orchid badge with a soft glow. */
 .starburst {
-  background: linear-gradient(150deg, #f59a1d, #c26404 62%, #7d3f0a); color:#fff;
-  text-shadow: 0 1px 2px rgba(61,28,4,.5); clip-path:none; border-radius: 10px;
-  border: 2px dashed rgba(255,255,255,.85); outline: 2px solid #7d3f0a; box-shadow: 5px 5px 0 0 rgba(61,28,4,.75);
-  padding-left:12px; padding-right:12px; transform: rotate(-7deg);
+  background: radial-gradient(circle at 32% 28%, #ff82b8, #cf1464 58%, #7f0d3e); color:#fff;
+  text-shadow: 0 1px 2px rgba(56,5,28,.5); clip-path:none; border-radius: 999px;
+  border: 2px solid rgba(255,255,255,.9); outline: none; box-shadow: 0 12px 24px -8px rgba(207,20,100,.65);
+  padding-left:12px; padding-right:12px; transform: rotate(6deg);
 }
 
 .halftone {
-  background-image: repeating-linear-gradient(45deg, rgba(37,107,54,.12) 0 2px, transparent 2px 12px), repeating-linear-gradient(-45deg, rgba(56,105,159,.1) 0 2px, transparent 2px 16px);
+  background-image: radial-gradient(rgba(102,51,209,.2) 1.5px, transparent 1.6px), radial-gradient(rgba(236,39,125,.16) 1.2px, transparent 1.3px);
+  background-size: 24px 24px, 36px 36px; background-position: 0 0, 12px 18px;
 }
 
-/* Forge rule: a striped bar of forest, amber and steel blocks. */
+/* Orchid rule: a row of soft gradient dots. */
 .zigzag {
-  height:10px; border:2px solid rgba(10,36,20,.7); border-radius:3px;
-  background-image: repeating-linear-gradient(90deg, #256b36 0 22px, #e07f06 22px 44px, #38699f 44px 66px);
+  height:12px; border:none; border-radius:999px;
+  background-image: radial-gradient(circle at 6px 50%, #6633d1 4.5px, transparent 5px), radial-gradient(circle at 30px 50%, #ec277d 4.5px, transparent 5px), radial-gradient(circle at 54px 50%, #0e8fb3 4.5px, transparent 5px);
+  background-size: 72px 12px; background-repeat: repeat-x;
   opacity:.95;
 }
 
 .bazaar-awning {
-  background: linear-gradient(90deg,#256b36,#54a25e 30%,#e07f06 68%,#38699f); opacity:1;
-  box-shadow: 0 10px 24px -12px rgba(29,86,44,.55); border:none; border-radius:0;
+  background: linear-gradient(90deg,#6633d1,#9770f7 30%,#ec277d 68%,#0e8fb3); opacity:1;
+  box-shadow: 0 10px 24px -12px rgba(82,38,179,.55); border:none; border-radius:0;
 }
 
 .nebula-core, .ledger-core {
-  background: radial-gradient(circle at 50% 42%, rgba(255,250,240,.96) 0%, rgba(181,219,178,.88) 42%, rgba(132,173,214,.4) 62%, rgba(132,173,214,0) 76%);
+  background: radial-gradient(circle at 50% 42%, rgba(253,250,255,.96) 0%, rgba(211,196,255,.88) 42%, rgba(85,207,230,.4) 62%, rgba(85,207,230,0) 76%);
 }
 .sun-disc {
-  background: radial-gradient(circle at 50% 50%, #ffffff 0%, #ffd28a 34%, #54a25e 62%, #c26404 100%);
-  box-shadow: 0 0 0 4px rgba(255,255,255,.92), 0 0 0 12px rgba(37,107,54,.22), 0 18px 36px -16px rgba(16,36,26,.5);
-  border: 3px solid rgba(255,246,232,.85);
+  background: radial-gradient(circle at 50% 50%, #ffffff 0%, #ffb3d6 34%, #9770f7 62%, #cf1464 100%);
+  box-shadow: 0 0 0 4px rgba(255,255,255,.92), 0 0 0 12px rgba(102,51,209,.22), 0 18px 36px -16px rgba(46,22,102,.5);
+  border: 3px solid rgba(255,240,247,.85);
 }
 .orbit-rings {
-  background: repeating-radial-gradient(circle at 50% 50%, rgba(37,107,54,.32) 0px, rgba(37,107,54,.32) 1.5px, transparent 1.5px, transparent 30px, rgba(194,100,4,.3) 30px, rgba(194,100,4,.3) 31.5px, transparent 31.5px, transparent 60px);
+  background: repeating-radial-gradient(circle at 50% 50%, rgba(102,51,209,.32) 0px, rgba(102,51,209,.32) 1.5px, transparent 1.5px, transparent 30px, rgba(207,20,100,.3) 30px, rgba(207,20,100,.3) 31.5px, transparent 31.5px, transparent 60px);
   -webkit-mask: radial-gradient(circle, transparent 8%, black 30%, transparent 88%); mask: radial-gradient(circle, transparent 8%, black 30%, transparent 88%); border-radius:999px;
 }
 .sun-rays {
-  background: repeating-conic-gradient(from 24deg at 50% 50%, rgba(224,127,6,.2) 0deg 4deg, transparent 4deg 30deg, rgba(255,184,77,.3) 30deg 34deg, transparent 34deg 60deg);
+  background: repeating-conic-gradient(from 24deg at 50% 50%, rgba(236,39,125,.2) 0deg 4deg, transparent 4deg 30deg, rgba(255,130,184,.3) 30deg 34deg, transparent 34deg 60deg);
   -webkit-mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%); mask: radial-gradient(circle, transparent 12%, black 38%, transparent 92%); border-radius:999px;
 }
