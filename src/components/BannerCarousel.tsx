@@ -115,7 +115,7 @@ export default function BannerCarousel() {
       aria-roledescription="carousel"
       aria-label="Featured offers"
     >
-      <div className="relative overflow-hidden rounded-[12px] border-4 border-gold-400/60 shadow-[0_18px_36px_-18px_rgba(11,37,48, 0.35)] ring-1 ring-brand-400/25">
+      <div className="relative overflow-hidden rounded-[20px] border-4 border-gold-400/60 shadow-[0_18px_36px_-18px_rgba(11,37,48, 0.35)] ring-1 ring-brand-400/25">
         <AnimatePresence initial={false} custom={direction} mode="wait">
           <motion.div
             key={slide.id}
