@@ -185,7 +185,7 @@ export default function HomeClient() {
         <>
           <Hero onQuickView={handleQuickView} />
           {/* Indigo Grid Stage: post-hero sections ride on a fresh stage over the lavender page. */}
-          <main className="relative z-10 mx-2.5 mt-10 rounded-[20px] bg-white shadow-[0_24px_48px_-20px_rgba(47,18,9, 0.28),0_0_70px_-18px_rgba(47,18,9, 0.25)] ring-1 ring-brand-600/25 sm:mx-5 lg:mx-auto lg:max-w-[86rem]">
+          <main className="relative z-10 mx-2.5 mt-10 rounded-[20px] bg-white shadow-[0_24px_48px_-20px_rgba(30,27,75,0.28),0_0_70px_-18px_rgba(30,27,75,0.25)] ring-1 ring-brand-600/25 sm:mx-5 lg:mx-auto lg:max-w-[86rem]">
           <CategoryGrid category={category} onCategoryChange={setCategory} />
           <FlashDeals products={flash} countdown={countdown} onQuickView={handleQuickView} onAddToCart={(id) => addToCart(id)} />
           <ProductSection accent="Trending" rest="Audio Products" subtitle="Explore earbuds, headphones & speakers picked for better sound." products={audioProducts} onQuickView={handleQuickView} onAddToCart={(id) => addToCart(id)} />
@@ -207,7 +207,7 @@ export default function HomeClient() {
       <HelpSheet open={helpOpen} onClose={() => setHelpOpen(false)} onViewAllFaq={() => { setHelpOpen(false); document.getElementById("faq")?.scrollIntoView({ behavior: "smooth" }); }} />
       <CartDrawer open={cartOpen} cartDetailed={cartDetailed} cartCount={cartCount} promo={promo} promoMsg={promoMsg} subtotal={subtotal} discountAmt={discountAmt} delivery={delivery} total={total} district={district} onClose={() => setCartOpen(false)} onQtyChange={setQty} onPromoChange={setPromo} onApplyPromo={applyPromo} onCheckout={handleCheckout} />
       <CheckoutModal open={checkoutOpen} orderPlaced={orderPlaced} orderId={orderId} form={form} district={district} payMethod={payMethod} subtotal={subtotal} discountAmt={discountAmt} delivery={delivery} total={total} onClose={() => setCheckoutOpen(false)} onFormChange={handleFormChange} onDistrictChange={setDistrict} onPayMethodChange={setPayMethod} onPlaceOrder={placeOrder} onContinueShopping={handleContinueShopping} />
-      <Toast message={toast} />
+      <Toast mescyan={toast} />
     </div>
   );
 }

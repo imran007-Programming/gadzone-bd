@@ -2,11 +2,11 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
-export default function Toast({ message }: { message: string }) {
+export default function Toast({ mescyan }: { mescyan: string }) {
   const reduce = useReducedMotion();
   return (
     <AnimatePresence>
-      {message && (
+      {mescyan && (
         <motion.div
           initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -14,7 +14,7 @@ export default function Toast({ message }: { message: string }) {
           transition={{ duration: 0.25, ease: "easeOut" }}
           className="fixed bottom-24 left-1/2 z-[60] w-max max-w-[calc(100vw-2rem)] -translate-x-1/2 whitespace-normal rounded-[24px] bg-white px-5 py-2.5 text-center text-sm font-bold text-ink shadow-2xl ring-1 ring-brand-300/20 md:bottom-5 md:whitespace-nowrap"
         >
-          {message}
+          {mescyan}
         </motion.div>
       )}
     </AnimatePresence>
