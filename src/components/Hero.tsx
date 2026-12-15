@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Amber Clay glow over the pale ice counter */}
-      <div className="relative bg-gradient-to-br from-[#ccfbf1] via-[#f0fdfa] to-[#e0e7ff]">
+      <div className="relative bg-gradient-to-br from-[#f0d9c8] via-[#f0fdfa] to-[#e0e7ff]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
