@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Aurora Fjord Glass: glacier glow, violet sparks and fuchsia glints over pale ice.
+// Marigold Ticket Bazaar: amber glow, crimson sparks and teal glints over cream ticket paper.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(103,232,249,0.55)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(167,139,250,0.45)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(232,121,249,0.45)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(167,139,250,0.45)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(251,191,36,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(251,113,133,0.45)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(45,212,191,0.45)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251,113,133,0.45)" },
 ];
 
-// Aurora sparks drifting through glacier light.
+// Bazaar sparks drifting through marigold light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#059669" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#0891b2" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#0891b2" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#0891b2" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#0891b2" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#a21caf" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#a21caf" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#0f766e" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#d97706" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#d97706" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d97706" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#d97706" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#be123c" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#be123c" },
 ];
 
-// Aurora sparks scattered through glacier light.
+// Bazaar sparks scattered through marigold light.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Terracotta Kiln-glow glow over the warm cream counter */}
-      <div className="relative bg-gradient-to-br from-[#cffafe] via-[#ede9fe] to-[#fae8ff]">
+      <div className="relative bg-gradient-to-br from-[#fef3c7] via-[#ffe4e6] to-[#ccfbf1]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-3" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(8,145,178,0.35), inset 0 0 18px rgba(8,145,178,0.35)",
+                  boxShadow: "0 0 28px 2px rgba(217,119,6,0.35), inset 0 0 18px rgba(217,119,6,0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Copper Foundry ticker: deep-terracotta band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#083344] via-[#0891b2] to-[#7c3aed] py-3 shadow-[0_10px_30px_-12px_rgba(8,145,178,0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#083344] via-[#0891b2] to-[#7c3aed] py-3 shadow-[0_10px_30px_-12px_rgba(217,119,6,0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
