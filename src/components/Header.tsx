@@ -28,14 +28,14 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-800/25 bg-[#eef4ff]/90 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_10px_30px_-12px_rgba(69,26,3,0.35)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-800/25 bg-[#e9e7ff]/90 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_10px_30px_-12px_rgba(69,26,3,0.35)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
             <button onClick={onMenuOpen} className="rounded-full p-2 text-xl text-mute transition hover:bg-brand-500/15 hover:text-brand-700" aria-label="Open menu">☰</button>
           </div>
           <a href="#" className="flex items-center justify-center gap-2">
-            <span className="flex h-11 w-11 rotate-6 items-center justify-center rounded-full ring-4 ring-brand-200/70 shadow-[0_16px_32px_-14px_rgba(23,37,84,0.55)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-700 text-xl font-black text-white shadow-[0_0_24px_-6px_rgba(69,26,3,0.35)]">G</span>
+            <span className="flex h-11 w-11 -rotate-6 items-center justify-center rounded-2xl ring-4 ring-brand-200/70 shadow-[0_16px_32px_-14px_rgba(23,37,84,0.55)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-700 text-xl font-black text-white shadow-[0_0_24px_-6px_rgba(69,26,3,0.35)]">G</span>
             <span className="leading-none"><span className="block text-lg font-black tracking-tight text-ink sm:text-xl">Gad<span className="text-brand-600">Zone</span> BD</span>
             <span className="hidden text-[11px] font-medium text-mute sm:block">Gadgets in Bangladesh</span></span>
           </a>
@@ -73,7 +73,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
           </div>
         </div>
         <form
-          className="mt-3 flex items-center gap-2 rounded-full border-2 border-brand-300/60/30 bg-white p-1.5 pl-3 shadow-[0_0_18px_-6px_rgba(69,26,3,0.35)] transition focus-within:border-brand-400/60"
+          className="mt-3 flex items-center gap-2 rounded-2xl border-2 border-brand-300/60/30 bg-white p-1.5 pl-3 shadow-[0_0_18px_-6px_rgba(69,26,3,0.35)] transition focus-within:border-brand-400/60"
           onSubmit={(e) => {
             e.preventDefault();
             document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
@@ -86,7 +86,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
             className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-sm text-ink outline-none placeholder:text-mute/70"
             aria-label="Search for products"
           />
-          <button type="submit" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-brand-300/50 bg-gradient-to-br from-brand-500 via-popblue-500 to-gold-600 text-base text-white shadow-[0_0_16px_-4px_rgba(69,26,3,0.35)] transition hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none" aria-label="Search">🔍</button>
+          <button type="submit" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-300/50 bg-gradient-to-br from-brand-500 via-popblue-500 to-gold-600 text-base text-white shadow-[0_0_16px_-4px_rgba(69,26,3,0.35)] transition hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none" aria-label="Search">🔍</button>
         </form>
       </div>
       <nav className="mt-3 border-t border-brand-400/15">
