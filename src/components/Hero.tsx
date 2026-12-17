@@ -22,21 +22,21 @@ const item: Variants = {
 
 // Forest Canopy Studio: lime glow, lagoon sparks and citrus glints over mint shade.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(249,115,22,0.45)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(20,184,166,0.38)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(245,158,11,0.42)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(20,184,166,0.38)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(129,140,248,0.45)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(34,211,238,0.38)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(163,230,53,0.42)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(34,211,238,0.38)" },
 ];
 
 // Canopy sparks drifting through mint canopy light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#f59e0b" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#2dd4bf" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#2dd4bf" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#2dd4bf" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#2dd4bf" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#2dd4bf" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#2dd4bf" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#a3e635" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#22d3ee" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#22d3ee" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#22d3ee" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#22d3ee" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#22d3ee" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#22d3ee" },
 ];
 
 // Canopy sparks scattered through mint canopy light.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Canopy glow over the mint counter */}
-      <div className="relative bg-gradient-to-br from-[#2a1206] via-[#7c2d12] to-[#134e4a]">
+      <div className="relative bg-gradient-to-br from-[#0b1026] via-[#312e81] to-[#164e63]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(249,115,22,0.35), inset 0 0 18px rgba(249,115,22,0.35)",
+                  boxShadow: "0 0 28px 2px rgba(129,140,248,0.35), inset 0 0 18px rgba(129,140,248,0.35)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#ea580c", "#d97706", "#0f766e", "#2a1206"];
+              const colors = ["#818cf8", "#a3e635", "#22d3ee", "#e879f9"];
               return (
                 <span
                   key={i}
@@ -176,7 +176,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-3">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_48px_-20px_rgba(43,22,8,0.55)] rounded-2xl">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_48px_-20px_rgba(23,18,51,0.55)] rounded-[28px]">
                 <div className="overflow-hidden rounded-xl bg-paper ring-1 ring-brand-950/10">
                   <BannerCarousel />
                 </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Canopy ticker: deep-forest band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2a1206] via-[#9a3412] to-[#115e59] py-3 shadow-[0_10px_30px_-12px_rgba(249,115,22,0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#0b1026] via-[#4338ca] to-[#0e7490] py-3 shadow-[0_10px_30px_-12px_rgba(129,140,248,0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
