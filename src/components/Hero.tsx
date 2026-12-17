@@ -30,13 +30,13 @@ const ORBS = [
 
 // Canopy sparks drifting through mint canopy light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#c084fc" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#2dd4bf" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#2dd4bf" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#2dd4bf" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#2dd4bf" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#2dd4bf" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#2dd4bf" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#f472b6" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ffb020" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#ffb020" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#ffb020" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#ffb020" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#ffb020" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ffb020" },
 ];
 
 // Canopy sparks scattered through mint canopy light.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Canopy glow over the mint counter */}
-      <div className="relative bg-gradient-to-br from-[#200f04] via-[#6b2810] to-[#134e4a]">
+      <div className="relative bg-gradient-to-br from-[#08122e] via-[#182e63] to-[#7a3c08]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#f07d3a", "#c084fc", "#2dd4bf", "#fbbf24"];
+              const colors = ["#648cf8", "#f472b6", "#ffb020", "#a3e635"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Canopy ticker: deep-forest band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#200f04] via-[#a63a0f] to-[#0f766e] py-3 shadow-[0_10px_30px_-12px_rgba(96,142,250,0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#08122e] via-[#1b3a9e] to-[#b85700] py-3 shadow-[0_10px_30px_-12px_rgba(96,142,250,0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
