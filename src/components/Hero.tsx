@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Forest Canopy Studio: lime glow, lagoon sparks and citrus glints over mint shade.
+// Ember Forge Workshop: petrol glow, crimson sparks and amber glints over warm sand.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(109,79,224,0.45)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(255,125,82,0.38)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(47,189,139,0.42)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(255,125,82,0.38)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(20,128,110,0.45)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(220,74,107,0.38)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(245,184,31,0.42)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(220,74,107,0.38)" },
 ];
 
-// Canopy sparks drifting through mint canopy light.
+// Forge sparks drifting through warm workshop light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#3aace0" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ff7d52" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#ff7d52" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#ff7d52" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#ff7d52" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#ff7d52" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ff7d52" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#37599c" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#c9264a" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#c9264a" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#c9264a" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c9264a" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#c9264a" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#c9264a" },
 ];
 
-// Canopy sparks scattered through mint canopy light.
+// Forge sparks scattered through warm workshop light.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#8b76f5", "#3aace0", "#ff7d52", "#1b8dc2"];
+              const colors = ["#339987", "#37599c", "#c9264a", "#37599c"];
               return (
                 <span
                   key={i}
