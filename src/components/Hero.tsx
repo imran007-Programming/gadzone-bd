@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Ember Forge Workshop: petrol glow, crimson sparks and amber glints over warm sand.
+// Aurora Observatory: violet glow, cyan sparks and lime glints over cool lavender.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(20,128,110,0.45)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(220,74,107,0.38)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(245,184,31,0.42)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(220,74,107,0.38)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(139,92,246,0.45)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(34,211,238,0.38)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(163,230,53,0.42)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(34,211,238,0.38)" },
 ];
 
-// Forge sparks drifting through warm workshop light.
+// Aurora motes drifting through observatory light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#37599c" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#c9264a" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#c9264a" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#c9264a" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c9264a" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#c9264a" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#c9264a" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#f43f5e" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#06b6d4" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#06b6d4" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#06b6d4" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#06b6d4" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#06b6d4" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#06b6d4" },
 ];
 
-// Forge sparks scattered through warm workshop light.
+// Aurora motes scattered through observatory light.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Canopy glow over the mint counter */}
-      <div className="relative bg-gradient-to-br from-[#120b2e] via-[#28175e] to-[#063d30]">
+      <div className="relative bg-gradient-to-br from-[#082f49] via-[#155e75] to-[#365314]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#339987", "#37599c", "#c9264a", "#37599c"];
+              const colors = ["#a78bfa", "#f43f5e", "#06b6d4", "#f43f5e"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Canopy ticker: deep-forest band with white type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#120b2e] via-[#4729a3] to-[#09654b] py-3 shadow-[0_10px_30px_-12px_rgba(109,79,224,0.35)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#082f49] via-[#4729a3] to-[#09654b] py-3 shadow-[0_10px_30px_-12px_rgba(109,79,224,0.35)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
