@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Marigold ticker: marigold-brown band with marigold type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#022c22] via-[#065f46] to-[#d97706] py-3 shadow-[0_10px_30px_-12px_rgba(108,231,216,0.42)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2a0842] via-[#67159f] to-[#b96a00] py-3 shadow-[0_10px_30px_-12px_rgba(245,168,0,0.42)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
