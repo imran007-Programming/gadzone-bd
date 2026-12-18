@@ -22,21 +22,21 @@ const item: Variants = {
 
 // Violet Nebula Porcelain: violet depths, cyan sparks and fuchsia glints over cool lavender porcelain.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(129,140,248,0.50)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(94,234,212,0.46)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(244,63,94,0.44)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(94,234,212,0.46)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(249,100,22,0.48)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(234,179,8,0.44)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(219,39,119,0.40)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(234,179,8,0.44)" },
 ];
 
 // Marigold motes drifting through forest shade.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#f43f5e" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#5eead4" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#5eead4" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#5eead4" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#5eead4" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#5eead4" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#5eead4" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#db2777" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#facc15" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#facc15" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#facc15" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#facc15" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#facc15" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#facc15" },
 ];
 
 // Marigold motes scattered through forest shade.
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#5eead4", "#99f6e4", "#84cc16", "#a5b4fc"];
+              const colors = ["#facc15", "#99f6e4", "#84cc16", "#a5b4fc"];
               return (
                 <span
                   key={i}
