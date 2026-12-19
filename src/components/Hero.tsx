@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Emerald Bazaar Dawn: deep emerald, amber and coral glints over warm cream.
+// Sapphire Lagoon Lab: deep sapphire, cyan and lime glints over cool ice.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(255,176,32,0.50)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(255,122,82,0.46)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(61,179,126,0.48)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(255,122,82,0.46)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(34,211,238,0.50)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(163,230,53,0.46)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(61,123,255,0.48)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(163,230,53,0.46)" },
 ];
 
-// Kiln motes drifting through the terracotta atelier.
+// Lagoon motes drifting through the sapphire lab.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#ffca4d" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ffc4ad" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#ffc4ad" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#ffc4ad" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#ffc4ad" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#ffc4ad" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ffc4ad" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#67e8f9" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#d9f99d" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#d9f99d" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#d9f99d" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#d9f99d" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#d9f99d" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#d9f99d" },
 ];
 
-// Kiln motes scattered through the terracotta atelier.
+// Lagoon motes scattered through the sapphire lab.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Terracotta shade over the kiln atelier bench */}
-      <div className="relative bg-gradient-to-br from-[#02271c] via-[#096644] to-[#b45309]">
+      {/* Sapphire shade over the lagoon lab bench */}
+      <div className="relative bg-gradient-to-br from-[#0a1633] via-[#1e40af] to-[#0e7490]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(255,122,82,0.45), inset 0 0 18px rgba(255,122,82,0.45)",
+                  boxShadow: "0 0 28px 2px rgba(163,230,53,0.45), inset 0 0 18px rgba(163,230,53,0.45)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#ff7a52", "#ffb020", "#ffb020", "#74cfa1"];
+              const colors = ["#a3e635", "#22d3ee", "#22d3ee", "#7aa2ff"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Kiln ticker: terracotta band with sage type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#02271c] via-[#0b7d4f] to-[#d97706] py-3 shadow-[0_10px_30px_-12px_rgba(255,122,82,0.45)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#0a1633] via-[#1d4ed8] to-[#0891b2] py-3 shadow-[0_10px_30px_-12px_rgba(163,230,53,0.45)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
