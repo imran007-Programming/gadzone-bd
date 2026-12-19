@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Clay & Moss: terracotta, moss and mustard over warm cream.
+// Deep Lagoon: terracotta, moss and mustard over warm cream.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(114,138,58,0.52)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(209,143,22,0.40)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(217,93,38,0.48)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(209,143,22,0.40)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(168,85,247,0.52)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(244,63,94,0.40)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(6,182,212,0.48)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(244,63,94,0.40)" },
 ];
 
-// Mustard sparks drifting through the clay light.
+// Coral sparks drifting through the lagoon light.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#aec27a" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#eac14f" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#eac14f" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#eac14f" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#eac14f" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#eac14f" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#eac14f" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#d8b4fe" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fda4af" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fda4af" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fda4af" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fda4af" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fda4af" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fda4af" },
 ];
 
-// Mustard sparks scattered through the clay light.
+// Coral sparks scattered through the lagoon light.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,19 +75,19 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Clay shade over the moss editorial */}
-      <div className="relative bg-gradient-to-br from-[#3d1708] via-[#5f250f] to-[#734712]">
+      {/* Lagoon shade over the pearl editorial */}
+      <div className="relative bg-gradient-to-br from-[#083344] via-[#164e63] to-[#9f1239]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
 
-        {/* Moss haze sweeping the clay-lit shop */}
+        {/* Cyan haze sweeping the lagoon-lit shop */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
         </div>
 
-        {/* Clay disc: a moss core ringed by a slow spin */}
+        {/* Lagoon disc: a violet core ringed by a slow spin */}
         <div aria-hidden className="pointer-events-none absolute -right-48 -bottom-40 z-0 hidden opacity-90 sm:block">
           <div className="relative h-[600px] w-[600px]">
             <div className="market-core absolute inset-8 rounded-full blur-xl" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(114,138,58,0.45), inset 0 0 18px rgba(114,138,58,0.45)",
+                  boxShadow: "0 0 28px 2px rgba(168,85,247,0.45), inset 0 0 18px rgba(168,85,247,0.45)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
-            {/* a layered lime core */}
+            {/* a layered cyan core */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* Mustard glints */}
+            {/* Coral glints */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Amber glints around the circuit orb */}
+            {/* Coral glints around the lagoon orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#e0a92e", "#8fa653", "#8fa653", "#efa075"];
+              const colors = ["#fb7185", "#c084fc", "#c084fc", "#67e8f9"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Lime glow */}
+        {/* Cyan glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Mustard glints */}
+        {/* Coral glints */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -165,7 +165,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Amber sparks rising from the forest shade */}
+        {/* Violet sparks rising from the lagoon shade */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <FlakeFall key={i} {...r} />
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-3">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_48px_-20px_rgba(43,33,24,0.65)] rounded-md">
-                <div className="overflow-hidden rounded-sm bg-paper ring-1 ring-brand-950/10">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_48px_-20px_rgba(16,42,51,0.65)] rounded-[24px]">
+                <div className="overflow-hidden rounded-[18px] bg-paper ring-1 ring-brand-950/10">
                   <BannerCarousel />
                 </div>
               </div>
@@ -185,8 +185,8 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Clay ticker: deep brown band with mustard type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#3d1708] via-[#a03a14] to-[#8f580f] py-3 shadow-[0_10px_30px_-12px_rgba(114,138,58,0.45)] backdrop-blur">
+        {/* Lagoon ticker: deep teal band with coral type */}
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#083344] via-[#0e7490] to-[#be123c] py-3 shadow-[0_10px_30px_-12px_rgba(168,85,247,0.45)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -215,7 +215,7 @@ export default function Hero({ onQuickView }: HeroProps) {
               <div key={s.l} className="pop-lift relative overflow-hidden p-4 pb-3 pt-5 text-center">
                 <span className="relative block bg-gradient-to-br from-brand-600 via-gold-500 to-popblue-700 bg-clip-text text-2xl font-black tracking-wide text-transparent">{s.v}</span>
                 <span className="relative mt-1 block text-[10px] font-extrabold uppercase tracking-[0.18em] text-mute">{s.l}</span>
-                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-full bg-gradient-to-r from-brand-500 via-gold-400 to-popblue-600 shadow-[4px_4px_0_rgba(43,33,24,0.25)]" />
+                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-full bg-gradient-to-r from-brand-500 via-gold-400 to-popblue-600 shadow-[4px_4px_0_rgba(16,42,51,0.25)]" />
               </div>
             ))}
           </motion.div>
@@ -223,7 +223,7 @@ export default function Hero({ onQuickView }: HeroProps) {
 
         <div className="relative mt-12">
           <div className="mb-6">
-            <p className="inline-block rounded-xl border-l-8 border-brand-600 border-y border-r border-brand-200 bg-white/90 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(160,58,20,0.55)] text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[4px_4px_0_rgba(43,33,24,0.25)] backdrop-blur">Handpicked for you</p>
+            <p className="inline-block rounded-full border-l-8 border-brand-600 border-y border-r border-brand-200 bg-white/90 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(14,116,144,0.55)] text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[4px_4px_0_rgba(16,42,51,0.25)] backdrop-blur">Handpicked for you</p>
             <h2 className="mt-3 text-3xl font-black tracking-tight text-ink">Featured <span className="relative bg-gradient-to-r from-brand-500 via-gold-500 to-popblue-800 bg-clip-text text-transparent">Picks<span aria-hidden className="absolute inset-x-0 -bottom-1 h-1 bg-gradient-to-r from-brand-500 to-gold-500 opacity-70" /></span></h2>
             <span className="zigzag mt-4 block w-44" aria-hidden />
           </div>
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden rounded-sm border-b-8 border-gold-400">
+                  <div className="overflow-hidden rounded-[20px] border-b-8 border-gold-400">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
