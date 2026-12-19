@@ -28,14 +28,14 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-800/25 bg-[#f5f7ff]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_10px_30px_-12px_rgba(30,27,75,0.38)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-800/40 bg-[#fffaf0]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_10px_30px_-12px_rgba(30,27,75,0.38)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
             <button onClick={onMenuOpen} className="rounded-full p-2 text-xl text-mute transition hover:bg-brand-500/15 hover:text-brand-700" aria-label="Open menu">☰</button>
           </div>
           <a href="#" className="flex items-center justify-center gap-2">
-            <span className="flex h-11 w-11 items-center justify-center rounded-full ring-2 ring-white/70 rotate-0 shadow-[0_16px_32px_-14px_rgba(30,27,75,0.55)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-700 text-xl font-black text-white shadow-[0_0_24px_-6px_rgba(30,27,75,0.35)]">G</span>
+            <span className="flex h-11 w-11 -rotate-3 items-center justify-center rounded-xl ring-2 ring-white/70 rotate-0 shadow-[0_16px_32px_-14px_rgba(30,27,75,0.55)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-700 text-xl font-black text-white shadow-[0_0_24px_-6px_rgba(30,27,75,0.35)]">G</span>
             <span className="leading-none"><span className="block text-lg font-black tracking-tight text-ink sm:text-xl">Gad<span className="text-brand-600">Zone</span> BD</span>
             <span className="hidden text-[11px] font-medium text-mute sm:block">Gadgets in Bangladesh</span></span>
           </a>
@@ -73,7 +73,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
           </div>
         </div>
         <form
-          className="mt-3 flex items-center gap-2 rounded-full border-2 border-brand-300/70 bg-white p-1.5 pl-3 shadow-[0_0_18px_-6px_rgba(30,27,75,0.35)] transition focus-within:border-brand-400/60"
+          className="mt-3 flex items-center gap-2 rounded-2xl border-2 border-brand-300/70 bg-white p-1.5 pl-3 shadow-[0_0_18px_-6px_rgba(30,27,75,0.35)] transition focus-within:border-brand-400/60"
           onSubmit={(e) => {
             e.preventDefault();
             document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
@@ -93,7 +93,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
         <div className="no-scrollbar mx-auto flex max-w-7xl gap-1.5 overflow-x-auto px-4 py-2.5 sm:px-6">
           {CATEGORIES.map((c) => (
             <motion.button whileTap={{ scale: 0.96 }} key={c} onClick={() => { onCategoryChange(c); document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" }); }}
-              className={`whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition active:scale-95 border ${category === c ? "border-transparent bg-gradient-to-r from-brand-500 to-gold-600 text-white shadow-[0_0_18px_-4px_rgba(30,27,75,0.35)]" : "border-transparent text-mute hover:bg-brand-500/15 hover:text-brand-700"}`}>{c}</motion.button>
+              className={`whitespace-nowrap rounded-lg px-4 py-2 text-sm font-semibold transition active:scale-95 border ${category === c ? "border-transparent bg-gradient-to-r from-brand-500 to-gold-600 text-white shadow-[0_0_18px_-4px_rgba(30,27,75,0.35)]" : "border-transparent text-mute hover:bg-brand-500/15 hover:text-brand-700"}`}>{c}</motion.button>
           ))}
         </div>
       </nav>
