@@ -30,13 +30,13 @@ const ORBS = [
 
 // Fuchsia bubbles drifting through the indigo circuit.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#22d3ee" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#eef2ff" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#eef2ff" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#eef2ff" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#eef2ff" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#eef2ff" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#eef2ff" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#2dd4bf" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fff4e8" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fff4e8" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fff4e8" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fff4e8" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fff4e8" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fff4e8" },
 ];
 
 // Cyan sparks scattered through the indigo circuit.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Indigo depths over cool paper */}
-      <div className="relative bg-gradient-to-br from-[#1e1b4b] via-[#312e81] to-[#4338ca]">
+      <div className="relative bg-gradient-to-br from-[#431407] via-[#431407] to-[#9a3412]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#a5f3fc", "#818cf8", "#818cf8", "#67e8f9"];
+              const colors = ["#a7f3d0", "#fb923c", "#fb923c", "#6ee7b7"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: deep indigo band with frost type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#1e1b4b] via-[#a21caf] to-[#155e75] py-3 shadow-[0_10px_30px_-12px_rgba(192,38,211,0.45)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#431407] via-[#be185d] to-[#115e59] py-3 shadow-[0_10px_30px_-12px_rgba(192,38,211,0.45)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
