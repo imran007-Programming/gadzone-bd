@@ -30,13 +30,13 @@ const ORBS = [
 
 // Frost bubbles drifting through the indigo aurora.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#a3e635" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#f3e8ff" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f3e8ff" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#f3e8ff" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#f3e8ff" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#f3e8ff" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#f3e8ff" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#fbbf24" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#f0fdfa" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#f0fdfa" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#f0fdfa" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#f0fdfa" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#f0fdfa" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#f0fdfa" },
 ];
 
 // Cyan sparks scattered through the indigo aurora.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Indigo depths over lavender mist */}
-      <div className="relative bg-gradient-to-br from-[#2e1065] via-[#581c87] to-[#7e22ce]">
+      <div className="relative bg-gradient-to-br from-[#042f2e] via-[#134e4a] to-[#0f766e]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(225,29,72,0.45), inset 0 0 18px rgba(225,29,72,0.45)",
+                  boxShadow: "0 0 28px 2px rgba(37,99,235,0.45), inset 0 0 18px rgba(37,99,235,0.45)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#d9f99d", "#c084fc", "#c084fc", "#bef264"];
+              const colors = ["#fde68a", "#5eead4", "#5eead4", "#fcd34d"];
               return (
                 <span
                   key={i}
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-3">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_28px_50px_-24px_rgba(46,16,101,0.45)] rounded-[10px]">
-                <div className="overflow-hidden rounded-[10px] bg-paper ring-1 ring-brand-200/80">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_28px_50px_-24px_rgba(4,47,46,0.45)] rounded-[28px]">
+                <div className="overflow-hidden rounded-[28px] bg-paper ring-1 ring-brand-200/80">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: deep indigo band with frost type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2e1065] via-[#be123c] to-[#365314] py-3 shadow-[0_10px_30px_-12px_rgba(225,29,72,0.45)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#042f2e] via-[#1e40af] to-[#92400e] py-3 shadow-[0_10px_30px_-12px_rgba(37,99,235,0.45)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -215,7 +215,7 @@ export default function Hero({ onQuickView }: HeroProps) {
               <div key={s.l} className="pop-lift relative overflow-hidden p-4 pb-3 pt-5 text-center">
                 <span className="relative block bg-gradient-to-br from-brand-600 via-gold-500 to-popblue-700 bg-clip-text text-2xl font-black tracking-wide text-transparent">{s.v}</span>
                 <span className="relative mt-1 block text-[10px] font-extrabold uppercase tracking-[0.18em] text-mute">{s.l}</span>
-                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-full bg-gradient-to-r from-brand-500 via-gold-400 to-popblue-600 shadow-[0_14px_30px_-16px_rgba(46,16,101,0.35)]" />
+                <span aria-hidden className="relative mx-auto mt-3 block h-1 w-16 rounded-full bg-gradient-to-r from-brand-500 via-gold-400 to-popblue-600 shadow-[0_14px_30px_-16px_rgba(4,47,46,0.35)]" />
               </div>
             ))}
           </motion.div>
@@ -223,7 +223,7 @@ export default function Hero({ onQuickView }: HeroProps) {
 
         <div className="relative mt-12">
           <div className="mb-6">
-            <p className="inline-block rounded-full border-l-8 border-brand-600 border-y border-r border-brand-200 bg-white/90 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(126,34,206,0.55)] text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_14px_30px_-16px_rgba(46,16,101,0.35)] backdrop-blur">Handpicked for you</p>
+            <p className="inline-block rounded-full border-l-8 border-brand-600 border-y border-r border-brand-200 bg-white/90 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(15,118,110,0.55)] text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_14px_30px_-16px_rgba(4,47,46,0.35)] backdrop-blur">Handpicked for you</p>
             <h2 className="mt-3 text-3xl font-black tracking-tight text-ink">Featured <span className="relative bg-gradient-to-r from-brand-500 via-gold-500 to-popblue-800 bg-clip-text text-transparent">Picks<span aria-hidden className="absolute inset-x-0 -bottom-1 h-1 bg-gradient-to-r from-brand-500 to-gold-500 opacity-70" /></span></h2>
             <span className="zigzag mt-4 block w-44" aria-hidden />
           </div>
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden rounded-[10px] border-b-8 border-gold-400 ring-1 ring-brand-200/80">
+                  <div className="overflow-hidden rounded-[28px] border-b-8 border-gold-400 ring-1 ring-brand-200/80">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
