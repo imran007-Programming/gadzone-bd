@@ -20,23 +20,23 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Marigold Clay Studio: terracotta, marigold amber and plum over warm cream paper.
+// Crimson Copper Editorial: crimson, copper amber and deep teal over warm cream paper.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(16,185,129,0.52)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(16,185,129,0.42)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(16,185,129,0.48)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(16,185,129,0.42)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(245,158,11,0.52)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(251,191,36,0.42)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(244,63,94,0.44)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251,191,36,0.42)" },
 ];
 
 // Amber sparks drifting through the sunset depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#9f1239" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#a7f3d0" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a7f3d0" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a7f3d0" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#a7f3d0" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#a7f3d0" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#a7f3d0" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#f59e0b" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fde68a" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fde68a" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fde68a" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fde68a" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fde68a" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fde68a" },
 ];
 
 // Rose sparks scattered through the depth.
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Terracotta sunset studio over warm cream paper */}
-      <div className="relative bg-gradient-to-tr from-[#022c22] via-[#9a3412] to-[#9f1239]">
+      {/* Crimson copper editorial hero over warm cream paper */}
+      <div className="relative bg-gradient-to-tr from-[#4c0519] via-[#be123c] to-[#d97706]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#a7f3d0", "#bef264", "#bef264", "#fecdd3"];
+              const colors = ["#fde68a", "#fbbf24", "#5eead4", "#fecdd3"];
               return (
                 <span
                   key={i}
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-3">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_28px_50px_-24px_rgba(2,44,34,0.45)] rounded-[24px]">
-                <div className="overflow-hidden rounded-[18px] bg-paper ring-1 ring-brand-200/80">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_28px_50px_-24px_rgba(2,44,34,0.45)] rounded-[14px]">
+                <div className="overflow-hidden rounded-[10px] bg-paper ring-1 ring-brand-200/80">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: deep teal band with mint type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#022c22] via-[#047857] to-[#9f1239] py-3 shadow-[0_10px_30px_-12px_rgba(101,163,13,0.45)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#4c0519] via-[#9f1239] to-[#92400e] py-3 shadow-[0_10px_30px_-12px_rgba(101,163,13,0.45)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden rounded-[20px] border-b-8 border-gold-400 ring-1 ring-brand-200/80">
+                  <div className="overflow-hidden rounded-[10px] border-b-8 border-gold-400 ring-1 ring-brand-200/80">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
