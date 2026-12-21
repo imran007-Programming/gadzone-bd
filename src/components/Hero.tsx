@@ -30,7 +30,7 @@ const ORBS = [
 
 // Amber sparks drifting through the sunset depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#06b6d4" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#a855f7" },
   { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#a5f3fc" },
   { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a5f3fc" },
   { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a5f3fc" },
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Indigo glacier glass hero over icy lavender paper */}
-      <div className="relative bg-gradient-to-tr from-[#172554] via-[#1d4ed8] to-[#0e7490]">
+      <div className="relative bg-gradient-to-tr from-[#431407] via-[#c2410c] to-[#7e22ce]">
         <div aria-hidden className="bazaar-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#a5f3fc", "#22d3ee", "#bef264", "#ddd6fe"];
+              const colors = ["#a5f3fc", "#c084fc", "#fcd34d", "#ddd6fe"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: deep teal band with mint type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#172554] via-[#1d4ed8] to-[#3f6212] py-3 shadow-[0_14px_34px_-14px_rgba(23,37,84,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#431407] via-[#c2410c] to-[#b45309] py-3 shadow-[0_14px_34px_-14px_rgba(67,20,7,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
