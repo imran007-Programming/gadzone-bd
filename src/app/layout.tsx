@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Manrope, Geist_Mono, Archivo } from "next/font/google";
+import { Outfit, Geist_Mono, Fraunces } from "next/font/google";
 import "./globals.css";
 import SessionProviderLazy from "@/components/SessionProviderLazy";
 
-const spaceGrotesk = Manrope({
+const spaceGrotesk = Outfit({
   variable: "--font-space",
   subsets: ["latin"],
 });
 
-const archivo = Archivo({
+const archivo = Fraunces({
   variable: "--font-archivo",
   subsets: ["latin"],
   weight: ["700", "800", "900"],
