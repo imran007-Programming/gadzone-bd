@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Porcelain hero over cobalt */}
-      <div className="relative bg-gradient-to-tr from-[#042f2e] via-[#0d9488] to-[#4338ca]">
+      <div className="relative bg-gradient-to-tr from-[#4a044e] via-[#0d9488] to-[#4338ca]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-3">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_48px_-20px_rgba(15,118,110,0.55)] rounded-[16px]">
-                <div className="overflow-hidden rounded-[12px] bg-paper ring-1 ring-brand-200/80">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_48px_-20px_rgba(162,28,175,0.55)] rounded-full">
+                <div className="overflow-hidden rounded-[20px] bg-paper ring-1 ring-brand-200/80">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: cobalt band with sand type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#042f2e] via-[#0f766e] to-[#4f46e5] py-3 shadow-[0_14px_34px_-14px_rgba(4,47,46,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#4a044e] via-[#0f766e] to-[#4f46e5] py-3 shadow-[0_14px_34px_-14px_rgba(4,47,46,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden rounded-[12px] border-b-4 border-gold-400 ring-1 ring-brand-200/80">
+                  <div className="overflow-hidden rounded-[20px] border-b-4 border-gold-400 ring-1 ring-brand-200/80">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
