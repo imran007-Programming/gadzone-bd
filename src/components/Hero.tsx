@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Porcelain hero over cobalt */}
-      <div className="relative bg-gradient-to-tr from-[#042f2d] via-[#b97a06] to-[#226336]">
+      <div className="relative bg-gradient-to-tr from-[#2d0a28] via-[#b97a06] to-[#226336]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: cobalt band with sand type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#042f2d] via-[#0b6b62] to-[#4f46e5] py-3 shadow-[0_14px_34px_-14px_rgba(4,47,45,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2d0a28] via-[#6d1d5e] to-[#d61c46] py-3 shadow-[0_14px_34px_-14px_rgba(4,47,45,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
