@@ -20,23 +20,23 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Aubergine & Marigold Night Market: deep plum and marigold with coral sparks over warm cream.
+// Bamboo Grove & Tangerine Dawn: deep bamboo green and tangerine with teal sparks over pale mint.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(255,194,51,0.55)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(251,106,61,0.45)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(178,94,245,0.48)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251,106,61,0.45)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(251,140,46,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(99,196,198,0.45)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(127,207,151,0.48)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(99,196,198,0.45)" },
 ];
 
 // Coral sparks drifting through the indigo depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#ffdb70" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ffe0d6" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#ffe0d6" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#ffe0d6" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#ffe0d6" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#ffe0d6" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ffe0d6" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#ffcc99" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#cdeeee" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#cdeeee" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#cdeeee" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#cdeeee" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#cdeeee" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#cdeeee" },
 ];
 
 // Cyan sparks scattered through the depth.
@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* Porcelain hero over cobalt */}
-      <div className="relative bg-gradient-to-tr from-[#24073a] via-[#611694] to-[#872109]">
+      <div className="relative bg-gradient-to-tr from-[#052416] via-[#126133] to-[#0a4f52]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(255,194,51,0.5), inset 0 0 18px rgba(255,194,51,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(251,140,46,0.5), inset 0 0 18px rgba(251,140,46,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#ffc233", "#ffdb70", "#fb6a3d", "#e5c3ff"];
+              const colors = ["#fb8c2e", "#ffcc99", "#2ea6a8", "#b2e4bf"];
               return (
                 <span
                   key={i}
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-3">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[10px_10px_0_rgba(36,7,58,0.85)] rounded-[8px]">
-                <div className="overflow-hidden rounded-[6px] bg-paper ring-1 ring-brand-200/80">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2 shadow-[0_24px_44px_-20px_rgba(5,36,22,0.65)] rounded-[24px]">
+                <div className="overflow-hidden rounded-[18px] bg-paper ring-1 ring-brand-200/80">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker: cobalt band with sand type */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#24073a] via-[#7a1eb8] to-[#d6370f] py-3 shadow-[0_14px_34px_-14px_rgba(4,47,45,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#052416] via-[#177a3e] to-[#0b7a7d] py-3 shadow-[0_14px_34px_-14px_rgba(4,47,45,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden rounded-[8px] border-b-4 border-gold-400 ring-1 ring-brand-200/80">
+                  <div className="overflow-hidden rounded-[20px] border-b-4 border-gold-400 ring-1 ring-brand-200/80">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
