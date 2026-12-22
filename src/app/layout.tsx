@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import { Outfit, Geist_Mono, Fraunces } from "next/font/google";
+import { Nunito, Geist_Mono, Baloo_2 } from "next/font/google";
 import "./globals.css";
 import SessionProviderLazy from "@/components/SessionProviderLazy";
 
-const spaceGrotesk = Outfit({
+const spaceGrotesk = Nunito({
   variable: "--font-space",
   subsets: ["latin"],
 });
 
-const archivo = Fraunces({
+const archivo = Baloo_2({
   variable: "--font-archivo",
   subsets: ["latin"],
-  weight: ["700", "800", "900"],
+  weight: ["600", "700", "800"],
 });
 
 const geistMono = Geist_Mono({
