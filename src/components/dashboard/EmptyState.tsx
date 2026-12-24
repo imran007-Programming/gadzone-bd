@@ -13,7 +13,7 @@ type EmptyStateProps = {
 
 export default function EmptyState({ icon, title, text, actionLabel, actionHref, onAction }: EmptyStateProps) {
   return (
-    <div className="rounded-[28px] bg-white p-8 text-center shadow-sm ring-1 ring-[#f9cfe2]">
+    <div className="rounded-[28px] bg-white p-8 text-center shadow-sm ring-1 ring-[#99e0d8]">
       <p className="text-4xl" aria-hidden="true">{icon}</p>
       <p className="mt-3 font-black text-ink">{title}</p>
       <p className="mx-auto mt-1 max-w-sm text-sm text-mute">{text}</p>
