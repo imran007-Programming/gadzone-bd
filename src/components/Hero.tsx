@@ -20,23 +20,23 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Tidal Glass Studio: deep teal hero field with coral and indigo sparks.
+// Aurora Observatory: deep indigo hero field with cyan and fuchsia sparks.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(99,102,241,0.5)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(255,122,89,0.42)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(34,211,238,0.5)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(232,121,249,0.42)" },
   { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(165,243,252,0.42)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(255,122,89,0.42)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(232,121,249,0.42)" },
 ];
 
-// coral motes drifting through the plum depth.
+// cyan motes drifting through the indigo depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#ffe1d6" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#ffe1d6" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#ffe1d6" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#ffe1d6" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#ffe1d6" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#ffe1d6" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#ffe1d6" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#cffafe" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#cffafe" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#cffafe" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#cffafe" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#cffafe" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#cffafe" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#cffafe" },
 ];
 
 // Indigo sparks scattered through the depth.
@@ -75,13 +75,13 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Deep teal tidal hero field */}
-      <div className="relative bg-gradient-to-br from-[#062f3d] via-[#164e63] to-[#3730a3]">
+      {/* Deep indigo aurora hero field */}
+      <div className="relative bg-gradient-to-br from-[#0b0620] via-[#312e81] to-[#3730a3]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
 
-        {/* Golden haze sweeping the plum field */}
+        {/* Aurora haze sweeping the indigo field */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(99,102,241,0.5), inset 0 0 18px rgba(165,243,252,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(34,211,238,0.5), inset 0 0 18px rgba(165,243,252,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#ffa287", "#ffe1d6", "#c7d2fe", "#818cf8"];
+              const colors = ["#67e8f9", "#cffafe", "#c7d2fe", "#818cf8"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#062f3d] via-[#155e75] to-[#3730a3] py-3 shadow-[0_14px_34px_-14px_rgba(11,37,48,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#0b0620] via-[#1e3a5f] to-[#3730a3] py-3 shadow-[0_14px_34px_-14px_rgba(11,37,48,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
