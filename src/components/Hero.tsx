@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Aurora Observatory: deep indigo hero field with cyan and fuchsia sparks.
+// Terracotta Bazaar: deep clay hero field with mustard and olive sparks.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(34,211,238,0.5)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(232,121,249,0.42)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(165,243,252,0.42)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(232,121,249,0.42)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(251,191,36,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(163,230,53,0.42)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(254,243,199,0.45)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(163,230,53,0.42)" },
 ];
 
-// cyan motes drifting through the indigo depth.
+// mustard motes drifting through the clay depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#cffafe" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#cffafe" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#cffafe" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#cffafe" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#cffafe" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#cffafe" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#cffafe" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#fef3c7" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fef3c7" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fef3c7" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fef3c7" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fef3c7" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fef3c7" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fef3c7" },
 ];
 
-// Indigo sparks scattered through the depth.
+// Clay sparks scattered through the depth.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,13 +75,13 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Deep indigo aurora hero field */}
-      <div className="relative bg-gradient-to-br from-[#0b0620] via-[#312e81] to-[#3730a3]">
+      {/* Deep clay bazaar hero field */}
+      <div className="relative bg-gradient-to-br from-[#2b1005] via-[#7c2d12] to-[#9a3412]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
 
-        {/* Aurora haze sweeping the indigo field */}
+        {/* Warm haze sweeping the clay field */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(34,211,238,0.5), inset 0 0 18px rgba(165,243,252,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(251,191,36,0.55), inset 0 0 18px rgba(254,243,199,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* Signal glints around the glacier orb */}
+            {/* Signal glints around the sun orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#67e8f9", "#cffafe", "#c7d2fe", "#818cf8"];
+              const colors = ["#67e8f9", "#fef3c7", "#c7d2fe", "#818cf8"];
               return (
                 <span
                   key={i}
@@ -143,7 +143,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           </div>
         </div>
 
-        {/* Aurora glow */}
+        {/* Bazaar glow */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {ORBS.map((g, i) => (
             <div
@@ -165,7 +165,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* Volt sparks rising from the depth */}
+        {/* Ember sparks rising from the depth */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden overflow-hidden sm:block">
           {FLAKES.map((r, i) => (
             <FlakeFall key={i} {...r} />
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2.5">
-              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2.5 shadow-[10px_10px_0_rgba(76,18,62,0.22)] rounded-[12px]">
-                <div className="overflow-hidden rounded-[8px] bg-paper ring-1 ring-brand-200/80">
+              <div className="bg-gradient-to-r from-brand-600 via-popblue-400 to-gold-500 p-2.5 shadow-[10px_10px_0_rgba(67,20,7,0.35)] rounded-[8px]">
+                <div className="overflow-hidden rounded-[4px] bg-paper ring-1 ring-brand-200/80">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#0b0620] via-[#1e3a5f] to-[#3730a3] py-3 shadow-[0_14px_34px_-14px_rgba(11,37,48,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2b1005] via-[#7c2d12] to-[#365314] py-3 shadow-[0_14px_34px_-14px_rgba(11,37,48,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -202,7 +202,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div aria-hidden className="zigzag relative z-10 mx-auto mt-0 w-full max-w-7xl opacity-90" />
       </div>
 
-      {/* Stats + featured picks under the glacier glow */}
+      {/* Stats + featured picks under the bazaar glow */}
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-24 pt-10 md:pb-28">
         <motion.div variants={container} initial="hidden" animate="show" {...anim}>
           <motion.div variants={item} className="grid grid-cols-2 gap-6 sm:grid-cols-4">
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden border-b-4 border-gold-400 rounded-[10px] ring-1 ring-brand-200/80">
+                  <div className="overflow-hidden border-b-4 border-gold-400 rounded-[6px] ring-1 ring-brand-200/80">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
