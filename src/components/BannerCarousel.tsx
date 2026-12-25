@@ -155,10 +155,10 @@ export default function BannerCarousel() {
             {/* Dark overlay so the light copy reads over any banner art */}
             <div
               aria-hidden
-              className="absolute inset-0 bg-gradient-to-br from-[#881337]/92 via-[#881337]/55 to-[#881337]/20"
+              className="absolute inset-0 bg-gradient-to-br from-[#0c4a6e]/92 via-[#0c4a6e]/55 to-[#0c4a6e]/20"
             />
             <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_82%_18%,rgba(43,10,18,0.35),transparent)]" />
-            <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#881337]/80 via-transparent to-transparent" />
+            <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-[#0c4a6e]/80 via-transparent to-transparent" />
             {/* Slide copy */}
             <div className="absolute inset-0 flex flex-col justify-center px-6 text-white sm:px-10 lg:px-14">
               <span className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-gold-700 to-gold-600 px-5 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-white shadow-[0_0_22px_rgba(43,10,18,0.35)] ring-2 ring-white/30">
@@ -178,7 +178,7 @@ export default function BannerCarousel() {
                 </a>
                 <a
                   href="#flash"
-                  className="rounded-full border-2 border-white/40 bg-[#881337]/70 px-7 py-3.5 font-bold text-white backdrop-blur-sm transition hover:bg-[#881337] active:scale-[0.98]"
+                  className="rounded-full border-2 border-white/40 bg-[#0c4a6e]/70 px-7 py-3.5 font-bold text-white backdrop-blur-sm transition hover:bg-[#0c4a6e] active:scale-[0.98]"
                 >
                   ⚡ Flash Deals
                 </a>
