@@ -20,23 +20,23 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Violet Circuit Arcade: deep indigo hero field with cyan and coral glows.
+// Emerald Bazaar Dawn: deep emerald hero field with amber and clay glows.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(167,139,250,0.55)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(251,113,133,0.5)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(34,211,238,0.45)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251,113,133,0.5)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(52,211,153,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(251,191,36,0.5)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(249,115,22,0.45)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251,191,36,0.5)" },
 ];
 
-// cool motes drifting through the indigo depth.
+// warm motes drifting through the emerald depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#a5f3fc" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#a5f3fc" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a5f3fc" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a5f3fc" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#a5f3fc" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#a5f3fc" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#a5f3fc" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#fed7aa" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fed7aa" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fed7aa" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fed7aa" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fed7aa" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fed7aa" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fed7aa" },
 ];
 
 // Cyan sparks scattered through the depth.
@@ -75,13 +75,13 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* Deep-indigo circuit hero field */}
-      <div className="relative bg-gradient-to-br from-[#2e1065] via-[#5b21b6] to-[#4c0519]">
+      {/* Deep-emerald bazaar hero field */}
+      <div className="relative bg-gradient-to-br from-[#022c22] via-[#065f46] to-[#451a03]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
 
-        {/* Cool haze sweeping the indigo field */}
+        {/* Warm haze sweeping the emerald field */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 hidden h-[560px] opacity-90 sm:block">
           <div className="pop-drift absolute -left-24 top-6 h-72 w-[52rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-brand-400/35 via-gold-300/25 to-transparent blur-3xl" />
           <div className="pop-drift absolute -right-24 top-40 h-64 w-[44rem] rotate-[-6deg] rounded-full bg-gradient-to-r from-transparent via-brand-300/25 to-gold-400/30 blur-3xl" style={{ animationDelay: "-12s" }} />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(8,145,178,0.5), inset 0 0 18px rgba(224,242,254,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(234,88,12,0.5), inset 0 0 18px rgba(236,252,203,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#e11d48", "#a78bfa", "#f5f3ff", "#67e8f9"];
+              const colors = ["#d97706", "#34d399", "#ecfdf5", "#fdba74"];
               return (
                 <span
                   key={i}
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2e1065] via-[#6d28d9] to-[#4c0519] py-3 shadow-[0_14px_34px_-14px_rgba(124,58,237,0.5)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#022c22] via-[#047857] to-[#451a03] py-3 shadow-[0_14px_34px_-14px_rgba(5,150,105,0.5)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -223,7 +223,7 @@ export default function Hero({ onQuickView }: HeroProps) {
 
         <div className="relative mt-12">
           <div className="mb-6">
-            <p className="inline-block rounded-full border border-brand-200 bg-brand-50 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(8,145,178,0.5)] text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_14px_30px_-16px_rgba(2,44,34,0.35)] backdrop-blur">Handpicked for you</p>
+            <p className="inline-block rounded-full border border-brand-200 bg-brand-50 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(234,88,12,0.5)] text-xs font-black uppercase tracking-[0.24em] text-brand-700 shadow-[0_14px_30px_-16px_rgba(2,44,34,0.35)] backdrop-blur">Handpicked for you</p>
             <h2 className="mt-3 text-3xl font-black tracking-tight text-ink">Featured <span className="relative bg-gradient-to-r from-brand-500 via-gold-500 to-popblue-800 bg-clip-text text-transparent">Picks<span aria-hidden className="absolute inset-x-0 -bottom-1 h-1 bg-gradient-to-r from-brand-500 to-gold-500 opacity-70" /></span></h2>
             <span className="zigzag mt-4 block w-44" aria-hidden />
           </div>
