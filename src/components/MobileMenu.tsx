@@ -46,7 +46,7 @@ export default function MobileMenu({ open, onClose, category, onCategoryChange }
             animate={{ x: 0, opacity: 1 }}
             exit={reduce ? { opacity: 0 } : { x: "-100%" }}
             transition={{ type: "tween", duration: 0.28, ease: "easeOut" }}
-            className="absolute left-0 top-0 flex h-full w-4/5 max-w-xs flex-col rounded-r-[32px] border-r border-[#a5f3fc] bg-white shadow-2xl"
+            className="absolute left-0 top-0 flex h-full w-4/5 max-w-xs flex-col rounded-r-[14px] border-r border-[#a5f3fc] bg-white shadow-2xl"
           >
             <div className="flex items-center justify-between border-b border-[#a5f3fc] px-5 py-4">
               <span className="text-lg font-black text-ink">
