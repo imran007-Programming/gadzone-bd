@@ -27,7 +27,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
       {/* warm glow settling over the card's bottom edge */}
       <div aria-hidden className="pointer-events-none absolute inset-x-10 bottom-0 h-24 bg-gradient-to-t from-gold-200/60 via-popblue-200/40 to-transparent blur-sm" />
       <div className="relative p-3">
-        <div className="relative cursor-pointer overflow-hidden rounded-[1.4rem] ring-1 ring-brand-300/80" onClick={() => onQuickView(p)}>
+        <div className="relative cursor-pointer overflow-hidden rounded-lg ring-1 ring-brand-300/80" onClick={() => onQuickView(p)}>
           <ProductImage product={p} />
           {p.badge === "New" && (
             <span className="absolute left-3 top-3 rounded-full border border-white/60 bg-popblue-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_12px_24px_-12px_rgba(16,185,129,0.55)] ring-1 ring-white/60">New</span>
@@ -53,13 +53,13 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
           whileTap={{ scale: 0.98 }}
           onClick={() => onAddToCart(p.id)}
           aria-label={`Add ${p.name} to cart`}
-          className="flex w-full items-center justify-center gap-1.5 rounded-full border-2 border-brand-700 bg-gradient-to-r from-brand-700 via-brand-600 to-gold-700 px-4 py-2.5 shadow-[0_16px_30px_-16px_rgba(4,47,62,0.55)] text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-16px_rgba(4,47,62,0.55)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-lg border-2 border-brand-700 bg-gradient-to-r from-brand-700 via-brand-600 to-gold-700 px-4 py-2.5 shadow-[0_16px_30px_-16px_rgba(45,15,6,0.55)] text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-16px_rgba(45,15,6,0.55)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
         >
           🛒 Add
         </motion.button>
         <button
           onClick={() => onQuickView(p)}
-          className="flex w-full items-center justify-center rounded-full border-2 border-solid border-brand-700 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 shadow-[0_14px_28px_-16px_rgba(162,28,175,0.45)] transition hover:bg-brand-100 active:scale-[0.98]"
+          className="flex w-full items-center justify-center rounded-lg border-2 border-solid border-brand-700 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 shadow-[0_14px_28px_-16px_rgba(180,83,9,0.45)] transition hover:bg-brand-100 active:scale-[0.98]"
         >
           View →
         </button>
