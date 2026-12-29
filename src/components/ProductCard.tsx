@@ -59,7 +59,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
         </motion.button>
         <button
           onClick={() => onQuickView(p)}
-          className="flex w-full items-center justify-center rounded-full border-2 border-solid border-brand-700 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 shadow-[0_14px_28px_-16px_rgba(13,82,97,0.45)] transition hover:bg-brand-100 active:scale-[0.98]"
+          className="flex w-full items-center justify-center rounded-full border-2 border-solid border-brand-700 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 shadow-[0_14px_28px_-16px_rgba(109,31,82,0.45)] transition hover:bg-brand-100 active:scale-[0.98]"
         >
           View →
         </button>
