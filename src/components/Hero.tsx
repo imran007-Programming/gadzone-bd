@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2.5">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[8px_8px_0_rgba(0,0,0,0.55)] rounded-2xl">
-                <div className="overflow-hidden rounded-xl bg-paper ring-1 ring-brand-200">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_24px_48px_-20px_rgba(4,47,46,0.55)] rounded-[2rem]">
+                <div className="overflow-hidden rounded-[1.6rem] bg-paper ring-1 ring-brand-200">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#365314] via-[#18181b] to-[#9a3412] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#134e4a] via-[#042f2e] to-[#78350f] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden border-b-4 border-gold-300 rounded-lg ring-1 ring-brand-200">
+                  <div className="overflow-hidden border-b-4 border-gold-300 rounded-[1.5rem] ring-1 ring-brand-200">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
