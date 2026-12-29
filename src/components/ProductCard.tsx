@@ -27,7 +27,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
       {/* lime circuit glow settling over the card's bottom edge */}
       <div aria-hidden className="pointer-events-none absolute inset-x-10 bottom-0 h-24 bg-gradient-to-t from-gold-200/70 via-popblue-100/50 to-transparent blur-sm" />
       <div className="relative p-3">
-        <div className="relative cursor-pointer overflow-hidden rounded-[22px] ring-1 ring-brand-200" onClick={() => onQuickView(p)}>
+        <div className="relative cursor-pointer overflow-hidden rounded-[10px] ring-1 ring-brand-200" onClick={() => onQuickView(p)}>
           <ProductImage product={p} />
           {p.badge === "New" && (
             <span className="absolute left-3 top-3 rounded-md bg-popblue-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-10px_rgba(76,29,149,0.55)] ring-1 ring-white/60">New</span>
@@ -53,13 +53,13 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
           whileTap={{ scale: 0.98 }}
           onClick={() => onAddToCart(p.id)}
           aria-label={`Add ${p.name} to cart`}
-          className="flex w-full items-center justify-center gap-1.5 rounded-full bg-gradient-to-r from-brand-800 via-brand-600 to-gold-700 px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-14px_rgba(76,29,149,0.6)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-brand-800 via-brand-600 to-gold-700 px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-14px_rgba(76,29,149,0.6)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
         >
           🛒 Add
         </motion.button>
         <button
           onClick={() => onQuickView(p)}
-          className="flex w-full items-center justify-center rounded-full border border-brand-300 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 transition hover:bg-brand-50 active:scale-[0.98]"
+          className="flex w-full items-center justify-center rounded-xl border-2 border-brand-300 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 transition hover:bg-brand-50 active:scale-[0.98]"
         >
           View →
         </button>
