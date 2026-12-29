@@ -20,23 +20,23 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Terracotta Atlas: deep clay hero field with mustard and olive glows.
+// Polar Circuit: deep navy hero field with mint and coral glows.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(251,191,36,0.55)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(251,191,36,0.42)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(217,119,6,0.45)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(251,191,36,0.42)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(45,212,191,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(96,165,250,0.45)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(251,113,133,0.45)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(96,165,250,0.45)" },
 ];
 
 // volt sparks drifting through the volt depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#fde68a" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fde68a" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fde68a" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fde68a" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fde68a" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fde68a" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fde68a" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#99f6e4" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#99f6e4" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#99f6e4" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#99f6e4" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#99f6e4" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#99f6e4" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#99f6e4" },
 ];
 
 // Volt sparks scattered through the depth.
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* deep clay atlas hero field */}
-      <div className="relative bg-gradient-to-br from-[#2e1a10] via-[#7f331c] to-[#405125]">
+      {/* deep navy polar hero field */}
+      <div className="relative bg-gradient-to-br from-[#0b1e3a] via-[#1e40af] to-[#115e59]">
         <div aria-hidden className="porcelain-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(217,119,6,0.55), inset 0 0 18px rgba(254,243,199,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(45,212,191,0.55), inset 0 0 18px rgba(204,251,241,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
             {/* a layered signal core */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* mustard glints */}
+            {/* mint glints */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* mustard glints around the sun orb */}
+            {/* mint glints around the sun orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#d97706", "#eda37d", "#647d33", "#f59e0b"];
+              const colors = ["#38bdf8", "#5eead4", "#fb7185", "#93c5fd"];
               return (
                 <span
                   key={i}
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* mustard glints */}
+        {/* mint glints */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#2e1a10] via-[#a03e1f] to-[#405125] py-3 shadow-[0_14px_34px_-14px_rgba(217,119,6,0.55)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#0b1e3a] via-[#1d4ed8] to-[#0f766e] py-3 shadow-[0_14px_34px_-14px_rgba(45,212,191,0.55)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
