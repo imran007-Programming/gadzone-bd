@@ -28,14 +28,14 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#fff7ed]/95 via-[#fff8f0]/95 to-[#fff1f2]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(67,20,7,0.55)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#ecfeff]/95 via-[#f2fbfb]/95 to-[#f7fee7]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(8,51,68,0.55)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
             <button onClick={onMenuOpen} className="rounded-full p-2 text-xl text-mute transition hover:bg-brand-500/15 hover:text-brand-700" aria-label="Open menu">☰</button>
           </div>
           <a href="#" className="flex items-center justify-center gap-2">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl ring-2 ring-white -rotate-3 shadow-[0_16px_30px_-12px_rgba(67,20,7,0.65)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-600 text-xl font-black text-white shadow-[0_14px_28px_-12px_rgba(51,65,85,0.65)]">G</span>
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl ring-2 ring-white -rotate-3 shadow-[0_16px_30px_-12px_rgba(8,51,68,0.65)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-600 text-xl font-black text-white shadow-[0_14px_28px_-12px_rgba(51,65,85,0.65)]">G</span>
             <span className="leading-none"><span className="block text-lg font-black tracking-tight text-ink sm:text-xl">Gad<span className="text-brand-600">Zone</span> BD</span>
             <span className="hidden text-[11px] font-medium text-mute sm:block">Gadgets in Bangladesh</span></span>
           </a>
@@ -61,7 +61,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
                 <button onClick={() => signOut({ callbackUrl: "/" })} className="rounded-full p-2 text-lg text-mute hover:bg-brand-500/15 md:hidden" aria-label="Sign out">↪</button>
               </>
             ) : (
-              <button onClick={onAccountOpen} className="rounded-full bg-gradient-to-r from-brand-600 via-brand-700 to-gold-600 px-5 py-2 text-sm font-bold text-white shadow-[0_14px_28px_-14px_rgba(194,65,12,0.85)] transition hover:brightness-110 active:scale-[0.98]">Sign in</button>
+              <button onClick={onAccountOpen} className="rounded-full bg-gradient-to-r from-brand-600 via-brand-700 to-gold-600 px-5 py-2 text-sm font-bold text-white shadow-[0_14px_28px_-14px_rgba(14,116,144,0.85)] transition hover:brightness-110 active:scale-[0.98]">Sign in</button>
             )}
             <span className="hidden rounded-full bg-white px-3 py-1.5 text-xs font-bold text-brand-700 ring-1 ring-brand-400/30 md:inline-flex">bKash ✓</span>
             <span className="hidden rounded-full bg-white px-3 py-1.5 text-xs font-bold text-brand-700 ring-1 ring-brand-400/30 md:inline-flex">COD ✓</span>
