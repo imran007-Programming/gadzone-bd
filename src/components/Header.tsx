@@ -28,14 +28,14 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-[#eefaf5]/92 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(4,47,46,0.55)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-[#fff8f6]/92 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(43,10,18,0.5)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
             <button onClick={onMenuOpen} className="rounded-full p-2 text-xl text-mute transition hover:bg-brand-500/15 hover:text-brand-700" aria-label="Open menu">☰</button>
           </div>
           <a href="#" className="flex items-center justify-center gap-2">
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl ring-2 ring-gold-300 rotate-3 bg-gradient-to-br from-brand-500 via-brand-700 to-gold-600 text-xl font-black text-white shadow-[5px_5px_0_rgba(101,163,13,0.35)]">G</span>
+            <span className="flex h-11 w-11 items-center justify-center rounded-full ring-2 ring-gold-300 -rotate-3 bg-gradient-to-br from-brand-500 via-brand-700 to-gold-600 text-xl font-black text-white shadow-[0_14px_28px_-12px_rgba(190,18,60,0.65)]">G</span>
             <span className="leading-none"><span className="block text-lg font-black tracking-tight text-ink sm:text-xl">Gad<span className="text-brand-600">Zone</span> BD</span>
             <span className="hidden text-[11px] font-medium text-mute sm:block">Gadgets in Bangladesh</span></span>
           </a>
@@ -73,7 +73,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
           </div>
         </div>
         <form
-          className="mt-3 flex items-center gap-2 rounded-2xl border border-brand-200 bg-white/95 shadow-[6px_6px_0_rgba(15,118,110,0.16)] p-1.5 pl-3 transition focus-within:border-brand-400/70 focus-within:ring-4 focus-within:ring-brand-100"
+          className="mt-3 flex items-center gap-2 rounded-full border border-brand-200 bg-white/95 shadow-[0_16px_34px_-20px_rgba(136,19,55,0.45)] p-1.5 pl-3 transition focus-within:border-brand-400/70 focus-within:ring-4 focus-within:ring-brand-100"
           onSubmit={(e) => {
             e.preventDefault();
             document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
