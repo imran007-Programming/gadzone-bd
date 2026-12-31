@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Public_Sans, Geist_Mono, Fraunces } from "next/font/google";
+import { Instrument_Sans, Geist_Mono, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
 import SessionProviderLazy from "@/components/SessionProviderLazy";
 
-const spaceGrotesk = Public_Sans({
+const spaceGrotesk = Instrument_Sans({
   variable: "--font-space",
   subsets: ["latin"],
 });
 
-const archivo = Fraunces({
+const archivo = Bricolage_Grotesque({
   variable: "--font-archivo",
   subsets: ["latin"],
   weight: ["600", "700", "800"],
