@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  /* Ember Atelier: terracotta primary, mustard secondary, plum tertiary with scarlet spark on warm cream paper; crisp 14px cards, left spine bar, hard offset shadow, dotted grain texture. */
+  /* Lagoon Circuit: deep teal primary, aqua secondary, violet tertiary, rose spark on icy mint paper; pill-rounded 28px cards, top arc bar, soft diffuse shadow, fine ring texture. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#fdf3ec; --color-brand-100:#fbe3d3; --color-brand-200:#f6c3a5; --color-brand-300:#efa07a; --color-brand-400:#e67c4e; --color-brand-500:#d95f2e; --color-brand-600:#c24a20; --color-brand-700:#9c3a1a; --color-brand-800:#7d3018; --color-brand-900:#5f2513; --color-brand-950:#38160d;
-  --color-brand:#9c3a1a; --color-brand-dark:#7d3018; --color-brand-deep:#38160d;
-  --color-gold-50:#fdf8e7; --color-gold-100:#faedbe; --color-gold-200:#f4da8a; --color-gold-300:#ecc254; --color-gold-400:#e0a92e; --color-gold-500:#c98f16; --color-gold-600:#a87410; --color-gold-700:#865c0f; --color-gold-800:#6b4a10; --color-gold-900:#573d10; --color-gold-950:#332208;
-  --color-gold:#a87410; --color-gold-deep:#865c0f; --color-gold-soft:#faedbe;
-  --color-popblue-50:#fbf0f6; --color-popblue-100:#f6dcee; --color-popblue-200:#ecb9d9; --color-popblue-300:#dd8abb; --color-popblue-400:#c75d9c; --color-popblue-500:#a83d7e; --color-popblue-600:#8a2a66; --color-popblue-700:#712052; --color-popblue-800:#5c1c44; --color-popblue-900:#4a1838; --color-popblue-950:#2c0d21;
-  --color-popblue:#8a2a66; --color-popblue-deep:#712052; --color-popblue-soft:#f6dcee;
-  --color-popsky-50:#fdf0ee; --color-popsky-100:#fadcd6; --color-popsky-200:#f4b8ad; --color-popsky-300:#ea8a7a; --color-popsky-400:#dd5c46; --color-popsky-500:#c93d27; --color-popsky-600:#a82f1d; --color-popsky-700:#8a2819; --color-popsky-800:#702217; --color-popsky-900:#5c1e15;
-  --color-popcoral-200:#dfe8c8; --color-popcoral-300:#c2d49c; --color-popcoral-400:#a3bc72; --color-popcoral-500:#849e4f; --color-popcoral-600:#687f3c; --color-popcoral-700:#526532; --color-popcoral-800:#42502a;
-  --color-ink:#2b140d; --color-paper:#fbf3e6; --color-mute:#7a5c4d; --color-card:#fffaf2; --color-deep:#38160d;
+  --color-brand-50:#e6fff8; --color-brand-100:#c8f7ea; --color-brand-200:#93ecd6; --color-brand-300:#57dcc0; --color-brand-400:#2bc4a6; --color-brand-500:#0ea58c; --color-brand-600:#07856f; --color-brand-700:#066b5b; --color-brand-800:#065548; --color-brand-900:#06463c; --color-brand-950:#022c26;
+  --color-brand:#066b5b; --color-brand-dark:#065548; --color-brand-deep:#022c26;
+  --color-gold-50:#ecfeff; --color-gold-100:#cffafe; --color-gold-200:#a5f3fc; --color-gold-300:#67e8f9; --color-gold-400:#22d3ee; --color-gold-500:#06b6d4; --color-gold-600:#0891b2; --color-gold-700:#0e7490; --color-gold-800:#155e75; --color-gold-900:#164e63; --color-gold-950:#083344;
+  --color-gold:#0891b2; --color-gold-deep:#0e7490; --color-gold-soft:#cffafe;
+  --color-popblue-50:#f5f3ff; --color-popblue-100:#ede9fe; --color-popblue-200:#ddd6fe; --color-popblue-300:#c4b5fd; --color-popblue-400:#a78bfa; --color-popblue-500:#8b5cf6; --color-popblue-600:#7c3aed; --color-popblue-700:#6d28d9; --color-popblue-800:#5b21b6; --color-popblue-900:#4c1d95; --color-popblue-950:#2e1065;
+  --color-popblue:#7c3aed; --color-popblue-deep:#6d28d9; --color-popblue-soft:#ede9fe;
+  --color-popsky-50:#fff1f2; --color-popsky-100:#ffe4e6; --color-popsky-200:#fecdd3; --color-popsky-300:#fda4af; --color-popsky-400:#fb7185; --color-popsky-500:#f43f5e; --color-popsky-600:#e11d48; --color-popsky-700:#be123c; --color-popsky-800:#9f1239; --color-popsky-900:#881337;
+  --color-popcoral-200:#d9f99d; --color-popcoral-300:#bef264; --color-popcoral-400:#a3e635; --color-popcoral-500:#84cc16; --color-popcoral-600:#65a30d; --color-popcoral-700:#4d7c0f; --color-popcoral-800:#3f6212;
+  --color-ink:#06231f; --color-paper:#eefcf7; --color-mute:#4a6b66; --color-card:#ffffff; --color-deep:#022c26;
 }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
@@ -20,52 +20,51 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #fbf3e6;
+  background-color: #eefcf7;
   background-image:
-    radial-gradient(860px 520px at 108% -10%, rgba(201,61,39,0.32), transparent 62%),
-    radial-gradient(780px 580px at -14% 18%, rgba(236,194,84,0.42), transparent 64%),
-    radial-gradient(rgba(156,58,26,0.14) 1.2px, transparent 1.3px),
-    linear-gradient(180deg, #fbf3e6 0%, #fdf3ec 55%, #fdf8e7 135%);
-  background-size: auto, auto, 22px 22px, auto; background-position: 0 0, 0 0, 0 0, 0 0;
+    radial-gradient(860px 520px at 108% -10%, rgba(34,211,238,0.30), transparent 62%),
+    radial-gradient(780px 580px at -14% 18%, rgba(167,139,250,0.30), transparent 64%),
+    repeating-radial-gradient(circle at 50% 0%, rgba(7,133,111,0.07) 0 1px, transparent 1px 34px),
+    linear-gradient(180deg, #eefcf7 0%, #e6fff8 55%, #ecfeff 135%);
   background-attachment: fixed;
-  color: #2b140d;
+  color: #06231f;
 }
-::selection { background: #a87410; color: #ffffff; }
+::selection { background: #0891b2; color: #ffffff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #9c3a1a, #c93d27, #a87410); border-radius: 999px; border: 2px solid #fbf3e6; }
-::-webkit-scrollbar-track { background: #fbe3d3; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #066b5b, #06b6d4, #7c3aed); border-radius: 999px; border: 2px solid #eefcf7; }
+::-webkit-scrollbar-track { background: #c8f7ea; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.02; letter-spacing: 0.005em; text-transform: uppercase; text-wrap: balance; }
-.pop-fall { animation: ember-float 16s ease-in-out infinite alternate; }
-@keyframes ember-float { 0% { transform: translateY(12px) scale(.97); opacity: 0.5; } 100% { transform: translateY(-16px) scale(1.04); opacity: 1; } }
-.pop-drift { animation: ember-sway 24s ease-in-out infinite; }
-@keyframes ember-sway { 0%,100% { transform: translate(8px,6px) scale(1); opacity:.7; } 50% { transform: translate(-14px,-8px) scale(1.05); opacity: 1; } }
-@keyframes ember-hover { 0%,100% { transform: translateY(3px); } 50% { transform: translateY(-6px); } }
-.pop-bob { animation: ember-hover 7s ease-in-out infinite; }
-@keyframes ember-turn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-.pop-spin { animation: ember-turn 180s linear infinite; }
-@keyframes ember-blink { 0%,100% { opacity:.3; transform:scale(.75);} 50% { opacity:1; transform:scale(1.25);} }
-.pop-twinkle { animation: ember-blink 4.2s ease-in-out infinite; }
-@keyframes ember-ticker { from { transform: translateX(0);} to { transform: translateX(-50%);} }
-.pop-ticker { animation: ember-ticker 52s linear infinite; }
-.pop-stripes { background-image: linear-gradient(90deg,#9c3a1a,#c93d27 55%,#a87410); opacity: .95; }
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; text-transform: none; text-wrap: balance; }
+.pop-fall { animation: lagoon-float 16s ease-in-out infinite alternate; }
+@keyframes lagoon-float { 0% { transform: translateY(12px) scale(.97); opacity: 0.5; } 100% { transform: translateY(-16px) scale(1.04); opacity: 1; } }
+.pop-drift { animation: lagoon-sway 24s ease-in-out infinite; }
+@keyframes lagoon-sway { 0%,100% { transform: translate(8px,6px) scale(1); opacity:.7; } 50% { transform: translate(-14px,-8px) scale(1.05); opacity: 1; } }
+@keyframes lagoon-hover { 0%,100% { transform: translateY(3px); } 50% { transform: translateY(-6px); } }
+.pop-bob { animation: lagoon-hover 7s ease-in-out infinite; }
+@keyframes lagoon-turn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.pop-spin { animation: lagoon-turn 180s linear infinite; }
+@keyframes lagoon-blink { 0%,100% { opacity:.3; transform:scale(.75);} 50% { opacity:1; transform:scale(1.25);} }
+.pop-twinkle { animation: lagoon-blink 4.2s ease-in-out infinite; }
+@keyframes lagoon-ticker { from { transform: translateX(0);} to { transform: translateX(-50%);} }
+.pop-ticker { animation: lagoon-ticker 52s linear infinite; }
+.pop-stripes { background-image: linear-gradient(90deg,#066b5b,#06b6d4 55%,#7c3aed); opacity: .95; }
 .pop-lift {
-  position: relative; border: 1px solid rgba(156,58,26,0.18); outline: none;
-  box-shadow: 7px 7px 0 rgba(156,58,26,0.20), 0 18px 34px -22px rgba(56,22,13,0.40);
-  background: linear-gradient(165deg, #fffaf2, #fbf3e6 58%, #fdf8e7 145%);
-  border-radius: 14px;
+  position: relative; border: 1px solid rgba(7,133,111,0.16); outline: none;
+  box-shadow: 0 24px 48px -28px rgba(2,44,38,0.45), inset 0 1px 0 rgba(255,255,255,0.9);
+  background: linear-gradient(170deg, #ffffff, #eefcf7 60%, #ecfeff 145%);
+  border-radius: 28px;
   transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; overflow: hidden;
 }
 .pop-lift::before {
-  content:""; position:absolute; left:0; top:9%; bottom:9%; width:6px; z-index:2; border-radius:0 999px 999px 0;
-  background: linear-gradient(180deg,#9c3a1a,#c93d27 52%,#a87410); opacity:.95;
+  content:""; position:absolute; left:12%; right:12%; top:0; height:5px; z-index:2; border-radius:0 0 999px 999px;
+  background: linear-gradient(90deg,#066b5b,#22d3ee 52%,#7c3aed); opacity:.95;
 }
-.pop-lift:hover { transform: translate(-3px,-3px); border-color: rgba(201,61,39,0.55); box-shadow: 11px 11px 0 rgba(201,61,39,0.28), 0 26px 44px -24px rgba(56,22,13,0.45); }
-.halftone { background-image: radial-gradient(rgba(250,237,190,0.20) 1.4px, transparent 1.5px), radial-gradient(rgba(239,160,122,0.14) 1px, transparent 1.1px); background-size: 26px 26px, 18px 18px; background-position: 0 0, 9px 12px; }
-.porcelain-awning { background-image: linear-gradient(90deg,#5f2513,#c93d27 55%,#a87410); }
-.zigzag { height: 8px; background-image: repeating-linear-gradient(90deg,#5f2513 0 26px,#c24a20 26px 52px,#c93d27 52px 78px,#a87410 78px 104px); border-radius:2px; opacity: .95; }
-.market-core { background: radial-gradient(circle, rgba(253,248,231,0.95), rgba(201,61,39,0.5) 55%, transparent 75%); }
-.sun-disc { background: conic-gradient(from 200deg, #fadcd6, #c2d49c, #9c3a1a, #dd8abb, #ecc254, #fadcd6); opacity: .95; }
-.sun-rays { background: repeating-conic-gradient(from 0deg, rgba(201,61,39,0.38) 0deg 5deg, transparent 5deg 21deg); border-radius: 999px; }
-.starburst { background: linear-gradient(145deg,#dd5c46,#c93d27); color: #ffffff; border: 2px dashed #ffffff; border-radius: 14px; transform: rotate(-6deg); box-shadow: 0 14px 26px -12px rgba(56,22,13,0.55); }
+.pop-lift:hover { transform: translateY(-6px); border-color: rgba(6,182,212,0.55); box-shadow: 0 34px 60px -28px rgba(2,44,38,0.5), 0 0 0 4px rgba(103,232,249,0.25); }
+.halftone { background-image: radial-gradient(rgba(207,250,254,0.20) 1.4px, transparent 1.5px), radial-gradient(rgba(147,236,214,0.14) 1px, transparent 1.1px); background-size: 26px 26px, 18px 18px; background-position: 0 0, 9px 12px; }
+.porcelain-awning { background-image: linear-gradient(90deg,#022c26,#06b6d4 55%,#7c3aed); }
+.zigzag { height: 8px; background-image: repeating-linear-gradient(90deg,#022c26 0 26px,#07856f 26px 52px,#06b6d4 52px 78px,#7c3aed 78px 104px); border-radius:999px; opacity: .95; }
+.market-core { background: radial-gradient(circle, rgba(236,254,255,0.95), rgba(6,182,212,0.5) 55%, transparent 75%); }
+.sun-disc { background: conic-gradient(from 200deg, #ffe4e6, #bef264, #066b5b, #c4b5fd, #67e8f9, #ffe4e6); opacity: .95; }
+.sun-rays { background: repeating-conic-gradient(from 0deg, rgba(6,182,212,0.38) 0deg 5deg, transparent 5deg 21deg); border-radius: 999px; }
+.starburst { background: linear-gradient(145deg,#fb7185,#e11d48); color: #ffffff; border: 2px solid rgba(255,255,255,0.85); border-radius: 999px; transform: rotate(6deg); box-shadow: 0 14px 26px -12px rgba(2,44,38,0.55); }
