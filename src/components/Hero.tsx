@@ -20,23 +20,23 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Ember Clay Atelier: deep cocoa-plum hero field with terracotta and amber glows.
+// Frost Circuit Lab: deep teal-navy hero field with cyan and lime glows.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(232,93,10,0.55)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(245,158,11,0.5)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(217,54,110,0.5)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(245,158,11,0.5)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(20,184,166,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(163,230,53,0.45)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(37,99,235,0.5)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(163,230,53,0.45)" },
 ];
 
 // volt sparks drifting through the volt depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#fed7aa" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#fed7aa" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#fed7aa" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#fed7aa" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#fed7aa" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#fed7aa" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#fed7aa" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#a5f3fc" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#a5f3fc" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#a5f3fc" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#a5f3fc" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#a5f3fc" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#a5f3fc" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#a5f3fc" },
 ];
 
 // Volt sparks scattered through the depth.
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* deep cocoa-plum ember hero field */}
-      <div className="relative bg-gradient-to-br from-[#2d1005] via-[#7c2d0e] to-[#701336]">
+      {/* deep teal-navy frost hero field */}
+      <div className="relative bg-gradient-to-br from-[#042f2e] via-[#115e59] to-[#172554]">
         <div aria-hidden className="ivory-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,7 +100,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(232,93,10,0.55), inset 0 0 18px rgba(253,186,116,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(20,184,166,0.55), inset 0 0 18px rgba(165,243,252,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
@@ -125,7 +125,7 @@ export default function Hero({ onQuickView }: HeroProps) {
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#60a5fa", "#38bdf8", "#2dd4bf", "#c4b5fd"];
+              const colors = ["#60a5fa", "#22d3ee", "#2dd4bf", "#a3e635"];
               return (
                 <span
                   key={i}
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2.5">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_28px_56px_-24px_rgba(8,26,56,0.8)] rounded-[18px] border border-white/40">
-                <div className="overflow-hidden rounded-[18px] bg-paper ring-1 ring-black/20">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_28px_56px_-24px_rgba(8,26,56,0.8)] rounded-[10px] border border-white/40">
+                <div className="overflow-hidden rounded-[10px] bg-paper ring-1 ring-black/20">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#051d12] via-[#145033] to-[#1d4ed8] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#082f49] via-[#155e75] to-[#365314] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
