@@ -27,10 +27,10 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
       {/* lagoon glow settling over the card's bottom edge */}
       <div aria-hidden className="pointer-events-none absolute inset-x-10 bottom-0 h-24 bg-gradient-to-t from-gold-200/70 via-brand-100/60 to-transparent blur-sm" />
       <div className="relative p-3">
-        <div className="relative cursor-pointer overflow-hidden rounded-[8px] ring-2 ring-ink/70 shadow-inner" onClick={() => onQuickView(p)}>
+        <div className="relative cursor-pointer overflow-hidden rounded-[20px] ring-1 ring-brand-900/15 shadow-inner" onClick={() => onQuickView(p)}>
           <ProductImage product={p} />
           {p.badge === "New" && (
-            <span className="absolute left-3 top-3 rounded-full border border-brand-100 bg-brand-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-8px_rgba(29,78,216,0.6)] ring-1 ring-white/60">New</span>
+            <span className="absolute left-3 top-3 rounded-full border border-brand-100 bg-brand-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-8px_rgba(194,65,12,0.6)] ring-1 ring-white/60">New</span>
           )}
           {discountPct(p) > 0 && (
             <span className="starburst absolute -right-2 -top-2 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
@@ -53,7 +53,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
           whileTap={{ scale: 0.98 }}
           onClick={() => onAddToCart(p.id)}
           aria-label={`Add ${p.name} to cart`}
-          className="flex w-full items-center justify-center gap-1.5 rounded-full border-2 border-brand-900/20 bg-gradient-to-r from-brand-700 via-brand-500 to-popblue-600 shadow-[0_16px_32px_-14px_rgba(190,24,93,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-14px_rgba(147,51,234,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-full border-2 border-brand-900/20 bg-gradient-to-r from-brand-700 via-brand-500 to-popblue-600 shadow-[0_16px_32px_-14px_rgba(194,65,12,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-14px_rgba(15,118,110,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
         >
           🛒 Add
         </motion.button>
