@@ -62,7 +62,7 @@ export default function Footer({ onCategoryChange }: FooterProps) {
             <p className="mt-5 text-xs font-bold uppercase tracking-widest text-mute">Categories</p>
             <div className="mt-2 flex flex-wrap gap-1.5">
               {CATEGORIES.filter((c) => c !== "All").map((c) => (
-                <button key={c} onClick={() => { onCategoryChange(c); document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" }); }} className="rounded-full bg-brand-100 px-3 py-1.5 text-xs font-semibold text-brand-800 ring-1 ring-brand-400/25 transition hover:bg-brand-500 hover:text-white">{c}</button>
+                <button key={c} onClick={() => { onCategoryChange(c); document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" }); }} className="rounded-md bg-brand-100 px-3 py-1.5 text-xs font-semibold text-brand-800 ring-1 ring-brand-400/25 transition hover:bg-brand-500 hover:text-white">{c}</button>
               ))}
             </div>
           </div>
@@ -87,7 +87,7 @@ export default function Footer({ onCategoryChange }: FooterProps) {
               <p className="mt-1 text-sm">📍 Dhaka, Bangladesh</p>
             </div>
             <p className="mt-4 text-sm font-bold text-ink">We Accept</p>
-            <div className="mt-2 flex flex-wrap gap-2">{["bKash", "Nagad", "Rocket", "Visa", "Mastercard", "COD"].map((p) => <span key={p} className="rounded-full bg-brand-100 px-3 py-1.5 text-xs font-bold text-brand-800 ring-1 ring-brand-400/25">{p}</span>)}</div>
+            <div className="mt-2 flex flex-wrap gap-2">{["bKash", "Nagad", "Rocket", "Visa", "Mastercard", "COD"].map((p) => <span key={p} className="rounded-md bg-brand-100 px-3 py-1.5 text-xs font-bold text-brand-800 ring-1 ring-brand-400/25">{p}</span>)}</div>
             <p className="mt-3 text-xs text-mute">100% secure payments</p>
           </div>
         </div>
