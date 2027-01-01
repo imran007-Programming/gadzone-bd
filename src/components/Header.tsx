@@ -28,7 +28,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#ffffff]/95 via-[#eff6ff]/95 to-[#ffe4e6]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(13,148,136,0.45)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#fffdf5]/95 via-[#faf5ff]/95 to-[#fef3c7]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(13,148,136,0.45)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
