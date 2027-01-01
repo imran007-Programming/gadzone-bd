@@ -76,7 +76,7 @@ export default function Hero({ onQuickView }: HeroProps) {
   return (
     <section className="relative overflow-hidden">
       {/* deep forest canopy hero field */}
-      <div className="relative bg-gradient-to-br from-[#052e16] via-[#14532d] to-[#78350f]">
+      <div className="relative bg-gradient-to-br from-[#2e1065] via-[#4c1d95] to-[#7c2d12]">
         <div aria-hidden className="ivory-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#14532d] via-[#15803d] to-[#92400e] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#4c1d95] via-[#7c3aed] to-[#c2410c] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
