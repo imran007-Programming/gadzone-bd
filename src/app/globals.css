@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  /* Sandstone Circuit Atelier: terracotta primary, deep teal secondary,
-     mustard accent and dusty plum highlights on warm sand paper;
-     squared atelier cards with firm borders and offset block shadows. */
+  /* Cobalt Porcelain Studio: cobalt primary, coral secondary,
+     mint accent and violet highlights on cool porcelain;
+     generous pill curves, soft layered shadows, dotted grid. */
   --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50:#fff7ed; --color-brand-100:#ffedd5; --color-brand-200:#fed7aa; --color-brand-300:#fdba74; --color-brand-400:#fb923c; --color-brand-500:#f97316; --color-brand-600:#ea580c; --color-brand-700:#c2410c; --color-brand-800:#9a3412; --color-brand-900:#7c2d12; --color-brand-950:#431407;
-  --color-brand:#c2410c; --color-brand-dark:#9a3412; --color-brand-deep:#431407;
-  --color-gold-50:#f0fdfa; --color-gold-100:#ccfbf1; --color-gold-200:#99f6e4; --color-gold-300:#5eead4; --color-gold-400:#2dd4bf; --color-gold-500:#14b8a6; --color-gold-600:#0d9488; --color-gold-700:#0f766e; --color-gold-800:#115e59; --color-gold-900:#134e4a; --color-gold-950:#042f2e;
-  --color-gold:#0f766e; --color-gold-deep:#115e59; --color-gold-soft:#ccfbf1;
-  --color-popblue-50:#fffbeb; --color-popblue-100:#fef3c7; --color-popblue-200:#fde68a; --color-popblue-300:#fcd34d; --color-popblue-400:#fbbf24; --color-popblue-500:#f59e0b; --color-popblue-600:#d97706; --color-popblue-700:#b45309; --color-popblue-800:#92400e; --color-popblue-900:#78350f; --color-popblue-950:#451a03;
-  --color-popblue:#b45309; --color-popblue-deep:#92400e; --color-popblue-soft:#fef3c7;
-  --color-popsky-50:#faf5ff; --color-popsky-100:#f3e8ff; --color-popsky-200:#e9d5ff; --color-popsky-300:#d8b4fe; --color-popsky-400:#c084fc; --color-popsky-500:#a855f7; --color-popsky-600:#9333ea; --color-popsky-700:#7e22ce; --color-popsky-800:#6b21a8; --color-popsky-900:#581c87;
-  --color-popcoral-200:#fde68a; --color-popcoral-300:#fcd34d; --color-popcoral-400:#fbbf24; --color-popcoral-500:#f59e0b; --color-popcoral-600:#d97706; --color-popcoral-700:#b45309; --color-popcoral-800:#92400e;
-  --color-ink:#2b1a12; --color-paper:#fdf3e7; --color-mute:#78716c; --color-card:#fffdf8; --color-deep:#431407;
+  --color-brand-50:#eff6ff; --color-brand-100:#dbeafe; --color-brand-200:#bfdbfe; --color-brand-300:#93c5fd; --color-brand-400:#60a5fa; --color-brand-500:#3b82f6; --color-brand-600:#2563eb; --color-brand-700:#1d4ed8; --color-brand-800:#1e40af; --color-brand-900:#1e3a8a; --color-brand-950:#172554;
+  --color-brand:#1d4ed8; --color-brand-dark:#1e40af; --color-brand-deep:#172554;
+  --color-gold-50:#fff1f2; --color-gold-100:#ffe4e6; --color-gold-200:#fecdd3; --color-gold-300:#fda4af; --color-gold-400:#fb7185; --color-gold-500:#f43f5e; --color-gold-600:#e11d48; --color-gold-700:#be123c; --color-gold-800:#9f1239; --color-gold-900:#881337; --color-gold-950:#4c0519;
+  --color-gold:#be123c; --color-gold-deep:#9f1239; --color-gold-soft:#ffe4e6;
+  --color-popblue-50:#ecfdf5; --color-popblue-100:#d1fae5; --color-popblue-200:#a7f3d0; --color-popblue-300:#6ee7b7; --color-popblue-400:#34d399; --color-popblue-500:#10b981; --color-popblue-600:#059669; --color-popblue-700:#047857; --color-popblue-800:#065f46; --color-popblue-900:#064e3b; --color-popblue-950:#022c22;
+  --color-popblue:#047857; --color-popblue-deep:#065f46; --color-popblue-soft:#d1fae5;
+  --color-popsky-50:#f5f3ff; --color-popsky-100:#ede9fe; --color-popsky-200:#ddd6fe; --color-popsky-300:#c4b5fd; --color-popsky-400:#a78bfa; --color-popsky-500:#8b5cf6; --color-popsky-600:#7c3aed; --color-popsky-700:#6d28d9; --color-popsky-800:#5b21b6; --color-popsky-900:#4c1d95;
+  --color-popcoral-200:#fecdd3; --color-popcoral-300:#fda4af; --color-popcoral-400:#fb7185; --color-popcoral-500:#f43f5e; --color-popcoral-600:#e11d48; --color-popcoral-700:#be123c; --color-popcoral-800:#9f1239;
+  --color-ink:#172554; --color-paper:#f8fbff; --color-mute:#64748b; --color-card:#ffffff; --color-deep:#172554;
 }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
@@ -22,23 +22,24 @@ html { scroll-behavior: smooth; }
   html { scroll-behavior: auto; }
 }
 body {
-  background-color: #fdf3e7;
+  background-color: #f4f8ff;
   background-image:
-    repeating-linear-gradient(45deg, rgba(194,65,12,0.055) 0 1px, transparent 1px 16px),
-    radial-gradient(880px 520px at 104% -8%, rgba(20,184,166,0.24), transparent 62%),
-    radial-gradient(720px 540px at -12% 18%, rgba(249,115,22,0.24), transparent 64%),
-    radial-gradient(600px 420px at 55% 110%, rgba(245,158,11,0.20), transparent 65%),
-    linear-gradient(180deg, #fff7ed 0%, #fdf3e7 52%, #f0fdfa 140%);
+    radial-gradient(rgba(37,99,235,0.13) 1.4px, transparent 1.5px),
+    radial-gradient(900px 540px at 108% -10%, rgba(244,63,94,0.20), transparent 62%),
+    radial-gradient(760px 560px at -14% 16%, rgba(59,130,246,0.26), transparent 64%),
+    radial-gradient(640px 440px at 52% 112%, rgba(16,185,129,0.18), transparent 65%),
+    linear-gradient(180deg, #ffffff 0%, #f4f8ff 52%, #ecfdf5 140%);
+  background-size: 26px 26px, auto, auto, auto, auto;
   background-attachment: fixed;
-  color: #2b1a12;
+  color: #172554;
 }
-::selection { background: #c2410c; color: #fff7ed; }
+::selection { background: #1d4ed8; color: #eff6ff; }
 ::-webkit-scrollbar { width: 10px; height: 5px; }
-::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #ea580c, #0d9488, #f59e0b); border-radius: 4px; border: 2px solid #fdf3e7; }
-::-webkit-scrollbar-track { background: #ffedd5; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #2563eb, #e11d48, #10b981); border-radius: 999px; border: 2px solid #f4f8ff; }
+::-webkit-scrollbar-track { background: #dbeafe; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
-h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif; font-weight: 900; line-height: 1.06; letter-spacing: -0.03em; text-wrap: balance; }
 .pop-fall { animation: lagoon-float 13s ease-in-out infinite alternate; }
 @keyframes lagoon-float { 0% { transform: translateY(10px); opacity: 0.5; } 100% { transform: translateY(-16px); opacity: 1; } }
 .pop-drift { animation: lagoon-sway 20s ease-in-out infinite; }
@@ -51,23 +52,23 @@ h1, h2 { font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 .pop-twinkle { animation: lagoon-blink 3.8s ease-in-out infinite; }
 @keyframes lagoon-ticker { from { transform: translateX(0);} to { transform: translateX(-50%);} }
 .pop-ticker { animation: lagoon-ticker 42s linear infinite; }
-.pop-stripes { background-image: linear-gradient(90deg,#ea580c,#0d9488,#f59e0b,#9333ea); opacity: .95; }
+.pop-stripes { background-image: linear-gradient(90deg,#2563eb,#e11d48,#10b981,#7c3aed); opacity: .95; }
 .pop-lift {
-  position: relative; border: 1.5px solid rgba(154,52,18,0.30); outline: none;
-  box-shadow: 7px 7px 0 rgba(194,65,12,0.16), 0 18px 34px -24px rgba(67,20,7,0.45);
-  background: linear-gradient(165deg, #fffdf8, #fff7ed 74%, #f0fdfa 130%);
-  border-radius: 16px;
+  position: relative; border: 1px solid rgba(37,99,235,0.18); outline: none;
+  box-shadow: 0 22px 44px -28px rgba(23,37,84,0.42), inset 0 1px 0 rgba(255,255,255,0.9);
+  background: linear-gradient(165deg, #ffffff, #eff6ff 72%, #fff1f2 135%);
+  border-radius: 28px;
   transition: transform .28s ease, box-shadow .28s ease; overflow: hidden;
 }
 .pop-lift::before {
-  content:""; position:absolute; left:0; top:14px; bottom:14px; width:6px; z-index:2; border-radius: 0 999px 999px 0;
-  background: linear-gradient(180deg, #ea580c, #0d9488, #f59e0b); opacity:1;
+  content:""; position:absolute; left:22px; right:22px; top:0; height:5px; z-index:2; border-radius: 0 0 999px 999px;
+  background: linear-gradient(90deg, #2563eb, #e11d48, #10b981); opacity:1;
 }
-.pop-lift:hover { transform: translate(-2px,-4px); box-shadow: 11px 12px 0 rgba(13,148,136,0.20), 0 26px 44px -26px rgba(67,20,7,0.55); }
-.halftone { background-image: radial-gradient(rgba(255,247,237,0.22) 1.2px, transparent 1.3px); background-size: 24px 24px; }
-.ivory-awning { background-image: linear-gradient(90deg,#ea580c,#0d9488,#f59e0b,#9333ea,#ea580c); }
-.zigzag { height: 5px; border-radius: 2px; background-image: linear-gradient(90deg,#ea580c,#0d9488,#f59e0b); opacity: .95; }
-.market-core { background: radial-gradient(circle, rgba(255,247,237,0.95), rgba(20,184,166,0.42) 55%, transparent 75%); }
-.sun-disc { background: conic-gradient(from 40deg, #ccfbf1, #ea580c, #0d9488, #f59e0b, #d8b4fe, #ccfbf1); opacity: .95; }
-.sun-rays { background: repeating-conic-gradient(from 0deg, rgba(13,148,136,0.28) 0deg 4deg, transparent 4deg 19deg); border-radius: 999px; }
-.starburst { background: linear-gradient(135deg,#14b8a6,#0f766e); color: #f0fdfa; border: 2px solid rgba(255,255,255,0.85); border-radius: 10px; box-shadow: 5px 5px 0 rgba(67,20,7,0.22); }
+.pop-lift:hover { transform: translateY(-6px) scale(1.008); box-shadow: 0 34px 58px -30px rgba(29,78,216,0.48), inset 0 1px 0 rgba(255,255,255,0.95); }
+.halftone { background-image: radial-gradient(rgba(239,246,255,0.24) 1.2px, transparent 1.3px); background-size: 24px 24px; }
+.ivory-awning { background-image: linear-gradient(90deg,#2563eb,#e11d48,#10b981,#7c3aed,#2563eb); }
+.zigzag { height: 5px; border-radius: 999px; background-image: linear-gradient(90deg,#2563eb,#e11d48,#10b981); opacity: .95; }
+.market-core { background: radial-gradient(circle, rgba(239,246,255,0.95), rgba(244,63,94,0.40) 55%, transparent 75%); }
+.sun-disc { background: conic-gradient(from 40deg, #dbeafe, #2563eb, #e11d48, #10b981, #ddd6fe, #dbeafe); opacity: .95; }
+.sun-rays { background: repeating-conic-gradient(from 0deg, rgba(37,99,235,0.26) 0deg 4deg, transparent 4deg 19deg); border-radius: 999px; }
+.starburst { background: linear-gradient(135deg,#fb7185,#be123c); color: #fff1f2; border: 2px solid rgba(255,255,255,0.9); border-radius: 999px; box-shadow: 0 14px 26px -12px rgba(76,5,25,0.55); }
