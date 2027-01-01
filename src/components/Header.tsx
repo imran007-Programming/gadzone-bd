@@ -28,14 +28,14 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#fffbeb]/95 via-[#fff7ed]/95 to-[#fef3c7]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(4,120,87,0.45)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#fdf4ff]/95 via-[#f5f3ff]/95 to-[#fae8ff]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(14,116,144,0.45)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
             <button onClick={onMenuOpen} className="rounded-full p-2 text-xl text-mute transition hover:bg-brand-500/15 hover:text-brand-700" aria-label="Open menu">☰</button>
           </div>
           <a href="#" className="flex items-center justify-center gap-2">
-            <span className="flex h-11 w-11 items-center justify-center ring-2 ring-white rounded-full border border-brand-100 shadow-[0_16px_30px_-12px_rgba(4,120,87,0.5)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-600 text-xl font-black text-white shadow-[0_14px_28px_-12px_rgba(4,120,87,0.55)]">G</span>
+            <span className="flex h-11 w-11 items-center justify-center ring-2 ring-white rounded-full border border-brand-100 shadow-[0_16px_30px_-12px_rgba(14,116,144,0.5)] bg-gradient-to-br from-brand-500 via-brand-700 to-gold-600 text-xl font-black text-white shadow-[0_14px_28px_-12px_rgba(14,116,144,0.55)]">G</span>
             <span className="leading-none"><span className="block text-lg font-black tracking-tight text-ink sm:text-xl">Gad<span className="text-brand-600">Zone</span> BD</span>
             <span className="hidden text-[11px] font-medium text-mute sm:block">Gadgets in Bangladesh</span></span>
           </a>
@@ -61,11 +61,11 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
                 <button onClick={() => signOut({ callbackUrl: "/" })} className="rounded-full p-2 text-lg text-mute hover:bg-brand-500/15 md:hidden" aria-label="Sign out">↪</button>
               </>
             ) : (
-              <button onClick={onAccountOpen} className="rounded-xl border border-brand-100 bg-gradient-to-r from-brand-600 via-brand-700 to-gold-700 px-5 py-2 shadow-[0_16px_32px_-14px_rgba(194,65,12,0.55)] text-sm font-bold text-white shadow-[0_14px_28px_-14px_rgba(4,120,87,0.8)] transition hover:brightness-110 active:scale-[0.98]">Sign in</button>
+              <button onClick={onAccountOpen} className="rounded-xl border border-brand-100 bg-gradient-to-r from-brand-600 via-brand-700 to-gold-700 px-5 py-2 shadow-[0_16px_32px_-14px_rgba(109,40,217,0.55)] text-sm font-bold text-white shadow-[0_14px_28px_-14px_rgba(14,116,144,0.8)] transition hover:brightness-110 active:scale-[0.98]">Sign in</button>
             )}
             <span className="hidden rounded-full bg-white px-3 py-1.5 text-xs font-bold text-brand-700 ring-1 ring-brand-400/30 md:inline-flex">bKash ✓</span>
             <span className="hidden rounded-full bg-white px-3 py-1.5 text-xs font-bold text-brand-700 ring-1 ring-brand-400/30 md:inline-flex">COD ✓</span>
-            <motion.button whileTap={{ scale: 0.94 }} onClick={onCartOpen} className="relative rounded-xl border border-brand-100 bg-popblue-200 px-4 py-2.5 shadow-[0_16px_32px_-14px_rgba(194,65,12,0.55)] text-sm font-bold text-brand-800 shadow-[0_12px_24px_-14px_rgba(4,120,87,0.6)] ring-1 ring-gold-400/50 transition hover:bg-gold-300 active:scale-[0.98] sm:px-4">
+            <motion.button whileTap={{ scale: 0.94 }} onClick={onCartOpen} className="relative rounded-xl border border-brand-100 bg-popblue-200 px-4 py-2.5 shadow-[0_16px_32px_-14px_rgba(109,40,217,0.55)] text-sm font-bold text-brand-800 shadow-[0_12px_24px_-14px_rgba(14,116,144,0.6)] ring-1 ring-gold-400/50 transition hover:bg-gold-300 active:scale-[0.98] sm:px-4">
               <span className="hidden sm:inline">🛒 Cart</span>
               <span className="sm:hidden">🛒</span>
               {cartCount > 0 && <span className="absolute -right-1.5 -top-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-gradient-to-br from-brand-600 to-gold-600 text-xs font-black text-white ring-2 ring-white">{cartCount}</span>}
@@ -73,7 +73,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
           </div>
         </div>
         <form
-          className="mt-3 flex items-center gap-2 rounded-xl border border-brand-100 bg-[#ffffff] shadow-[0_16px_32px_-14px_rgba(194,65,12,0.55)] p-1.5 pl-3 transition focus-within:border-brand-600 focus-within:ring-4 focus-within:ring-brand-100"
+          className="mt-3 flex items-center gap-2 rounded-xl border border-brand-100 bg-[#ffffff] shadow-[0_16px_32px_-14px_rgba(109,40,217,0.55)] p-1.5 pl-3 transition focus-within:border-brand-600 focus-within:ring-4 focus-within:ring-brand-100"
           onSubmit={(e) => {
             e.preventDefault();
             document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
