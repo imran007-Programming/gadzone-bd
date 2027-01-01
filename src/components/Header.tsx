@@ -55,7 +55,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
                 </Link>
                 <Link href="/dashboard" className="hidden rounded-full px-3 py-1.5 text-xs font-bold text-mute hover:bg-brand-500/15 md:inline-flex">Dashboard</Link>
                 {session.user.role === "admin" && (
-                  <Link href="/admin" className="hidden rounded-full border border-gold-400/60 bg-gradient-to-r from-gold-700 to-gold-600 px-3 py-1.5 text-xs font-black text-white shadow-[0_0_20px_-6px_rgba(234,88,12,0.4)] md:inline-flex">Admin</Link>
+                  <Link href="/admin" className="hidden rounded-full border border-gold-400/60 bg-gradient-to-r from-gold-700 to-gold-600 px-3 py-1.5 text-xs font-black text-white shadow-[0_0_20px_-6px_rgba(192,38,211,0.4)] md:inline-flex">Admin</Link>
                 )}
                 <button onClick={() => signOut({ callbackUrl: "/" })} className="hidden rounded-full px-3 py-1.5 text-xs font-bold text-mute hover:bg-brand-500/15 md:inline-flex">Sign out</button>
                 <button onClick={() => signOut({ callbackUrl: "/" })} className="rounded-full p-2 text-lg text-mute hover:bg-brand-500/15 md:hidden" aria-label="Sign out">↪</button>
@@ -86,14 +86,14 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
             className="min-w-0 flex-1 bg-transparent px-3 py-1.5 text-sm text-ink outline-none placeholder:text-mute/70"
             aria-label="Search for products"
           />
-          <button type="submit" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-100 bg-gradient-to-br from-brand-500 via-popblue-500 to-gold-600 text-base text-white shadow-[0_0_16px_-4px_rgba(234,88,12,0.4)] transition hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none" aria-label="Search">🔍</button>
+          <button type="submit" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-100 bg-gradient-to-br from-brand-500 via-popblue-500 to-gold-600 text-base text-white shadow-[0_0_16px_-4px_rgba(192,38,211,0.4)] transition hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none" aria-label="Search">🔍</button>
         </form>
       </div>
       <nav className="mt-3 border-t border-brand-400/15">
         <div className="no-scrollbar mx-auto flex max-w-7xl gap-1.5 overflow-x-auto px-4 py-2.5 sm:px-6">
           {CATEGORIES.map((c) => (
             <motion.button whileTap={{ scale: 0.96 }} key={c} onClick={() => { onCategoryChange(c); document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" }); }}
-              className={`whitespace-nowrap rounded-xl border-2 px-4 py-2 uppercase tracking-wide text-sm font-semibold transition active:scale-95 border ${category === c ? "border-transparent bg-gradient-to-r from-brand-500 to-gold-600 text-white shadow-[0_0_18px_-4px_rgba(234,88,12,0.4)]" : "border-brand-200 bg-white/80 text-mute hover:border-ink hover:text-brand-700"}`}>{c}</motion.button>
+              className={`whitespace-nowrap rounded-xl border-2 px-4 py-2 uppercase tracking-wide text-sm font-semibold transition active:scale-95 border ${category === c ? "border-transparent bg-gradient-to-r from-brand-500 to-gold-600 text-white shadow-[0_0_18px_-4px_rgba(192,38,211,0.4)]" : "border-brand-200 bg-white/80 text-mute hover:border-ink hover:text-brand-700"}`}>{c}</motion.button>
           ))}
         </div>
       </nav>

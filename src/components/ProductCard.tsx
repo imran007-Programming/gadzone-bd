@@ -53,7 +53,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
           whileTap={{ scale: 0.98 }}
           onClick={() => onAddToCart(p.id)}
           aria-label={`Add ${p.name} to cart`}
-          className="flex w-full items-center justify-center gap-1.5 rounded-full border border-brand-700/40 bg-gradient-to-r from-brand-700 via-brand-500 to-popblue-600 shadow-[0_16px_32px_-14px_rgba(194,65,12,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-14px_rgba(4,120,87,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-full border border-brand-700/40 bg-gradient-to-r from-brand-700 via-brand-500 to-popblue-600 shadow-[0_16px_32px_-14px_rgba(162,28,175,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_16px_30px_-14px_rgba(29,78,216,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
         >
           🛒 Add
         </motion.button>
