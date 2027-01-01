@@ -28,7 +28,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
   }, []);
 
   return (
-    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#e2dfff]/95 via-[#e6fbf3]/95 to-[#f1efff]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(88,54,200,0.45)]" : "shadow-none"}`}>
+    <header className={`sticky top-0 z-40 border-b border-brand-200/80 bg-gradient-to-r from-[#faf6ec]/95 via-[#e8f3ef]/95 to-[#fdf3e0]/95 backdrop-blur-xl transition-shadow duration-300 ${scrolled ? "shadow-[0_18px_36px_-24px_rgba(88,54,200,0.45)]" : "shadow-none"}`}>
       <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="flex items-center gap-1">
@@ -73,7 +73,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
           </div>
         </div>
         <form
-          className="mt-3 flex items-center gap-2 rounded-xl border border-brand-700/15 bg-white shadow-[0_20px_40px_-26px_rgba(40,26,92,0.55)] p-1.5 pl-3 transition focus-within:border-brand-400/70 focus-within:ring-4 focus-within:ring-brand-100"
+          className="mt-3 flex items-center gap-2 rounded-full border-2 border-brand-700/25 bg-white shadow-[0_20px_40px_-26px_rgba(40,26,92,0.55)] p-1.5 pl-3 transition focus-within:border-brand-400/70 focus-within:ring-4 focus-within:ring-brand-100"
           onSubmit={(e) => {
             e.preventDefault();
             document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
@@ -93,7 +93,7 @@ export default function Header({ query, onQueryChange, category, onCategoryChang
         <div className="no-scrollbar mx-auto flex max-w-7xl gap-1.5 overflow-x-auto px-4 py-2.5 sm:px-6">
           {CATEGORIES.map((c) => (
             <motion.button whileTap={{ scale: 0.96 }} key={c} onClick={() => { onCategoryChange(c); document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" }); }}
-              className={`whitespace-nowrap rounded-full border-2 px-4 py-2 tracking-wide text-sm font-semibold transition active:scale-95 border ${category === c ? "border-transparent bg-gradient-to-r from-brand-500 to-gold-600 text-white shadow-[0_0_18px_-4px_rgba(43,189,143,0.4)]" : "border-brand-200 bg-white/80 text-mute hover:border-ink hover:text-brand-700"}`}>{c}</motion.button>
+              className={`whitespace-nowrap rounded-lg border-2 px-4 py-2 uppercase tracking-wide text-sm font-semibold transition active:scale-95 border ${category === c ? "border-transparent bg-gradient-to-r from-brand-500 to-gold-600 text-white shadow-[0_0_18px_-4px_rgba(43,189,143,0.4)]" : "border-brand-200 bg-white/80 text-mute hover:border-ink hover:text-brand-700"}`}>{c}</motion.button>
           ))}
         </div>
       </nav>
