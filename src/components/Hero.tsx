@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#081a38] via-[#1d4ed8] to-[#0f766e] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#051d12] via-[#145033] to-[#1d4ed8] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden border-b-4 border-gold-400 rounded-[26px] ring-1 ring-ink/20">
+                  <div className="overflow-hidden border-b-4 border-gold-400 rounded-[14px] ring-1 ring-ink/20">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
