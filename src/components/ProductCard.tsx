@@ -24,20 +24,20 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
       whileHover={undefined}
       className="pop-lift group relative flex h-full flex-col overflow-hidden bg-paper"
     >
-      {/* saffron glow settling over the card's bottom edge */}
+      {/* coral glow settling over the card's bottom edge */}
       <div aria-hidden className="pointer-events-none absolute inset-x-10 bottom-0 h-24 bg-gradient-to-t from-gold-200/70 via-brand-100/60 to-transparent blur-sm" />
       <div className="relative p-3">
-        <div className="relative cursor-pointer overflow-hidden rounded-[6px] ring-1 ring-brand-900/70 shadow-inner" onClick={() => onQuickView(p)}>
+        <div className="relative cursor-pointer overflow-hidden rounded-[22px] ring-1 ring-brand-200 shadow-inner" onClick={() => onQuickView(p)}>
           <ProductImage product={p} />
           {p.badge === "New" && (
-            <span className="absolute left-3 top-3 rounded-full border border-brand-700/40 bg-brand-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-8px_rgba(2,44,34,0.8)] ring-1 ring-white/60">New</span>
+            <span className="absolute left-3 top-3 rounded-full border border-brand-700/40 bg-brand-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-8px_rgba(23,37,84,0.8)] ring-1 ring-white/60">New</span>
           )}
           {discountPct(p) > 0 && (
             <span className="starburst absolute -right-2 -top-2 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
           )}
         </div>
       </div>
-      <div className="flex flex-1 flex-col items-start gap-1.5 px-5 pb-4 pt-1 text-left">
+      <div className="flex flex-1 flex-col items-start gap-1.5 px-6 pb-4 pt-2 text-left">
         <span className="rounded-full bg-popblue-100 px-3 py-1 text-[10px] font-extrabold uppercase tracking-[0.16em] text-popblue-800 ring-1 ring-popblue-300">{p.category}</span>
         <h3 className="cursor-pointer text-[15px] font-bold leading-snug tracking-tight text-ink hover:text-brand-700" onClick={() => onQuickView(p)}>{p.name}</h3>
         <div className="flex items-center gap-1"><Stars rating={p.rating} /><span className="text-xs font-medium text-mute">{p.rating} ({p.reviews.toLocaleString()})</span></div>
@@ -48,18 +48,18 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
           <span className="text-xs font-bold text-mute line-through">{tk(p.oldPrice)}</span>
         </div>
       </div>
-      <div className="flex flex-col gap-2 px-5 pb-5">
+      <div className="flex flex-col gap-2 px-6 pb-6">
         <motion.button
           whileTap={{ scale: 0.98 }}
           onClick={() => onAddToCart(p.id)}
           aria-label={`Add ${p.name} to cart`}
-          className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-brand-700 bg-gradient-to-r from-brand-700 via-brand-500 to-gold-500 shadow-[0_28px_32px_-14px_rgba(109,40,217,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_28px_30px_-14px_rgba(109,40,217,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-full border border-brand-700 bg-gradient-to-r from-brand-700 via-brand-500 to-gold-500 shadow-[0_28px_32px_-14px_rgba(15,118,110,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_28px_30px_-14px_rgba(15,118,110,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
         >
           🛒 Add
         </motion.button>
         <button
           onClick={() => onQuickView(p)}
-          className="flex w-full items-center justify-center rounded-lg border border-gold-600 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 transition hover:bg-brand-50 active:scale-[0.98]"
+          className="flex w-full items-center justify-center rounded-full border border-gold-300 bg-white/90 px-4 py-2 text-xs font-black uppercase tracking-wider text-brand-700 transition hover:bg-brand-50 active:scale-[0.98]"
         >
           View →
         </button>
