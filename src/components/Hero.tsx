@@ -20,26 +20,26 @@ const item: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: "easeOut" } },
 };
 
-// Indigo Lagoon & Mint Sorbet: lagoon hero field with mint and coral glows.
+// Cobalt Porcelain Observatory: deep cobalt hero field with ice-cyan and violet glows.
 const ORBS = [
-  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(129,140,248,0.55)" },
-  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(34,211,238,0.5)" },
-  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(232,121,249,0.5)" },
-  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(34,211,238,0.5)" },
+  { left: "4%", top: "8%", size: 180, delay: "0s", dur: "14s", c: "rgba(96,165,250,0.55)" },
+  { left: "70%", top: "2%", size: 230, delay: "-4s", dur: "15s", c: "rgba(34,211,238,0.55)" },
+  { left: "42%", top: "46%", size: 150, delay: "-7s", dur: "13s", c: "rgba(167,139,250,0.5)" },
+  { left: "84%", top: "52%", size: 130, delay: "-2s", dur: "14s", c: "rgba(34,211,238,0.55)" },
 ];
 
-// lagoon bubbles drifting through the indigo depth.
+// ice bubbles drifting through the cobalt depth.
 const FLAKES = [
-  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#c7d2fe" },
-  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#c7d2fe" },
-  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#c7d2fe" },
-  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#c7d2fe" },
-  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#c7d2fe" },
-  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#c7d2fe" },
-  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#c7d2fe" },
+  { left: "8%", top: "8%", delay: "0s", dur: "11.2s", s: 12, c: "#bae6fd" },
+  { left: "21%", top: "14%", delay: "-1.4s", dur: "12.8s", s: 16, c: "#bae6fd" },
+  { left: "36%", top: "6%", delay: "-2.6s", dur: "11.8s", s: 13, c: "#bae6fd" },
+  { left: "53%", top: "18%", delay: "-0.8s", dur: "12.4s", s: 17, c: "#bae6fd" },
+  { left: "68%", top: "10%", delay: "-3.2s", dur: "11.6s", s: 12, c: "#bae6fd" },
+  { left: "82%", top: "20%", delay: "-2s", dur: "12.2s", s: 14, c: "#bae6fd" },
+  { left: "93%", top: "12%", delay: "-0.4s", dur: "11.4s", s: 10, c: "#bae6fd" },
 ];
 
-// Lagoon bubbles scattered through the depth.
+// Ice bubbles scattered through the depth.
 const STARS = Array.from({ length: 26 }).map((_, i) => ({
   left: `${(i * 37 + 11) % 96}%`,
   top: `${(i * 53 + 7) % 62}%`,
@@ -75,8 +75,8 @@ export default function Hero({ onQuickView }: HeroProps) {
   const anim = reduce ? { initial: false } : {};
   return (
     <section className="relative overflow-hidden">
-      {/* deep indigo lagoon hero field */}
-      <div className="relative bg-gradient-to-br from-[#170f3d] via-[#312e81] to-[#083344]">
+      {/* deep cobalt observatory hero field */}
+      <div className="relative bg-gradient-to-br from-[#081635] via-[#1d4ed8] to-[#155e75]">
         <div aria-hidden className="ivory-awning absolute inset-x-0 top-0 z-30 h-1.5" />
         <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-70" />
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-brand-400/10" />
@@ -100,14 +100,14 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{
                   width: `${96 - r * 20}%`,
                   height: `${96 - r * 20}%`,
-                  boxShadow: "0 0 28px 2px rgba(129,140,248,0.55), inset 0 0 18px rgba(253,230,138,0.5)",
+                  boxShadow: "0 0 28px 2px rgba(96,165,250,0.55), inset 0 0 18px rgba(253,230,138,0.5)",
                   opacity: 1 - r * 0.22,
                 }}
               />
             ))}
             {/* a layered signal core */}
             <div className="sun-disc pop-spin absolute inset-44 rounded-full" style={{ animationDuration: "24s" }} />
-            {/* lagoon glints */}
+            {/* ice glints */}
             <div className="absolute inset-44 overflow-hidden rounded-full opacity-40">
               {[{l:"30%",t:"34%",s:46},{l:"58%",t:"52%",s:34},{l:"44%",t:"66%",s:24},{l:"64%",t:"30%",s:20}].map((glint, i) => (
                 <span key={i} className="absolute rounded-full bg-white/80" style={{ left: glint.l, top: glint.t, width: glint.s, height: glint.s }} />
@@ -121,11 +121,11 @@ export default function Hero({ onQuickView }: HeroProps) {
                 style={{ width: 26, height: 240, transform: `translate(-50%, -100%) rotate(${b * 120}deg)`, animationDuration: "36s" }}
               />
             ))}
-            {/* lagoon glints around the sun orb */}
+            {/* ice glints around the sun orb */}
             {Array.from({ length: 10 }).map((_, i) => {
               const x = 12 + ((i * 37) % 76);
               const y = 62 + ((i * 53) % 24);
-              const colors = ["#818cf8", "#fbbf24", "#34d399", "#fda4af"];
+              const colors = ["#60a5fa", "#22d3ee", "#a78bfa", "#fda4af"];
               return (
                 <span
                   key={i}
@@ -154,7 +154,7 @@ export default function Hero({ onQuickView }: HeroProps) {
           ))}
         </div>
 
-        {/* lagoon glints */}
+        {/* ice glints */}
         <div aria-hidden className="pointer-events-none absolute inset-0 z-10 hidden sm:block">
           {STARS.map((s, i) => (
             <span
@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2.5">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_28px_56px_-24px_rgba(5,46,22,0.85)] rounded-[36px] border border-white/40">
-                <div className="overflow-hidden rounded-[28px] bg-paper ring-1 ring-black/20">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_28px_56px_-24px_rgba(5,46,22,0.85)] rounded-[44px] border border-white/40">
+                <div className="overflow-hidden rounded-[34px] bg-paper ring-1 ring-black/20">
                   <BannerCarousel />
                 </div>
               </div>
@@ -186,7 +186,7 @@ export default function Hero({ onQuickView }: HeroProps) {
         </div>
 
         {/* Ticker band */}
-        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#170f3d] via-[#0e7490] to-[#86198f] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
+        <div aria-hidden className="relative z-10 mt-8 border-y border-brand-300/50 bg-gradient-to-r from-[#081635] via-[#0369a1] to-[#6d28d9] py-3 shadow-[0_14px_34px_-14px_rgba(0,0,0,0.6)] backdrop-blur">
           <div className="overflow-hidden py-2">
             <div className="pop-ticker flex w-max items-center gap-8 pr-8">
               {[...TICKER, ...TICKER].map((t, i) => (
