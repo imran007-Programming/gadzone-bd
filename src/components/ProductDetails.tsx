@@ -79,7 +79,7 @@ export default function ProductDetails({
       <div className="mt-5 grid gap-8 lg:grid-cols-2">
         {/* Gallery */}
         <div>
-          <div className="relative overflow-hidden rounded-lg border border-[#c7d2fe] bg-white shadow-[0_20px_50px_-16px_rgba(15,118,110,0.35)]">
+          <div className="relative overflow-hidden rounded-lg border border-[#c7d2fe] bg-white shadow-[0_20px_50px_-28px_rgba(15,118,110,0.35)]">
             {imgErr ? (
               <div className="flex h-80 items-center justify-center bg-gradient-to-br from-brand-100 via-brand-50 to-brand-100 sm:h-96">
                 <span className="text-6xl">🔌</span>
