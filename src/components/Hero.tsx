@@ -176,8 +176,8 @@ export default function Hero({ onQuickView }: HeroProps) {
         <div className="relative z-20">
           <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
             <div className="pop-lift !overflow-visible p-2.5">
-              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_28px_56px_-24px_rgba(10,22,51,0.85)] rounded-[32px] border border-white/40">
-                <div className="overflow-hidden rounded-[24px] bg-paper ring-1 ring-black/20">
+              <div className="bg-gradient-to-r from-brand-600 via-gold-400 to-popblue-500 p-2.5 shadow-[0_28px_56px_-24px_rgba(10,22,51,0.85)] rounded-[44px] border border-white/60">
+                <div className="overflow-hidden rounded-[36px] bg-paper ring-1 ring-black/20">
                   <BannerCarousel />
                 </div>
               </div>
@@ -239,7 +239,7 @@ export default function Hero({ onQuickView }: HeroProps) {
                 onClick={() => onQuickView(p)}
               >
                 <div className="relative">
-                  <div className="overflow-hidden border-b-4 border-gold-400 rounded-[20px] ring-1 ring-ink/20">
+                  <div className="overflow-hidden border-b-4 border-gold-400 rounded-[26px] ring-1 ring-ink/20">
                     <ProductImage product={p} />
                   </div>
                   <span className="starburst absolute -right-1 -top-1 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
