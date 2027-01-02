@@ -24,13 +24,13 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
       whileHover={undefined}
       className="pop-lift group relative flex h-full flex-col overflow-hidden bg-paper"
     >
-      {/* sage glow settling over the card's bottom edge */}
+      {/* cyan aurora glow settling over the card's bottom edge */}
       <div aria-hidden className="pointer-events-none absolute inset-x-10 bottom-0 h-24 bg-gradient-to-t from-gold-200/70 via-brand-100/60 to-transparent blur-sm" />
       <div className="relative p-3">
-        <div className="relative cursor-pointer overflow-hidden rounded-[20px] ring-2 ring-brand-200 shadow-inner" onClick={() => onQuickView(p)}>
+        <div className="relative cursor-pointer overflow-hidden rounded-[24px] ring-2 ring-brand-200 shadow-inner" onClick={() => onQuickView(p)}>
           <ProductImage product={p} />
           {p.badge === "New" && (
-            <span className="absolute left-3 top-3 rounded-full border border-brand-700/40 bg-brand-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-8px_rgba(67,20,7,0.8)] ring-1 ring-white/60">New</span>
+            <span className="absolute left-3 top-3 rounded-full border border-brand-700/40 bg-brand-600 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white shadow-[0_10px_20px_-8px_rgba(30,27,75,0.8)] ring-1 ring-white/60">New</span>
           )}
           {discountPct(p) > 0 && (
             <span className="starburst absolute -right-2 -top-2 flex h-16 w-16 items-center justify-center p-4 text-center text-[11px] font-black leading-tight">-{discountPct(p)}%</span>
@@ -53,7 +53,7 @@ export default function ProductCard({ product: p, onQuickView, onAddToCart, dela
           whileTap={{ scale: 0.98 }}
           onClick={() => onAddToCart(p.id)}
           aria-label={`Add ${p.name} to cart`}
-          className="flex w-full items-center justify-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-brand-700 via-brand-500 to-gold-500 shadow-[0_28px_32px_-14px_rgba(77,124,15,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_28px_30px_-14px_rgba(77,124,15,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
+          className="flex w-full items-center justify-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-brand-700 via-brand-500 to-gold-500 shadow-[0_28px_32px_-14px_rgba(14,116,144,0.55)] px-4 py-2.5 text-xs font-black uppercase tracking-wider text-white shadow-[0_28px_30px_-14px_rgba(14,116,144,0.8)] transition hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98]"
         >
           🛒 Add
         </motion.button>
