@@ -22,16 +22,16 @@ export default function SectionHeader({ accent, rest, subtitle, showViewAll = tr
           </h2>
           {subtitle && <p className="mt-2.5 text-[15px] leading-relaxed text-mute">{subtitle}</p>}
           <span aria-hidden className="mt-3 flex items-center gap-2">
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-brand-600" />
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-popblue-700" />
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-gold-500" />
+            <span className="inline-block h-2.5 w-2.5 rounded-[4px] bg-brand-600" />
+            <span className="inline-block h-2.5 w-2.5 rounded-[4px] bg-popblue-700" />
+            <span className="inline-block h-2.5 w-2.5 rounded-[4px] bg-gold-500" />
             <span className="zigzag ml-1 w-40" />
           </span>
         </div>
         {showViewAll && (
           <button
             onClick={() => document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" })}
-            className="rounded-full bg-brand-700 px-6 py-2.5 text-sm font-black tracking-wide text-white shadow-[0_28px_30px_-28px_rgba(134,25,143,0.9)] transition hover:-translate-y-0.5 hover:bg-popblue-700 active:translate-y-0"
+            className="rounded-[4px] bg-brand-700 px-6 py-2.5 text-sm font-black tracking-wide text-white shadow-[0_28px_30px_-28px_rgba(134,25,143,0.9)] transition hover:-translate-y-0.5 hover:bg-popblue-700 active:translate-y-0"
           >
             All Products →
           </button>
